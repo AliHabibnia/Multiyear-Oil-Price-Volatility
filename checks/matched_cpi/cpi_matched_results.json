@@ -1,0 +1,105 @@
+{
+  "input_sha256": "91dfbd4035beab54aef6d65f6923bd6cc6837d896386d8915b7bf61047ba328d",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "rows": [
+    {
+      "market": "WTI",
+      "seed": 2026120101,
+      "fitted_mu_pct": 0.0873819260172272,
+      "omega": 0.08250157511977406,
+      "alpha": 0.08152518327639222,
+      "beta": 0.908311765101864,
+      "nu": 6.324182900764926,
+      "observed_daily_differences": 6327,
+      "observed_real_differences": 6327,
+      "fitted_daily_returns": 6325,
+      "observed_months": 321,
+      "initial_deflator_lag": "1999-12-30",
+      "first": "2000-01-04",
+      "last": "2026-09-29",
+      "clipping_quantiles_pct": [
+        -24.976776045213455,
+        21.424497496406392
+      ],
+      "interpolated": true,
+      "cpi_final_month": "2026-08-01",
+      "nominal": {
+        "S_observed": 0.37024744292742684,
+        "n": 9999,
+        "exceedances": 177,
+        "p": 0.0178,
+        "mcse": 0.0013223051270735164,
+        "null_q95": 0.3120920692464011
+      },
+      "nominal_null_real_observation": {
+        "S_observed": 0.36527771826667826,
+        "n": 9999,
+        "exceedances": 196,
+        "p": 0.0197,
+        "mcse": 0.0013897424719759562,
+        "null_q95": 0.3120920692464011
+      },
+      "matched_CPI": {
+        "S_observed": 0.36527771826667826,
+        "n": 9999,
+        "exceedances": 195,
+        "p": 0.0196,
+        "mcse": 0.0013862814207864728,
+        "null_q95": 0.3102320327998511
+      },
+      "paired_p_difference_at_real_obs": -0.0001,
+      "paired_mcse_at_real_obs": 0.0005385963422677886
+    },
+    {
+      "market": "Brent",
+      "seed": 2026120102,
+      "fitted_mu_pct": 0.07052970710273826,
+      "omega": 0.049597457045208244,
+      "alpha": 0.07378369154678718,
+      "beta": 0.9209826920123488,
+      "nu": 6.201704926817804,
+      "observed_daily_differences": 6476,
+      "observed_real_differences": 6476,
+      "fitted_daily_returns": 6476,
+      "observed_months": 321,
+      "initial_deflator_lag": "1999-12-30",
+      "first": "2000-01-04",
+      "last": "2026-09-29",
+      "clipping_quantiles_pct": [
+        -21.67514256994191,
+        18.339573219362048
+      ],
+      "interpolated": false,
+      "cpi_final_month": "2026-08-01",
+      "nominal": {
+        "S_observed": 0.3658182189475809,
+        "n": 9999,
+        "exceedances": 234,
+        "p": 0.0235,
+        "mcse": 0.001514927226123435,
+        "null_q95": 0.325059273402086
+      },
+      "nominal_null_real_observation": {
+        "S_observed": 0.3666844098230633,
+        "n": 9999,
+        "exceedances": 233,
+        "p": 0.0234,
+        "mcse": 0.0015117779424421848,
+        "null_q95": 0.325059273402086
+      },
+      "matched_CPI": {
+        "S_observed": 0.3666844098230633,
+        "n": 9999,
+        "exceedances": 230,
+        "p": 0.0231,
+        "mcse": 0.001502286486149911,
+        "null_q95": 0.3260397120592193
+      },
+      "paired_p_difference_at_real_obs": -0.0003,
+      "paired_mcse_at_real_obs": 0.0005916891252205509
+    }
+  ]
+}

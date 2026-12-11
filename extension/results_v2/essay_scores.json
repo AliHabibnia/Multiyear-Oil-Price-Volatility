@@ -1,0 +1,50 @@
+[
+  {
+    "essay": "2013 essay",
+    "asset": "WTI",
+    "treatment": "raw",
+    "center": "2014-01-15",
+    "lower": "2013-04-15",
+    "upper": "2014-10-15",
+    "nearest_peak": "2014-12-31",
+    "offset_months": 11,
+    "hit": false,
+    "broad_2018_2019_hit": null
+  },
+  {
+    "essay": "2013 essay",
+    "asset": "WTI",
+    "treatment": "mar_jun",
+    "center": "2014-01-15",
+    "lower": "2013-04-15",
+    "upper": "2014-10-15",
+    "nearest_peak": "2014-12-31",
+    "offset_months": 11,
+    "hit": false,
+    "broad_2018_2019_hit": null
+  },
+  {
+    "essay": "2018 essay",
+    "asset": "Brent",
+    "treatment": "raw",
+    "center": "2018-06-15",
+    "lower": "2017-09-15",
+    "upper": "2019-03-15",
+    "nearest_peak": "2020-04-30",
+    "offset_months": 22,
+    "hit": false,
+    "broad_2018_2019_hit": false
+  },
+  {
+    "essay": "2018 essay",
+    "asset": "Brent",
+    "treatment": "mar_jun",
+    "center": "2018-06-15",
+    "lower": "2017-09-15",
+    "upper": "2019-03-15",
+    "nearest_peak": "2019-08-31",
+    "offset_months": 14,
+    "hit": false,
+    "broad_2018_2019_hit": true
+  }
+]

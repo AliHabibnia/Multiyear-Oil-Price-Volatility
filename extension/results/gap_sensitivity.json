@@ -1,0 +1,118 @@
+[
+  {
+    "asset": "WTI",
+    "max_gap_days": null,
+    "treatment": "raw",
+    "S": 0.3020574022919312,
+    "excluded_days": 0,
+    "missing_months_interpolated": []
+  },
+  {
+    "asset": "WTI",
+    "max_gap_days": null,
+    "treatment": "mar_jun",
+    "S": 0.3702474429274271,
+    "excluded_days": 0,
+    "missing_months_interpolated": []
+  },
+  {
+    "asset": "WTI",
+    "max_gap_days": 7,
+    "treatment": "raw",
+    "S": 0.3030538687903836,
+    "excluded_days": 5,
+    "missing_months_interpolated": []
+  },
+  {
+    "asset": "WTI",
+    "max_gap_days": 7,
+    "treatment": "mar_jun",
+    "S": 0.37314080952291956,
+    "excluded_days": 5,
+    "missing_months_interpolated": []
+  },
+  {
+    "asset": "WTI",
+    "max_gap_days": 4,
+    "treatment": "raw",
+    "S": 0.3040175700733059,
+    "excluded_days": 81,
+    "missing_months_interpolated": []
+  },
+  {
+    "asset": "WTI",
+    "max_gap_days": 4,
+    "treatment": "mar_jun",
+    "S": 0.3742355897382883,
+    "excluded_days": 81,
+    "missing_months_interpolated": []
+  },
+  {
+    "asset": "Brent",
+    "max_gap_days": null,
+    "treatment": "raw",
+    "S": 0.36581821894758093,
+    "excluded_days": 0,
+    "missing_months_interpolated": []
+  },
+  {
+    "asset": "Brent",
+    "max_gap_days": 7,
+    "treatment": "raw",
+    "S": 0.3642999389509794,
+    "excluded_days": 7,
+    "missing_months_interpolated": []
+  },
+  {
+    "asset": "Brent",
+    "max_gap_days": 4,
+    "treatment": "raw",
+    "S": 0.3616375811128479,
+    "excluded_days": 80,
+    "missing_months_interpolated": []
+  },
+  {
+    "asset": "Natural gas",
+    "max_gap_days": null,
+    "treatment": "raw",
+    "S": 0.15675955049001014,
+    "excluded_days": 0,
+    "missing_months_interpolated": [
+      "2004-03"
+    ]
+  },
+  {
+    "asset": "Natural gas",
+    "max_gap_days": 7,
+    "treatment": "raw",
+    "S": 0.15882423229861178,
+    "excluded_days": 102,
+    "missing_months_interpolated": [
+      "2004-03",
+      "2004-04",
+      "2004-06",
+      "2006-11",
+      "2007-02"
+    ]
+  },
+  {
+    "asset": "Natural gas",
+    "max_gap_days": 4,
+    "treatment": "raw",
+    "S": 0.18307028256858576,
+    "excluded_days": 213,
+    "missing_months_interpolated": [
+      "2001-07",
+      "2004-03",
+      "2004-04",
+      "2004-05",
+      "2004-06",
+      "2005-05",
+      "2005-07",
+      "2005-10",
+      "2006-10",
+      "2006-11",
+      "2007-02"
+    ]
+  }
+]

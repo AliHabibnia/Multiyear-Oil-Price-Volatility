@@ -1,0 +1,62 @@
+{
+  "same_seed_reproduction": {
+    "calibration_paths": 1999,
+    "evaluation_paths": 9999,
+    "strongest_band_years": [
+      3.0,
+      4.0
+    ],
+    "global_87_bands": {
+      "exceedances": 1820,
+      "p": 0.1821
+    },
+    "focal_adjusted_87_bands": {
+      "exceedances": 5162,
+      "p": 0.5163
+    },
+    "fixed_3_to_4_5_years": {
+      "exceedances": 540,
+      "p": 0.0541
+    }
+  },
+  "fresh_larger_run": {
+    "calibration_paths": 9999,
+    "evaluation_paths": 19999,
+    "strongest_band_years": [
+      3.0,
+      4.0
+    ],
+    "global_87_bands": {
+      "exceedances": 3005,
+      "p": 0.1503
+    },
+    "focal_adjusted_87_bands": {
+      "exceedances": 9688,
+      "p": 0.48445
+    },
+    "fixed_3_to_4_5_years": {
+      "exceedances": 1121,
+      "p": 0.0561
+    }
+  },
+  "original_calibration_fresh_evaluation": {
+    "calibration_paths": 1999,
+    "evaluation_paths": 19999,
+    "strongest_band_years": [
+      3.0,
+      4.0
+    ],
+    "global_87_bands": {
+      "exceedances": 3543,
+      "p": 0.1772
+    },
+    "focal_adjusted_87_bands": {
+      "exceedances": 10413,
+      "p": 0.5207
+    },
+    "fixed_3_to_4_5_years": {
+      "exceedances": 1121,
+      "p": 0.0561
+    }
+  }
+}

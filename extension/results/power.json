@@ -1,0 +1,92 @@
+[
+  {
+    "window": "14 years",
+    "n_months": 168,
+    "log_amplitude": 0,
+    "power": 0.04952476238119059,
+    "mc_se": 0.004852607963576151,
+    "replicates": 1999,
+    "critical": 0.3984071739529142
+  },
+  {
+    "window": "14 years",
+    "n_months": 168,
+    "log_amplitude": 0.25,
+    "power": 0.19709854927463732,
+    "mc_se": 0.008897468069246272,
+    "replicates": 1999,
+    "critical": 0.3984071739529142
+  },
+  {
+    "window": "14 years",
+    "n_months": 168,
+    "log_amplitude": 0.5,
+    "power": 0.5982991495747874,
+    "mc_se": 0.010964887275887666,
+    "replicates": 1999,
+    "critical": 0.3984071739529142
+  },
+  {
+    "window": "14 years",
+    "n_months": 168,
+    "log_amplitude": 0.75,
+    "power": 0.8614307153576788,
+    "mc_se": 0.007727468918472676,
+    "replicates": 1999,
+    "critical": 0.3984071739529142
+  },
+  {
+    "window": "14 years",
+    "n_months": 168,
+    "log_amplitude": 1.0,
+    "power": 0.9504752376188094,
+    "mc_se": 0.004852607963576153,
+    "replicates": 1999,
+    "critical": 0.3984071739529142
+  },
+  {
+    "window": "26.75 years",
+    "n_months": 321,
+    "log_amplitude": 0,
+    "power": 0.04702351175587794,
+    "mc_se": 0.00473469737455581,
+    "replicates": 1999,
+    "critical": 0.3729373422249773
+  },
+  {
+    "window": "26.75 years",
+    "n_months": 321,
+    "log_amplitude": 0.25,
+    "power": 0.2696348174087044,
+    "mc_se": 0.009925482301848192,
+    "replicates": 1999,
+    "critical": 0.3729373422249773
+  },
+  {
+    "window": "26.75 years",
+    "n_months": 321,
+    "log_amplitude": 0.5,
+    "power": 0.7943971985992997,
+    "mc_se": 0.009039137001246629,
+    "replicates": 1999,
+    "critical": 0.3729373422249773
+  },
+  {
+    "window": "26.75 years",
+    "n_months": 321,
+    "log_amplitude": 0.75,
+    "power": 0.976488244122061,
+    "mc_se": 0.003388984983198621,
+    "replicates": 1999,
+    "critical": 0.3729373422249773
+  },
+  {
+    "window": "26.75 years",
+    "n_months": 321,
+    "log_amplitude": 1.0,
+    "power": 0.9944972486243121,
+    "mc_se": 0.0016545707460454708,
+    "replicates": 1999,
+    "critical": 0.3729373422249773
+  }
+]

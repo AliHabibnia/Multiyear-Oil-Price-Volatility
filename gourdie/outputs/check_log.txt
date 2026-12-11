@@ -1,0 +1,4 @@
+All values in results.json match the published results exactly.
+Appendix A (Brent): all values match the published results exactly.
+Appendix A (Brent spectra, Table A2): all values match the published results exactly.
+Price-preserving nulls (Section 4.6): all values match the published results exactly.

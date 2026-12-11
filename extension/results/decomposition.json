@@ -1,0 +1,44 @@
+[
+  {
+    "asset": "WTI",
+    "treatment": "mar_jun",
+    "matched_S": 0.3702474429274271,
+    "fractions": {
+      "level": 0.2866689168841323,
+      "proportional": 1.0796673099426668,
+      "interaction": 0.011120066561403822,
+      "level x proportional": -0.44998324635175635,
+      "level x interaction": 0.057691067919276785,
+      "proportional x interaction": 0.01483588504427629
+    },
+    "identity_max_error": 8.881784197001252e-16
+  },
+  {
+    "asset": "WTI",
+    "treatment": "raw",
+    "matched_S": 0.3435461273788642,
+    "fractions": {
+      "level": 0.3238989001914623,
+      "proportional": 1.2628941022550702,
+      "interaction": 0.08946150047975261,
+      "level x proportional": -0.7273138885608076,
+      "level x interaction": 0.22776960417855494,
+      "proportional x interaction": -0.17671021854403204
+    },
+    "identity_max_error": 8.881784197001252e-16
+  },
+  {
+    "asset": "Brent",
+    "treatment": "raw",
+    "matched_S": 0.365818218947581,
+    "fractions": {
+      "level": 0.5304298436339925,
+      "proportional": 1.8191244411138467,
+      "interaction": 0.17359131648523793,
+      "level x proportional": -1.2506716866244199,
+      "level x interaction": 0.31310970565121166,
+      "proportional x interaction": -0.585583620259869
+    },
+    "identity_max_error": 8.881784197001252e-16
+  }
+]

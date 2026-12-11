@@ -1,0 +1,8 @@
+gap >= 18 months: n=9; next=2031.44213; slope=3.35972; dates= 2000-10,2003-04,2008-09,2011-08,2014-12,2018-10,2022-06,2024-09,2026-06
+gap >= 24 months: n=8; next=2029.94345; slope=3.67956; dates= 2000-10,2003-04,2008-09,2011-08,2014-12,2018-10,2022-06,2026-06
+gap >= 30 months: n=8; next=2029.94345; slope=3.67956; dates= 2000-10,2003-04,2008-09,2011-08,2014-12,2018-10,2022-06,2026-06
+fitted return model: mu=0.0873819, omega=0.0825016, alpha=0.0815252, beta=0.9083118, nu=6.3241829
+observed S=0.370247443, largest ordinate share g=0.019881182
+seed=20261, B_total=1000, g exceedances=406, g p=0.406593, S p=0.012987
+first 5 S, reproduced [0.182325 0.150791 0.15159  0.245875 0.150867] archived [0.182326 0.15079  0.151589 0.245871 0.150867]
+archive bank concordance, correlation=1.000000; median absolute difference=0.0000005; max difference=0.0000053

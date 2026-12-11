@@ -1,0 +1,722 @@
+[
+  {
+    "asset": "WTI",
+    "window": "2000-2026",
+    "treatment": "raw",
+    "model": "FIGARCH-t",
+    "truncation": 1000,
+    "construction": "price-weighted",
+    "S": 0.3020574022919312,
+    "p": 0.0695,
+    "exceedances": 138,
+    "replicates": 1999,
+    "mc_se": 0.005686376262612245,
+    "mc_interval95": [
+      0.058540863676340975,
+      0.08077479331147243
+    ],
+    "null_q95": 0.32350365181862195
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2026",
+    "treatment": "raw",
+    "model": "FIGARCH-t",
+    "truncation": 1000,
+    "construction": "own-price-path",
+    "S": 0.3020574022919312,
+    "p": 0.074,
+    "exceedances": 147,
+    "replicates": 1999,
+    "mc_se": 0.005853375094763704,
+    "mc_interval95": [
+      0.06270842816220111,
+      0.0855987333125755
+    ],
+    "null_q95": 0.33191583274741443
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2026",
+    "treatment": "mar_jun",
+    "model": "FIGARCH-t",
+    "truncation": 1000,
+    "construction": "price-weighted",
+    "S": 0.3702474429274271,
+    "p": 0.023,
+    "exceedances": 45,
+    "replicates": 1999,
+    "mc_se": 0.003351939736928455,
+    "mc_interval95": [
+      0.016680660723164736,
+      0.0297220791526453
+    ],
+    "null_q95": 0.3215841688952037
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2026",
+    "treatment": "mar_jun",
+    "model": "FIGARCH-t",
+    "truncation": 1000,
+    "construction": "own-price-path",
+    "S": 0.3702474429274271,
+    "p": 0.0275,
+    "exceedances": 54,
+    "replicates": 1999,
+    "mc_se": 0.0036567574434189644,
+    "mc_interval95": [
+      0.020574897020106418,
+      0.03481956798323509
+    ],
+    "null_q95": 0.33174036737385443
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2026",
+    "treatment": "raw",
+    "model": "FIGARCH-t",
+    "truncation": 2000,
+    "construction": "price-weighted",
+    "S": 0.3020574022919312,
+    "p": 0.061,
+    "exceedances": 121,
+    "replicates": 1999,
+    "mc_se": 0.005351588549206675,
+    "mc_interval95": [
+      0.05070696151948401,
+      0.0716247303259791
+    ],
+    "null_q95": 0.31503267978972643
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2026",
+    "treatment": "raw",
+    "model": "FIGARCH-t",
+    "truncation": 2000,
+    "construction": "own-price-path",
+    "S": 0.3020574022919312,
+    "p": 0.0665,
+    "exceedances": 132,
+    "replicates": 1999,
+    "mc_se": 0.005571254347092763,
+    "mc_interval95": [
+      0.055769961319691835,
+      0.07755135706198285
+    ],
+    "null_q95": 0.31945495246491096
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2026",
+    "treatment": "mar_jun",
+    "model": "FIGARCH-t",
+    "truncation": 2000,
+    "construction": "price-weighted",
+    "S": 0.3702474429274271,
+    "p": 0.017,
+    "exceedances": 33,
+    "replicates": 1999,
+    "mc_se": 0.002890588175441116,
+    "mc_interval95": [
+      0.011598323154886302,
+      0.022815238017471488
+    ],
+    "null_q95": 0.30938227212972663
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2026",
+    "treatment": "mar_jun",
+    "model": "FIGARCH-t",
+    "truncation": 2000,
+    "construction": "own-price-path",
+    "S": 0.3702474429274271,
+    "p": 0.0235,
+    "exceedances": 46,
+    "replicates": 1999,
+    "mc_se": 0.0033873108803297047,
+    "mc_interval95": [
+      0.0171103521616533,
+      0.030291473115127084
+    ],
+    "null_q95": 0.319602476303096
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2026",
+    "treatment": "raw",
+    "model": "Gaussian Markov switching",
+    "truncation": null,
+    "construction": "price-weighted",
+    "S": 0.3020574022919312,
+    "p": 0.0195,
+    "exceedances": 38,
+    "replicates": 1999,
+    "mc_se": 0.0030919047527373806,
+    "mc_interval95": [
+      0.013697723761396616,
+      0.025711370304783012
+    ],
+    "null_q95": 0.2598288023142765
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2026",
+    "treatment": "raw",
+    "model": "Gaussian Markov switching",
+    "truncation": null,
+    "construction": "own-price-path",
+    "S": 0.3020574022919312,
+    "p": 0.04,
+    "exceedances": 79,
+    "replicates": 1999,
+    "mc_se": 0.004381780460041329,
+    "mc_interval95": [
+      0.03163457404033962,
+      0.04873660591424693
+    ],
+    "null_q95": 0.28715155239804535
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2026",
+    "treatment": "mar_jun",
+    "model": "Gaussian Markov switching",
+    "truncation": null,
+    "construction": "price-weighted",
+    "S": 0.3702474429274271,
+    "p": 0.0025,
+    "exceedances": 4,
+    "replicates": 1999,
+    "mc_se": 0.001116635571706365,
+    "mc_interval95": [
+      0.0006757986264760318,
+      0.004750921144753169
+    ],
+    "null_q95": 0.25500804395114846
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2026",
+    "treatment": "mar_jun",
+    "model": "Gaussian Markov switching",
+    "truncation": null,
+    "construction": "own-price-path",
+    "S": 0.3702474429274271,
+    "p": 0.01,
+    "exceedances": 19,
+    "replicates": 1999,
+    "mc_se": 0.0022248595461286987,
+    "mc_interval95": [
+      0.005926450676182665,
+      0.014498870030481345
+    ],
+    "null_q95": 0.28943588599565234
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2019",
+    "treatment": "raw",
+    "model": "FIGARCH-t",
+    "truncation": 1000,
+    "construction": "price-weighted",
+    "S": 0.3034335695753825,
+    "p": 0.0365,
+    "exceedances": 72,
+    "replicates": 1999,
+    "mc_se": 0.004193313129257103,
+    "mc_interval95": [
+      0.02850897873997389,
+      0.0448687487902455
+    ],
+    "null_q95": 0.28899581585271394
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2019",
+    "treatment": "raw",
+    "model": "FIGARCH-t",
+    "truncation": 1000,
+    "construction": "own-price-path",
+    "S": 0.3034335695753825,
+    "p": 0.075,
+    "exceedances": 149,
+    "replicates": 1999,
+    "mc_se": 0.005889609494694873,
+    "mc_interval95": [
+      0.06363628179986872,
+      0.08666899128902014
+    ],
+    "null_q95": 0.32993384212259236
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2019",
+    "treatment": "raw",
+    "model": "Gaussian Markov switching",
+    "truncation": null,
+    "construction": "price-weighted",
+    "S": 0.3034335695753825,
+    "p": 0.018,
+    "exceedances": 35,
+    "replicates": 1999,
+    "mc_se": 0.0029728773940409987,
+    "mc_interval95": [
+      0.01243453822021147,
+      0.023977245306814395
+    ],
+    "null_q95": 0.2578477011634991
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2019",
+    "treatment": "raw",
+    "model": "Gaussian Markov switching",
+    "truncation": null,
+    "construction": "own-price-path",
+    "S": 0.3034335695753825,
+    "p": 0.0555,
+    "exceedances": 110,
+    "replicates": 1999,
+    "mc_se": 0.005119558086397693,
+    "mc_interval95": [
+      0.04566837487796307,
+      0.0656736810843404
+    ],
+    "null_q95": 0.3090884284690716
+  },
+  {
+    "asset": "WTI",
+    "window": "Pre-2000",
+    "treatment": "raw",
+    "model": "FIGARCH-t",
+    "truncation": 1000,
+    "construction": "price-weighted",
+    "S": 0.16878643517396502,
+    "p": 0.461,
+    "exceedances": 921,
+    "replicates": 1999,
+    "mc_se": 0.01114627740548386,
+    "mc_interval95": [
+      0.43894951736911936,
+      0.4826248362375791
+    ],
+    "null_q95": 0.3454581096527998
+  },
+  {
+    "asset": "WTI",
+    "window": "Pre-2000",
+    "treatment": "raw",
+    "model": "FIGARCH-t",
+    "truncation": 1000,
+    "construction": "own-price-path",
+    "S": 0.16878643517396502,
+    "p": 0.415,
+    "exceedances": 829,
+    "replicates": 1999,
+    "mc_se": 0.011017599557072311,
+    "mc_interval95": [
+      0.39324632392549563,
+      0.43641516966163596
+    ],
+    "null_q95": 0.32723667174390786
+  },
+  {
+    "asset": "WTI",
+    "window": "Pre-2000",
+    "treatment": "raw",
+    "model": "Gaussian Markov switching",
+    "truncation": null,
+    "construction": "price-weighted",
+    "S": 0.16878643517396502,
+    "p": 0.1785,
+    "exceedances": 356,
+    "replicates": 1999,
+    "mc_se": 0.008562644159370398,
+    "mc_interval95": [
+      0.1617894896668742,
+      0.19531995893547976
+    ],
+    "null_q95": 0.2510150206360762
+  },
+  {
+    "asset": "WTI",
+    "window": "Pre-2000",
+    "treatment": "raw",
+    "model": "Gaussian Markov switching",
+    "truncation": null,
+    "construction": "own-price-path",
+    "S": 0.16878643517396502,
+    "p": 0.3195,
+    "exceedances": 638,
+    "replicates": 1999,
+    "mc_se": 0.010426402783318895,
+    "mc_interval95": [
+      0.2989978649654961,
+      0.3398445333879342
+    ],
+    "null_q95": 0.3317917025040183
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2026",
+    "treatment": "raw",
+    "model": "FIGARCH-t",
+    "truncation": 1000,
+    "construction": "price-weighted",
+    "S": 0.36581821894758093,
+    "p": 0.021,
+    "exceedances": 41,
+    "replicates": 1999,
+    "mc_se": 0.0032061659345704488,
+    "mc_interval95": [
+      0.014970478851502657,
+      0.027435903526447095
+    ],
+    "null_q95": 0.31335542821643164
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2026",
+    "treatment": "raw",
+    "model": "FIGARCH-t",
+    "truncation": 1000,
+    "construction": "own-price-path",
+    "S": 0.36581821894758093,
+    "p": 0.025,
+    "exceedances": 49,
+    "replicates": 1999,
+    "mc_se": 0.0034910600109422352,
+    "mc_interval95": [
+      0.01840415241112627,
+      0.0319949210844426
+    ],
+    "null_q95": 0.33162921028847964
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2026",
+    "treatment": "mar_jun",
+    "model": "FIGARCH-t",
+    "truncation": 1000,
+    "construction": "price-weighted",
+    "S": 0.39833746658783314,
+    "p": 0.0085,
+    "exceedances": 16,
+    "replicates": 1999,
+    "mc_se": 0.0020527725154044713,
+    "mc_interval95": [
+      0.004771191784837091,
+      0.012656309948136114
+    ],
+    "null_q95": 0.3075222991592894
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2026",
+    "treatment": "mar_jun",
+    "model": "FIGARCH-t",
+    "truncation": 1000,
+    "construction": "own-price-path",
+    "S": 0.39833746658783314,
+    "p": 0.018,
+    "exceedances": 35,
+    "replicates": 1999,
+    "mc_se": 0.0029728773940409987,
+    "mc_interval95": [
+      0.01243453822021147,
+      0.023977245306814395
+    ],
+    "null_q95": 0.33193506873017886
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2026",
+    "treatment": "raw",
+    "model": "FIGARCH-t",
+    "truncation": 2000,
+    "construction": "price-weighted",
+    "S": 0.36581821894758093,
+    "p": 0.017,
+    "exceedances": 33,
+    "replicates": 1999,
+    "mc_se": 0.002890588175441116,
+    "mc_interval95": [
+      0.011598323154886302,
+      0.022815238017471488
+    ],
+    "null_q95": 0.2995285440363346
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2026",
+    "treatment": "raw",
+    "model": "FIGARCH-t",
+    "truncation": 2000,
+    "construction": "own-price-path",
+    "S": 0.36581821894758093,
+    "p": 0.024,
+    "exceedances": 47,
+    "replicates": 1999,
+    "mc_se": 0.00342227994179319,
+    "mc_interval95": [
+      0.01754084752880954,
+      0.030860061761806744
+    ],
+    "null_q95": 0.3132142436543557
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2026",
+    "treatment": "mar_jun",
+    "model": "FIGARCH-t",
+    "truncation": 2000,
+    "construction": "price-weighted",
+    "S": 0.39833746658783314,
+    "p": 0.009,
+    "exceedances": 17,
+    "replicates": 1999,
+    "mc_se": 0.002111752826445368,
+    "mc_interval95": [
+      0.005152941617075029,
+      0.013273858788474766
+    ],
+    "null_q95": 0.2955181122790847
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2026",
+    "treatment": "mar_jun",
+    "model": "FIGARCH-t",
+    "truncation": 2000,
+    "construction": "own-price-path",
+    "S": 0.39833746658783314,
+    "p": 0.0135,
+    "exceedances": 26,
+    "replicates": 1999,
+    "mc_se": 0.0025804796065847916,
+    "mc_interval95": [
+      0.008716165626787137,
+      0.018703476421672777
+    ],
+    "null_q95": 0.31209985056437534
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2026",
+    "treatment": "raw",
+    "model": "Gaussian Markov switching",
+    "truncation": null,
+    "construction": "price-weighted",
+    "S": 0.36581821894758093,
+    "p": 0.0015,
+    "exceedances": 2,
+    "replicates": 1999,
+    "mc_se": 0.0008653756409791069,
+    "mc_interval95": [
+      0.00020796327553713825,
+      0.003205786024556783
+    ],
+    "null_q95": 0.2300518225037395
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2026",
+    "treatment": "raw",
+    "model": "Gaussian Markov switching",
+    "truncation": null,
+    "construction": "own-price-path",
+    "S": 0.36581821894758093,
+    "p": 0.017,
+    "exceedances": 33,
+    "replicates": 1999,
+    "mc_se": 0.002890588175441116,
+    "mc_interval95": [
+      0.011598323154886302,
+      0.022815238017471488
+    ],
+    "null_q95": 0.2979509278305214
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2026",
+    "treatment": "mar_jun",
+    "model": "Gaussian Markov switching",
+    "truncation": null,
+    "construction": "price-weighted",
+    "S": 0.39833746658783314,
+    "p": 0.0005,
+    "exceedances": 0,
+    "replicates": 1999,
+    "mc_se": 0.0004998749843710925,
+    "mc_interval95": [
+      2.4560935072949544e-07,
+      0.0012556536929363307
+    ],
+    "null_q95": 0.22692179659973197
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2026",
+    "treatment": "mar_jun",
+    "model": "Gaussian Markov switching",
+    "truncation": null,
+    "construction": "own-price-path",
+    "S": 0.39833746658783314,
+    "p": 0.0095,
+    "exceedances": 18,
+    "replicates": 1999,
+    "mc_se": 0.002169072382379159,
+    "mc_interval95": [
+      0.005538119002969506,
+      0.013887952979657744
+    ],
+    "null_q95": 0.3002803398687309
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2019",
+    "treatment": "raw",
+    "model": "FIGARCH-t",
+    "truncation": 1000,
+    "construction": "price-weighted",
+    "S": 0.3190573397620775,
+    "p": 0.03,
+    "exceedances": 59,
+    "replicates": 1999,
+    "mc_se": 0.00381444622455213,
+    "mc_interval95": [
+      0.022761607965208437,
+      0.03762822690467346
+    ],
+    "null_q95": 0.292245028276643
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2019",
+    "treatment": "raw",
+    "model": "FIGARCH-t",
+    "truncation": 1000,
+    "construction": "own-price-path",
+    "S": 0.3190573397620775,
+    "p": 0.059,
+    "exceedances": 117,
+    "replicates": 1999,
+    "mc_se": 0.0052687284993630104,
+    "mc_interval95": [
+      0.04887175662923675,
+      0.06946370520596916
+    ],
+    "null_q95": 0.33464959634009134
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2019",
+    "treatment": "raw",
+    "model": "Gaussian Markov switching",
+    "truncation": null,
+    "construction": "price-weighted",
+    "S": 0.3190573397620775,
+    "p": 0.007,
+    "exceedances": 13,
+    "replicates": 1999,
+    "mc_se": 0.0018642692938521516,
+    "mc_interval95": [
+      0.003649934047638453,
+      0.010779447337266821
+    ],
+    "null_q95": 0.24670950026811989
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2019",
+    "treatment": "raw",
+    "model": "Gaussian Markov switching",
+    "truncation": null,
+    "construction": "own-price-path",
+    "S": 0.3190573397620775,
+    "p": 0.0545,
+    "exceedances": 108,
+    "replicates": 1999,
+    "mc_se": 0.005075911248239078,
+    "mc_interval95": [
+      0.0447551514403996,
+      0.06458878767964234
+    ],
+    "null_q95": 0.3239416653084118
+  },
+  {
+    "asset": "Brent",
+    "window": "Pre-2000",
+    "treatment": "raw",
+    "model": "FIGARCH-t",
+    "truncation": 1000,
+    "construction": "price-weighted",
+    "S": 0.21000507397523177,
+    "p": 0.238,
+    "exceedances": 475,
+    "replicates": 1999,
+    "mc_se": 0.00952249967182987,
+    "mc_interval95": [
+      0.21934924067294606,
+      0.2566475283607309
+    ],
+    "null_q95": 0.322432523361274
+  },
+  {
+    "asset": "Brent",
+    "window": "Pre-2000",
+    "treatment": "raw",
+    "model": "FIGARCH-t",
+    "truncation": 1000,
+    "construction": "own-price-path",
+    "S": 0.21000507397523177,
+    "p": 0.2625,
+    "exceedances": 524,
+    "replicates": 1999,
+    "mc_se": 0.009838540288071193,
+    "mc_interval95": [
+      0.24320575012671347,
+      0.2817446152669279
+    ],
+    "null_q95": 0.3355940432514602
+  },
+  {
+    "asset": "Brent",
+    "window": "Pre-2000",
+    "treatment": "raw",
+    "model": "Gaussian Markov switching",
+    "truncation": null,
+    "construction": "price-weighted",
+    "S": 0.21000507397523177,
+    "p": 0.087,
+    "exceedances": 173,
+    "replicates": 1999,
+    "mc_se": 0.006302023484564303,
+    "mc_interval95": [
+      0.07481467024238403,
+      0.09946793103575448
+    ],
+    "null_q95": 0.2441232863790521
+  },
+  {
+    "asset": "Brent",
+    "window": "Pre-2000",
+    "treatment": "raw",
+    "model": "Gaussian Markov switching",
+    "truncation": null,
+    "construction": "own-price-path",
+    "S": 0.21000507397523177,
+    "p": 0.2095,
+    "exceedances": 418,
+    "replicates": 1999,
+    "mc_se": 0.009099718402236412,
+    "mc_interval95": [
+      0.19170600635341575,
+      0.22734473858822504
+    ],
+    "null_q95": 0.3207176475465699
+  }
+]

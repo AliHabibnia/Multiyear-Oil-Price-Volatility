@@ -1,0 +1,70 @@
+Revision analysis protocol recorded 23 October 2026 before the new simulations
+
+Purpose: check the attached critique and prepare author-facing feedback for Rob.
+All work is retrospective. Neither the original analysis nor this revision is a
+preregistered forecast exercise. Keep all outcomes, including nonrejections.
+
+1. Reuse all 13,200 stored forecasts. Show the training-selected period first,
+   comparisons with every non-cycle benchmark, and an explicitly ex post best
+   benchmark. Add Clark-West for squared log error, with conditional validity
+   for the fixed-period nested comparison and a warning that period selection
+   is not covered by its standard reference distribution. Apply fixed-model
+   Holm adjustment over 12 comparisons. Keep HAC/block comparisons visible.
+2. Evaluate full, pre-2020, 2020-onward, 2021-onward, 2020-excluded and March-
+   April-2020-excluded losses. Deletion affects scoring, not model estimation.
+   Plot cumulative and 60-month rolling loss differences descriptively; do not
+   label these plots as a formal Giacomini-Rossi stability test.
+3. Calculate the AR companion eigenvalues, reciprocal polynomial roots and
+   theoretical spectral maximum. Compute the original specification's band-
+   family adjusted p separately from the global band-search test. Respect the
+   author's statement that the COVID rule was fixed before testing. Treat the
+   larger family as sensitivity to an undocumented selection history, not proof
+   of data mining.
+4. Independently fit and simulate FIGARCH-t and two-state Gaussian switching
+   returns, 1,999 paths, new seeds, 2,000 burn-in observations. Use the price-
+   weighted surrogate and report own-path checks. Include WTI/Brent post-2000
+   raw/masked and pre-COVID windows. Save all fits and simulation checks.
+5. Fit a multiplicative Student-t spline-scale GARCH with fixed cubic-spline
+   knot spacing of five years. The slow scale and GARCH dynamics are estimated
+   jointly. Simulate the short-run component conditional on the fitted slow
+   scale and use observed price weights. This is a conditional fitted-envelope
+   model, not a claim to have implemented a macroeconomic GARCH-MIDAS model.
+6. Match the median simulated 26.75-year band share to the observed masked WTI
+   share in two explicit designs: monthly log AR(2) plus a 42-month log sinusoid;
+   daily GARCH returns multiplied by exp(A*sin(calendar phase)/2). Calibration
+   and evaluation banks are independent, each with 1,999 paths. Report the
+   resulting 14-year power and independent long-window check. Amplitudes are
+   model-dependent calibrations, not identified estimates of a historical cycle.
+7. Add masked Brent, pre-COVID GARCH/GJR/EGARCH and long-block comparisons,
+   gasoline/heating-oil pre-2000 and masked rows. Audit gas endpoint, clipping,
+   gaps and boundary initialization rather than force a stationary fit.
+8. Report own band shares and GARCH reference p-values for all three exact
+   decomposition components. Interpret the negative cross term as aggregate
+   band-limited cancellation, not as identification of particular crash episodes.
+9. Retrospective essay scoring: use the named benchmark, current peak detector,
+   and a +/-9-month window around January 2014 and June 2018. Show unmasked
+   primary scores and masked sensitivity. The 2013 centre is an explicit
+   convention for a qualitative forecast. Neither score reproduces an original
+   numerical event definition, and two forecasts cannot establish forecast skill.
+10. Correct the original AR(1) masking asymmetry and calculate the exact t(6)
+    multiplier for a central 68% interval. Verify relevant journal scope and
+    literature using primary sources. Report p-values to three decimals in prose.
+
+Execution notes added after the initial stages
+
+The pre-2000 WTI FIGARCH fit reached d=1 and an extreme truncated initial
+variance. Direct exponentiation in the price-weighted construction overflowed.
+The calculation was rewritten in logs with a path-wide scale that cancels in S.
+No returns were clipped and no simulated paths were discarded. The null stage
+was rerun with the original revision seeds. That boundary row is diagnostic.
+
+Before a subsequent missing-window calculation, the original 87 bands and five
+start years were fixed for a pre-COVID sensitivity, using no duplicated COVID
+treatments. This yields 435 specifications, a 999-path calibration bank and a
+1,999-path evaluation bank for each asset. A masked-Brent monthly BIC lag search
+was added with the same 1-12 lag range as the first-pass procedure.
+
+The forecast-inference join was corrected so the fixed Clark-West Holm column
+appears only for log squared error, never for QLIKE or level squared error.
+The critique's suggestion to call the fixed-period performance an upper bound
+was not adopted: it has no mathematical upper-bound interpretation.

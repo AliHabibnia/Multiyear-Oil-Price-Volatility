@@ -1,0 +1,10 @@
+{
+  "checks": [
+    "Independent spectral formula agrees to 1e-12",
+    "Dollar identity and signed cross-spectral contributions reconcile",
+    "All 13200 forecasts have valid information cutoffs, 200 common targets and positive finite predictions",
+    "All 422 daily GARCH forecast-origin fits converged"
+  ],
+  "forecast_rows": 13200,
+  "garch_fits": 422
+}

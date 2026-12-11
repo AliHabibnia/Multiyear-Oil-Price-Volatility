@@ -1,0 +1,292 @@
+[
+  {
+    "asset": "WTI",
+    "window": "2000-2026",
+    "model": "FIGARCH-t",
+    "params": {
+      "mu": 0.08705143989799442,
+      "omega": 0.13963837723515954,
+      "phi": 0.2288229991089385,
+      "d": 0.5423540017821232,
+      "beta": 0.6764787163229286,
+      "nu": 6.12976315322862
+    },
+    "converged": true,
+    "loglikelihood": -14055.666064443665,
+    "warnings": [],
+    "simulation_checks": [
+      {
+        "truncation": 1000,
+        "burn": 2000,
+        "truncated_weight_sum": 0.9709031161802726,
+        "initial_variance": 14.833903726131203,
+        "implementation_check_max_error": 2.842170943040401e-14
+      },
+      {
+        "truncation": 2000,
+        "burn": 2000,
+        "truncated_weight_sum": 0.9800291639399064,
+        "initial_variance": 21.612533997749782,
+        "implementation_check_max_error": 1.4921397450962104e-13
+      }
+    ]
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2026",
+    "model": "Gaussian Markov switching",
+    "params": {
+      "p[0->0]": 0.9838562294439476,
+      "p[1->0]": 0.08555207813005812,
+      "const[0]": 0.08841415671940484,
+      "const[1]": -0.29990142931076963,
+      "sigma2[0]": 3.4916505019436523,
+      "sigma2[1]": 29.65550643634403
+    },
+    "converged": true,
+    "loglikelihood": -14334.806190519954,
+    "expected_duration_observations": [
+      61.94339770426755,
+      11.688786781774937
+    ],
+    "stationary_probability_low_state": 0.8412543799513291,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2019",
+    "model": "FIGARCH-t",
+    "params": {
+      "mu": 0.07717029342981706,
+      "omega": 0.10523617660705056,
+      "phi": 0.286791591580651,
+      "d": 0.4264168168389864,
+      "beta": 0.6400908773837312,
+      "nu": 6.602938727983806
+    },
+    "converged": true,
+    "loglikelihood": -10143.795077611394,
+    "warnings": [],
+    "simulation_checks": [
+      {
+        "truncation": 1000,
+        "burn": 2000,
+        "truncated_weight_sum": 0.9328903342830127,
+        "initial_variance": 4.356995693938919,
+        "implementation_check_max_error": 1.5987211554602254e-14
+      }
+    ]
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2019",
+    "model": "Gaussian Markov switching",
+    "params": {
+      "p[0->0]": 0.9810107767682494,
+      "p[1->0]": 0.053288646182692544,
+      "const[0]": 0.0890869210511004,
+      "const[1]": -0.17311949409153152,
+      "sigma2[0]": 2.885611632690134,
+      "sigma2[1]": 15.662128431133377
+    },
+    "converged": true,
+    "loglikelihood": -10307.575771179821,
+    "expected_duration_observations": [
+      52.66144843291796,
+      18.765723500868127
+    ],
+    "stationary_probability_low_state": 0.7372747234306827,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "window": "Pre-2000",
+    "model": "FIGARCH-t",
+    "params": {
+      "mu": 0.023573194662756883,
+      "omega": 0.05708391322105474,
+      "phi": 0.0,
+      "d": 0.9999999850988388,
+      "beta": 0.9118014264448905,
+      "nu": 4.629166026357955
+    },
+    "converged": true,
+    "loglikelihood": -6953.739140163758,
+    "warnings": [],
+    "simulation_checks": [
+      {
+        "truncation": 1000,
+        "burn": 2000,
+        "truncated_weight_sum": 0.9999999998292642,
+        "initial_variance": 3790772197.7231274,
+        "implementation_check_max_error": 4.263256414560601e-14
+      }
+    ]
+  },
+  {
+    "asset": "WTI",
+    "window": "Pre-2000",
+    "model": "Gaussian Markov switching",
+    "params": {
+      "p[0->0]": 0.9637765736191822,
+      "p[1->0]": 0.07013463493237296,
+      "const[0]": 0.009307358463369374,
+      "const[1]": 0.0002759178585383389,
+      "sigma2[0]": 2.10570357358973,
+      "sigma2[1]": 17.14707001591332
+    },
+    "converged": true,
+    "loglikelihood": -7095.086068600416,
+    "expected_duration_observations": [
+      27.60644422443574,
+      14.258290514583074
+    ],
+    "stationary_probability_low_state": 0.6594200201322655,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2026",
+    "model": "FIGARCH-t",
+    "params": {
+      "mu": 0.06629233721215377,
+      "omega": 0.15004928869787484,
+      "phi": 0.16297629751229076,
+      "d": 0.4739801413362596,
+      "beta": 0.5940040300538225,
+      "nu": 6.156605051593573
+    },
+    "converged": true,
+    "loglikelihood": -14034.239607516942,
+    "warnings": [],
+    "simulation_checks": [
+      {
+        "truncation": 1000,
+        "burn": 2000,
+        "truncated_weight_sum": 0.953720182401157,
+        "initial_variance": 7.985839542150753,
+        "implementation_check_max_error": 2.4868995751603507e-14
+      },
+      {
+        "truncation": 2000,
+        "burn": 2000,
+        "truncated_weight_sum": 0.9666876351394229,
+        "initial_variance": 11.094474947401332,
+        "implementation_check_max_error": 3.730349362740526e-14
+      }
+    ]
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2026",
+    "model": "Gaussian Markov switching",
+    "params": {
+      "p[0->0]": 0.9866263309668956,
+      "p[1->0]": 0.06808652738376099,
+      "const[0]": 0.07473826225335613,
+      "const[1]": -0.22847153237421663,
+      "sigma2[0]": 3.279831624886172,
+      "sigma2[1]": 22.99378553973778
+    },
+    "converged": true,
+    "loglikelihood": -14345.585193268522,
+    "expected_duration_observations": [
+      74.77379599604681,
+      14.687193464334406
+    ],
+    "stationary_probability_low_state": 0.8358257207647051,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2019",
+    "model": "FIGARCH-t",
+    "params": {
+      "mu": 0.054872521353273904,
+      "omega": 0.12213754909333376,
+      "phi": 0.21563850190796918,
+      "d": 0.4007714704340133,
+      "beta": 0.591672242569156,
+      "nu": 6.677903494877959
+    },
+    "converged": true,
+    "loglikelihood": -10114.25232748348,
+    "warnings": [],
+    "simulation_checks": [
+      {
+        "truncation": 1000,
+        "burn": 2000,
+        "truncated_weight_sum": 0.919113099262909,
+        "initial_variance": 3.6979590875296235,
+        "implementation_check_max_error": 2.042810365310288e-14
+      }
+    ]
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2019",
+    "model": "Gaussian Markov switching",
+    "params": {
+      "p[0->0]": 0.9667257446404187,
+      "p[1->0]": 0.04486921581446866,
+      "const[0]": 0.1450207519326664,
+      "const[1]": -0.14649845911926457,
+      "sigma2[0]": 2.063548339394073,
+      "sigma2[1]": 9.420064875339126
+    },
+    "converged": true,
+    "loglikelihood": -10297.1684278762,
+    "expected_duration_observations": [
+      30.053264579279343,
+      22.286995256055643
+    ],
+    "stationary_probability_low_state": 0.5741902060446085,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "window": "Pre-2000",
+    "model": "FIGARCH-t",
+    "params": {
+      "mu": 0.009940230469682792,
+      "omega": 0.149827994212667,
+      "phi": 0.18112657705672666,
+      "d": 0.6377468458864135,
+      "beta": 0.70834023381506,
+      "nu": 4.312036067606446
+    },
+    "converged": true,
+    "loglikelihood": -5605.087865871742,
+    "warnings": [],
+    "simulation_checks": [
+      {
+        "truncation": 1000,
+        "burn": 2000,
+        "truncated_weight_sum": 0.9860268182592447,
+        "initial_variance": 36.76386261938891,
+        "implementation_check_max_error": 3.907985046680551e-14
+      }
+    ]
+  },
+  {
+    "asset": "Brent",
+    "window": "Pre-2000",
+    "model": "Gaussian Markov switching",
+    "params": {
+      "p[0->0]": 0.9459634354950185,
+      "p[1->0]": 0.1013719130438178,
+      "const[0]": 0.0026287556510810224,
+      "const[1]": 0.04782619106419438,
+      "sigma2[0]": 1.8237138216422997,
+      "sigma2[1]": 14.899368403436874
+    },
+    "converged": true,
+    "loglikelihood": -5725.8715466504145,
+    "expected_duration_observations": [
+      18.50598773554178,
+      9.864665369072714
+    ],
+    "stationary_probability_low_state": 0.6522933281550637,
+    "warnings": []
+  }
+]

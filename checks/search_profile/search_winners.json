@@ -1,0 +1,51 @@
+{
+  "focal": {
+    "start": 2000,
+    "treatment": "mar_jun",
+    "band_lo": 3.0,
+    "band_hi": 4.5,
+    "S": 0.37024744292742695,
+    "z": 2.5116503163571324
+  },
+  "band_winner": {
+    "start": 2000,
+    "treatment": "mar_jun",
+    "band_lo": 2.75,
+    "band_hi": 3.75,
+    "S": 0.3791290343305997,
+    "z": 3.7329103442012896
+  },
+  "overall_winner": {
+    "start": 2004,
+    "treatment": "feb_jul",
+    "band_lo": 3.0,
+    "band_hi": 4.0,
+    "S": 0.40145892440166575,
+    "z": 4.265851653353856
+  },
+  "fixed": {
+    "exceedances": 38,
+    "n": 1999,
+    "p": 0.0195
+  },
+  "focal_adjusted_87": {
+    "exceedances": 411,
+    "n": 1999,
+    "p": 0.206
+  },
+  "focal_adjusted_2175": {
+    "exceedances": 696,
+    "n": 1999,
+    "p": 0.3485
+  },
+  "global_87": {
+    "exceedances": 73,
+    "n": 1999,
+    "p": 0.037
+  },
+  "global_2175": {
+    "exceedances": 80,
+    "n": 1999,
+    "p": 0.0405
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "asset": "WTI",
+    "S": 0.3020574022919312,
+    "p": 0.051,
+    "scope": "GARCH-t own-price-path",
+    "holm_six": 0.204
+  },
+  {
+    "asset": "Brent",
+    "S": 0.36581821894758093,
+    "p": 0.027,
+    "scope": "GARCH-t own-price-path",
+    "holm_six": 0.135
+  },
+  {
+    "asset": "Heating oil",
+    "S": 0.22607060497157005,
+    "p": 0.198,
+    "scope": "GARCH-t own-price-path",
+    "holm_six": 0.5940000000000001
+  },
+  {
+    "asset": "Gasoline",
+    "S": 0.3657157708430577,
+    "p": 0.02,
+    "scope": "GARCH-t own-price-path",
+    "holm_six": 0.12
+  },
+  {
+    "asset": "Propane",
+    "S": 0.15846236208014067,
+    "p": 0.3195,
+    "scope": "GARCH-t own-price-path",
+    "holm_six": 0.639
+  },
+  {
+    "asset": "Natural gas",
+    "S": 0.15675955049001014,
+    "p": 0.3535,
+    "scope": "Boundary GARCH, finite omega initialization",
+    "holm_six": 0.639
+  }
+]

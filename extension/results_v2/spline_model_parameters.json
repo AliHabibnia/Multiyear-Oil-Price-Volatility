@@ -1,0 +1,106 @@
+[
+  {
+    "asset": "WTI",
+    "mean_fixed_at_sample_mean": 0.027114427066018586,
+    "alpha": 0.07895186819167777,
+    "beta": 0.8977630143785418,
+    "persistence": 0.9767148825702195,
+    "nu": 6.612809542069183,
+    "spline_coefficients": [
+      2.5691643950537486,
+      2.327046492443145,
+      1.9207267823079734,
+      2.206576040844385,
+      0.3586268374627141,
+      2.3261169652258857,
+      1.9198771445396217,
+      1.48595119313093,
+      3.624149161990482
+    ],
+    "knots_years_since_start": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      5.0,
+      10.0,
+      15.0,
+      20.0,
+      25.0,
+      26.735661923242777,
+      26.735661923242777,
+      26.735661923242777,
+      26.735661923242777
+    ],
+    "n_spline_coefficients": 9,
+    "nll": 14040.208031952885,
+    "converged": true,
+    "gradient_max": 0.0009094947073003559,
+    "optimizer_attempts": [
+      {
+        "success": true,
+        "nll": 14040.208031952885,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      {
+        "success": true,
+        "nll": 14040.208032002683,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      }
+    ],
+    "recursion_check_error": 0.0,
+    "scope": "Full-sample estimated slow scale is held fixed across simulations; conditional fitted-envelope sensitivity."
+  },
+  {
+    "asset": "Brent",
+    "mean_fixed_at_sample_mean": 0.02536795804813172,
+    "alpha": 0.070479657288884,
+    "beta": 0.9089965645049604,
+    "persistence": 0.9794762217938444,
+    "nu": 6.406830409781665,
+    "spline_coefficients": [
+      1.9590048958916615,
+      2.5924437467312282,
+      1.7216027591693195,
+      2.3008116275531174,
+      -0.19133353160174285,
+      2.775364315011997,
+      1.232606734196006,
+      1.8546360442015153,
+      3.616439893749917
+    ],
+    "knots_years_since_start": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      5.0,
+      10.0,
+      15.0,
+      20.0,
+      25.0,
+      26.735661923242777,
+      26.735661923242777,
+      26.735661923242777,
+      26.735661923242777
+    ],
+    "n_spline_coefficients": 9,
+    "nll": 14019.501440454955,
+    "converged": true,
+    "gradient_max": 0.0005456968243802135,
+    "optimizer_attempts": [
+      {
+        "success": true,
+        "nll": 14019.501440454955,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      {
+        "success": true,
+        "nll": 14019.501440617756,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      }
+    ],
+    "recursion_check_error": 0.0,
+    "scope": "Full-sample estimated slow scale is held fixed across simulations; conditional fitted-envelope sensitivity."
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "original_adjusted_band_family": {
+    "p": 0.206,
+    "exceedances": 411,
+    "replicates": 1999,
+    "mc_se": 0.009043340090917736,
+    "mc_interval95": [
+      0.18831997316705973,
+      0.2237374000292293
+    ],
+    "null_q95": 3.5578762095319294
+  },
+  "global_band_search": {
+    "statistic": 3.7329103442012896,
+    "p": 0.037,
+    "exceedances": 73,
+    "replicates": 1999,
+    "mc_se": 0.0042208411483968455,
+    "mc_interval95": [
+      0.02895429375711988,
+      0.04542249938374264
+    ],
+    "null_q95": 3.5578762095319294
+  },
+  "original_adjusted_full_family": {
+    "statistic": 2.5116503163571324,
+    "p": 0.3485,
+    "exceedances": 696,
+    "replicates": 1999,
+    "mc_se": 0.010654758326682027,
+    "mc_interval95": [
+      0.32752206399120937,
+      0.3692654011040102
+    ],
+    "null_q95": 4.118601709811312
+  },
+  "global_full_family": {
+    "statistic": 4.265851653353856,
+    "p": 0.0405,
+    "exceedances": 80,
+    "replicates": 1999,
+    "mc_se": 0.004407933189148856,
+    "mc_interval95": [
+      0.032082617129992885,
+      0.049287626265826515
+    ],
+    "null_q95": 4.118601709811312
+  },
+  "fixed_common_generator": {
+    "S": 0.37024744292742695,
+    "p": 0.0195,
+    "exceedances": 38,
+    "replicates": 1999,
+    "mc_se": 0.0030919047527373806,
+    "mc_interval95": [
+      0.013697723761396616,
+      0.025711370304783012
+    ],
+    "null_q95": 0.3091987309047187
+  },
+  "author_mask_statement": "README explicitly states that the March-June mask was fixed before testing. No dated preregistration independently verified.",
+  "interpretation": "The global band p=.037 is not the original band adjusted p; the full family is a sensitivity exercise, not demonstrated selection history."
+}

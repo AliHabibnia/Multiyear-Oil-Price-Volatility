@@ -1,0 +1,17 @@
+3.0 WTI GARCH complete
+5.6 WTI GJR complete
+8.5 WTI EGARCH complete
+10.4 Brent GARCH complete
+11.8 Brent GJR complete
+13.5 Brent EGARCH complete
+13.5 joint search
+20.8 selection 0.0195 0.037 0.0405
+21.4 sieve complete
+21.4 decomposition complete
+21.4 cross WTI 0.0585
+21.5 cross Brent 0.029
+21.5 cross Natural gas None
+23.0 cross Heating oil 0.2175
+24.6 cross Gasoline 0.0205
+26.2 cross Propane 0.308
+26.3 all spectral analyses complete

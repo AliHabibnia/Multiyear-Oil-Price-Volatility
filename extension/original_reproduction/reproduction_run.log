@@ -1,0 +1,37 @@
+     index     period  covid_masked  dominant_period_yr  band_share  p_ar1   ar1  p_garch  garch_band_share_95  p_shuffle
+0  nominal  2000-2026          True                3.45       0.370  0.031  0.67    0.013                0.313      0.014
+1  nominal  2000-2026         False               11.77       0.302  0.053  0.59    0.069                0.319      0.027
+2  nominal  1986-1999         False                6.56       0.169  0.340  0.64    0.383                0.334      0.249
+3  nominal  2000-2019         False               11.77       0.303  0.095  0.72    0.090                0.352      0.027
+         index     period  covid_masked  dominant_period_yr  band_share  p_ar1   ar1  p_garch  garch_band_share_95  p_shuffle
+0      nominal  1986-1999         False                6.56       0.169  0.340  0.64    0.383                0.334      0.249
+1      nominal  2000-2026          True                3.45       0.370  0.031  0.67    0.013                0.313      0.014
+2      nominal  2000-2019         False               11.77       0.303  0.095  0.72    0.090                0.352      0.027
+3         real  1986-1999         False                6.56       0.170  0.337  0.64    0.419                0.309        NaN
+4         real  2000-2026          True                3.45       0.365  0.024  0.67    0.024                0.311        NaN
+5         real  2000-2019         False               11.77       0.302  0.089  0.70    0.128                0.357        NaN
+6   normalized  1986-1999         False                6.32       0.166  0.380  0.64    0.553                0.372        NaN
+7   normalized  2000-2026          True                3.45       0.399  0.013  0.60    0.038                0.376        NaN
+8   normalized  2000-2019         False                3.31       0.340  0.043  0.55    0.148                0.421        NaN
+9          pct  1986-1999         False                2.99       0.212  0.240  0.63    0.311                0.367        NaN
+10         pct  2000-2026          True                6.44       0.276  0.097  0.60    0.096                0.312        NaN
+11         pct  2000-2019         False                6.69       0.213  0.210  0.62    0.347                0.385        NaN
+      index     period covid_masked  dominant_period_yr  band_share  p_ar1   ar1  p_garch  garch_band_share_95                                     test
+0   nominal  1996-2026         True                3.45       0.346  0.046  0.68    0.037                0.322                               Start 1996
+1   nominal  1998-2026         True                3.45       0.356  0.027  0.68    0.020                0.293                               Start 1998
+2   nominal  2000-2026         True                3.45       0.370  0.027  0.67    0.020                0.295                               Start 2000
+3   nominal  2002-2026         True                3.45       0.388  0.020  0.67    0.017                0.322                               Start 2002
+4   nominal  2004-2026         True                3.48       0.407  0.015  0.67    0.007                0.301                               Start 2004
+5       NaN        NaN          NaN               11.77       0.343  0.036   NaN      NaN                  NaN                  Mask 2020-04 to 2020-04
+6       NaN        NaN          NaN                3.45       0.367  0.029   NaN      NaN                  NaN                  Mask 2020-03 to 2020-05
+7       NaN        NaN          NaN                3.45       0.370  0.032   NaN      NaN                  NaN                  Mask 2020-03 to 2020-06
+8       NaN        NaN          NaN                3.45       0.373  0.024   NaN      NaN                  NaN                  Mask 2020-02 to 2020-07
+9       NaN        NaN          NaN               11.77       0.349  0.040   NaN      NaN                  NaN  Winsorize daily at 99.5th pct (no mask)
+10      NaN        NaN          NaN                3.45       0.508  0.037   NaN      NaN                  NaN                          Band 2.5-5.0 yr
+11      NaN        NaN          NaN                3.45       0.360  0.014   NaN      NaN                  NaN                          Band 3.0-4.0 yr
+12      NaN        NaN          NaN                3.45       0.370  0.038   NaN      NaN                  NaN                          Band 3.0-4.5 yr
+13      NaN        NaN          NaN                3.45       0.152  0.195   NaN      NaN                  NaN                          Band 3.5-4.5 yr
+[{'peak': '1990-11', 'level': 1.28, 'onset': '1989-05', 'lead_months': 18}, {'peak': '2000-10', 'level': 0.81, 'onset': '1999-05', 'lead_months': 17}, {'peak': '2003-04', 'level': 1.1, 'onset': '2003-01', 'lead_months': 3, 'interval_yr': 2.5}, {'peak': '2008-09', 'level': 3.02, 'onset': '2007-10', 'lead_months': 11, 'interval_yr': 5.42}, {'peak': '2011-08', 'level': 2.02, 'onset': '2011-05', 'lead_months': 3, 'interval_yr': 2.92}, {'peak': '2014-12', 'level': 1.48, 'onset': '2014-11', 'lead_months': 1, 'interval_yr': 3.33}, {'peak': '2018-10', 'level': 1.01, 'onset': '2018-06', 'lead_months': 4, 'interval_yr': 3.83}, {'peak': '2022-06', 'level': 2.86, 'onset': '2021-03', 'lead_months': 15, 'interval_yr': 3.67}, {'peak': '2026-06', 'level': 2.96, 'onset': '2026-03', 'lead_months': 3, 'interval_yr': 4.0}]
+{'period': 3.68, 'resid_sd_yr': 0.54, 'next_peak': 2029.94, 'pi68': [2029.26, 2030.63], 'pi95': [2028.27, 2031.61], 'mean_interval': 3.67, 'sd_interval': 0.93, 'median_lead_months': 3.5}
+{'nominal': {'sig_runs': ['2007-01 to 2011-04', '2020-03 to 2026-04'], 'pct_months_sig_inside_coi': {'1986-1999': 0.0, '2000-2026': 26.9}, 'sig_level': 0.22, 'ar1': 0.68}, 'normalized': {'sig_runs': ['1989-03 to 1992-09', '2021-03 to 2024-07'], 'pct_months_sig_inside_coi': {'1986-1999': 18.7, '2000-2026': 2.3}, 'sig_level': 0.187, 'ar1': 0.62}, 'pct': {'sig_runs': [], 'pct_months_sig_inside_coi': {'1986-1999': 0.0, '2000-2026': 0.0}, 'sig_level': 0.186, 'ar1': 0.62}}
+done

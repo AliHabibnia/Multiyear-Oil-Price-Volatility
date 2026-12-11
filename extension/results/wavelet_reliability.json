@@ -1,0 +1,56 @@
+[
+  {
+    "window": "1986-1999",
+    "coi_cutoff_years": 3.75,
+    "reliable_months": 107,
+    "significant_months": 0,
+    "fraction": 0.0,
+    "reliable_start": "1991-02-28",
+    "reliable_end": "1999-12-31"
+  },
+  {
+    "window": "2000-2026",
+    "coi_cutoff_years": 3.75,
+    "reliable_months": 260,
+    "significant_months": 70,
+    "fraction": 0.2692307692307692,
+    "reliable_start": "2000-01-31",
+    "reliable_end": "2021-08-31"
+  },
+  {
+    "window": "1986-1999",
+    "coi_cutoff_years": 4.3729455284432825,
+    "reliable_months": 97,
+    "significant_months": 0,
+    "fraction": 0.0,
+    "reliable_start": "1991-12-31",
+    "reliable_end": "1999-12-31"
+  },
+  {
+    "window": "2000-2026",
+    "coi_cutoff_years": 4.3729455284432825,
+    "reliable_months": 250,
+    "significant_months": 60,
+    "fraction": 0.24,
+    "reliable_start": "2000-01-31",
+    "reliable_end": "2020-10-31"
+  },
+  {
+    "window": "1986-1999",
+    "coi_cutoff_years": 4.5,
+    "reliable_months": 95,
+    "significant_months": 0,
+    "fraction": 0.0,
+    "reliable_start": "1992-02-29",
+    "reliable_end": "1999-12-31"
+  },
+  {
+    "window": "2000-2026",
+    "coi_cutoff_years": 4.5,
+    "reliable_months": 248,
+    "significant_months": 58,
+    "fraction": 0.23387096774193547,
+    "reliable_start": "2000-01-31",
+    "reliable_end": "2020-08-31"
+  }
+]

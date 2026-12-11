@@ -1,0 +1,5160 @@
+[
+  {
+    "asset": "WTI",
+    "origin": "2009-01-31",
+    "params": {
+      "omega": 0.004070320402379556,
+      "alpha[1]": 0.046487456826621795,
+      "beta[1]": 0.9535125429644272,
+      "nu": 6.421546683944156
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2009-02-28",
+    "params": {
+      "omega": 0.00429917306353504,
+      "alpha[1]": 0.0479462901314424,
+      "beta[1]": 0.9520537098594365,
+      "nu": 6.39731330232643
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2009-03-31",
+    "params": {
+      "omega": 0.004088310049267595,
+      "alpha[1]": 0.046922797721482085,
+      "beta[1]": 0.9530772022544179,
+      "nu": 6.470043080445097
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2009-04-30",
+    "params": {
+      "omega": 0.004189030946844647,
+      "alpha[1]": 0.04745926289304248,
+      "beta[1]": 0.9525407371069575,
+      "nu": 6.420181421297258
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2009-05-31",
+    "params": {
+      "omega": 0.004355323709257556,
+      "alpha[1]": 0.04782531394902835,
+      "beta[1]": 0.9518928531292314,
+      "nu": 6.502932682397541
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2009-06-30",
+    "params": {
+      "omega": 0.004121022001930721,
+      "alpha[1]": 0.04681086708672344,
+      "beta[1]": 0.9529376836641396,
+      "nu": 6.6083639009844
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2009-07-31",
+    "params": {
+      "omega": 0.003900995496169197,
+      "alpha[1]": 0.04635437457205295,
+      "beta[1]": 0.9536456254279716,
+      "nu": 6.650518465228889
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2009-08-31",
+    "params": {
+      "omega": 0.0038068757015264684,
+      "alpha[1]": 0.045661521493645885,
+      "beta[1]": 0.9543313588589353,
+      "nu": 6.639958141577095
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "WTI",
+    "origin": "2009-09-30",
+    "params": {
+      "omega": 0.0037460960649025074,
+      "alpha[1]": 0.04526027195153946,
+      "beta[1]": 0.9547397280399227,
+      "nu": 6.692743716025153
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2009-10-31",
+    "params": {
+      "omega": 0.0036208386446094625,
+      "alpha[1]": 0.04463296751025563,
+      "beta[1]": 0.9553670324898875,
+      "nu": 6.74311891191119
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2009-11-30",
+    "params": {
+      "omega": 0.0035407019862674052,
+      "alpha[1]": 0.044350290267655565,
+      "beta[1]": 0.9556430259431627,
+      "nu": 6.815266529323087
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "WTI",
+    "origin": "2009-12-31",
+    "params": {
+      "omega": 0.003635634134004354,
+      "alpha[1]": 0.044257591345558664,
+      "beta[1]": 0.9554944543614374,
+      "nu": 6.860820285780508
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2010-01-31",
+    "params": {
+      "omega": 0.0036695413307522413,
+      "alpha[1]": 0.04417577622947251,
+      "beta[1]": 0.9554239812736183,
+      "nu": 6.933957969390602
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2010-02-28",
+    "params": {
+      "omega": 0.003445637624699887,
+      "alpha[1]": 0.04376591202340551,
+      "beta[1]": 0.9561949046279157,
+      "nu": 6.961558520361224
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2010-03-31",
+    "params": {
+      "omega": 0.003502637792473413,
+      "alpha[1]": 0.04338931946305787,
+      "beta[1]": 0.9563167291958908,
+      "nu": 7.020031469622138
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2010-04-30",
+    "params": {
+      "omega": 0.003450574387821667,
+      "alpha[1]": 0.04301712453572617,
+      "beta[1]": 0.9566642795967647,
+      "nu": 7.095617204388903
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2010-05-31",
+    "params": {
+      "omega": 0.003754773287903834,
+      "alpha[1]": 0.045345414270786435,
+      "beta[1]": 0.9546545857291865,
+      "nu": 7.021702496110142
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2010-06-30",
+    "params": {
+      "omega": 0.0035633117093109255,
+      "alpha[1]": 0.04411057083700382,
+      "beta[1]": 0.9558894291645952,
+      "nu": 6.981689945738924
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2010-07-31",
+    "params": {
+      "omega": 0.0036341025995470506,
+      "alpha[1]": 0.044387667637902764,
+      "beta[1]": 0.9555172333011228,
+      "nu": 6.98259501105416
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "WTI",
+    "origin": "2010-08-31",
+    "params": {
+      "omega": 0.0035333200477145033,
+      "alpha[1]": 0.043761472222776716,
+      "beta[1]": 0.9561300582627608,
+      "nu": 7.051347317245969
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2010-09-30",
+    "params": {
+      "omega": 0.003496863583387487,
+      "alpha[1]": 0.04343260997227558,
+      "beta[1]": 0.9563925709862252,
+      "nu": 7.1386516884114455
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2010-10-31",
+    "params": {
+      "omega": 0.003427982393528365,
+      "alpha[1]": 0.0432094755590444,
+      "beta[1]": 0.9566810135599932,
+      "nu": 7.190079700475077
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2010-11-30",
+    "params": {
+      "omega": 0.0033662075793236307,
+      "alpha[1]": 0.04297629884182146,
+      "beta[1]": 0.956966882839793,
+      "nu": 7.224932893100664
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2010-12-31",
+    "params": {
+      "omega": 0.0035675149090838355,
+      "alpha[1]": 0.04336337819355859,
+      "beta[1]": 0.956257362109822,
+      "nu": 7.220267991543669
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2011-01-31",
+    "params": {
+      "omega": 0.003442551201510821,
+      "alpha[1]": 0.04347134049415579,
+      "beta[1]": 0.956527395404448,
+      "nu": 7.243841455918836
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2011-02-28",
+    "params": {
+      "omega": 0.0034340437150753404,
+      "alpha[1]": 0.042099895272036066,
+      "beta[1]": 0.957900104733113,
+      "nu": 6.933136448892942
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2011-03-31",
+    "params": {
+      "omega": 0.003392187276844819,
+      "alpha[1]": 0.0418998747645357,
+      "beta[1]": 0.9581001252503303,
+      "nu": 6.944526188074928
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "WTI",
+    "origin": "2011-04-30",
+    "params": {
+      "omega": 0.0033628606172047514,
+      "alpha[1]": 0.04152104095931634,
+      "beta[1]": 0.9584789590900648,
+      "nu": 6.928872334833562
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "WTI",
+    "origin": "2011-05-31",
+    "params": {
+      "omega": 0.003762903313436485,
+      "alpha[1]": 0.04390990543905133,
+      "beta[1]": 0.9560900919921249,
+      "nu": 6.940203657544425
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "WTI",
+    "origin": "2011-06-30",
+    "params": {
+      "omega": 0.0036914314170186195,
+      "alpha[1]": 0.04356733106582854,
+      "beta[1]": 0.9564326711647855,
+      "nu": 6.966153031799407
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2011-07-31",
+    "params": {
+      "omega": 0.003641047499145487,
+      "alpha[1]": 0.0431573502129829,
+      "beta[1]": 0.9568426498864413,
+      "nu": 6.917389976639962
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "WTI",
+    "origin": "2011-08-31",
+    "params": {
+      "omega": 0.0036010386178980318,
+      "alpha[1]": 0.04272420836304685,
+      "beta[1]": 0.9572757911245843,
+      "nu": 6.889539257571329
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "WTI",
+    "origin": "2011-09-30",
+    "params": {
+      "omega": 0.0035291851843753125,
+      "alpha[1]": 0.04226387210085178,
+      "beta[1]": 0.9577361282958843,
+      "nu": 6.91462355648409
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2011-10-31",
+    "params": {
+      "omega": 0.0034611032214707416,
+      "alpha[1]": 0.042044276006688384,
+      "beta[1]": 0.957955727214806,
+      "nu": 6.979871814109081
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "WTI",
+    "origin": "2011-11-30",
+    "params": {
+      "omega": 0.0034792650940347063,
+      "alpha[1]": 0.04225040638887075,
+      "beta[1]": 0.957749593188995,
+      "nu": 6.962304962282053
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "WTI",
+    "origin": "2011-12-31",
+    "params": {
+      "omega": 0.0034482242084331767,
+      "alpha[1]": 0.041827746522145416,
+      "beta[1]": 0.9581722533745558,
+      "nu": 6.906299224264235
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2012-01-31",
+    "params": {
+      "omega": 0.0035657691324499003,
+      "alpha[1]": 0.042657359658435645,
+      "beta[1]": 0.9573426403414026,
+      "nu": 6.845033175655482
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2012-02-29",
+    "params": {
+      "omega": 0.0035093216554976723,
+      "alpha[1]": 0.0425476050455808,
+      "beta[1]": 0.9574523949544477,
+      "nu": 6.908002815920066
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2012-03-31",
+    "params": {
+      "omega": 0.003397061319279118,
+      "alpha[1]": 0.04192991566707153,
+      "beta[1]": 0.9580700843346229,
+      "nu": 7.011693396715362
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "WTI",
+    "origin": "2012-04-30",
+    "params": {
+      "omega": 0.003448889889639085,
+      "alpha[1]": 0.04225059231819344,
+      "beta[1]": 0.9576649231621902,
+      "nu": 7.060940881127589
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "WTI",
+    "origin": "2012-05-31",
+    "params": {
+      "omega": 0.003300816934787526,
+      "alpha[1]": 0.04123716849911922,
+      "beta[1]": 0.9587628315067295,
+      "nu": 7.035779815367265
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2012-06-30",
+    "params": {
+      "omega": 0.003468586085871202,
+      "alpha[1]": 0.04124085604246718,
+      "beta[1]": 0.9587591430781277,
+      "nu": 6.904713809915016
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "WTI",
+    "origin": "2012-07-31",
+    "params": {
+      "omega": 0.0034170204054648967,
+      "alpha[1]": 0.04098833450240126,
+      "beta[1]": 0.9590116651253716,
+      "nu": 6.907274439410368
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2012-08-31",
+    "params": {
+      "omega": 0.0035183168301156343,
+      "alpha[1]": 0.041687271587682616,
+      "beta[1]": 0.9583127284122988,
+      "nu": 6.814773529717471
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2012-09-30",
+    "params": {
+      "omega": 0.00358019347668589,
+      "alpha[1]": 0.04185169727092366,
+      "beta[1]": 0.9580972899073897,
+      "nu": 6.797977965556827
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2012-10-31",
+    "params": {
+      "omega": 0.0035426264290961493,
+      "alpha[1]": 0.04143886403100994,
+      "beta[1]": 0.9585260461655029,
+      "nu": 6.743179011269887
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2012-11-30",
+    "params": {
+      "omega": 0.003436673340174861,
+      "alpha[1]": 0.04066392097274534,
+      "beta[1]": 0.9593360790272583,
+      "nu": 6.726696940431838
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2012-12-31",
+    "params": {
+      "omega": 0.0035144453758427993,
+      "alpha[1]": 0.04081637088843493,
+      "beta[1]": 0.9590560070226354,
+      "nu": 6.729040178709807
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "WTI",
+    "origin": "2013-01-31",
+    "params": {
+      "omega": 0.0037730720553278045,
+      "alpha[1]": 0.042230653696195795,
+      "beta[1]": 0.9574372326367837,
+      "nu": 6.732480290557673
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2013-02-28",
+    "params": {
+      "omega": 0.0037716103917787218,
+      "alpha[1]": 0.04207712984004992,
+      "beta[1]": 0.9575460408426306,
+      "nu": 6.7378409771324606
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2013-03-31",
+    "params": {
+      "omega": 0.003789630413442279,
+      "alpha[1]": 0.04208270281751024,
+      "beta[1]": 0.9574428249032784,
+      "nu": 6.802453298953496
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2013-04-30",
+    "params": {
+      "omega": 0.004038897333435173,
+      "alpha[1]": 0.04295615233358979,
+      "beta[1]": 0.9566908386743881,
+      "nu": 6.832664262407787
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2013-05-31",
+    "params": {
+      "omega": 0.004066523546600648,
+      "alpha[1]": 0.04296032364963281,
+      "beta[1]": 0.9566451475813914,
+      "nu": 6.849580818290675
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2013-06-30",
+    "params": {
+      "omega": 0.004014846031937403,
+      "alpha[1]": 0.042485378299178936,
+      "beta[1]": 0.9571146690612707,
+      "nu": 6.806626212442975
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2013-07-31",
+    "params": {
+      "omega": 0.0040387267345723815,
+      "alpha[1]": 0.04266835288535077,
+      "beta[1]": 0.9569743221706124,
+      "nu": 6.866395304642899
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2013-08-31",
+    "params": {
+      "omega": 0.004003500448665874,
+      "alpha[1]": 0.04258158525203286,
+      "beta[1]": 0.9571496998281125,
+      "nu": 6.871671613117146
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2013-09-30",
+    "params": {
+      "omega": 0.004014387332210756,
+      "alpha[1]": 0.04266499033102478,
+      "beta[1]": 0.9570385282121104,
+      "nu": 6.929309609187101
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2013-10-31",
+    "params": {
+      "omega": 0.004013252437657773,
+      "alpha[1]": 0.04247768981316063,
+      "beta[1]": 0.9571191428201051,
+      "nu": 7.003515330342922
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2013-11-30",
+    "params": {
+      "omega": 0.004031245872384861,
+      "alpha[1]": 0.04242627929555061,
+      "beta[1]": 0.9570760407667903,
+      "nu": 7.023586264105936
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2013-12-31",
+    "params": {
+      "omega": 0.004087740109634371,
+      "alpha[1]": 0.04288382000255523,
+      "beta[1]": 0.9565127176143874,
+      "nu": 7.038367469876108
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2014-01-31",
+    "params": {
+      "omega": 0.004017912564146166,
+      "alpha[1]": 0.04201095119216153,
+      "beta[1]": 0.9574205565986824,
+      "nu": 7.043184346454433
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2014-02-28",
+    "params": {
+      "omega": 0.003951559213031129,
+      "alpha[1]": 0.04169183905422047,
+      "beta[1]": 0.9577054012096016,
+      "nu": 7.01202516436495
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2014-03-31",
+    "params": {
+      "omega": 0.003990621834600942,
+      "alpha[1]": 0.041636892317309424,
+      "beta[1]": 0.9577554670131664,
+      "nu": 7.047911106754709
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2014-04-30",
+    "params": {
+      "omega": 0.00394301863068895,
+      "alpha[1]": 0.04115787104555949,
+      "beta[1]": 0.9582478003774393,
+      "nu": 7.019541930977223
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2014-05-31",
+    "params": {
+      "omega": 0.003911895725776375,
+      "alpha[1]": 0.040994709154647965,
+      "beta[1]": 0.9583197092328406,
+      "nu": 7.056752814898931
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2014-06-30",
+    "params": {
+      "omega": 0.003784162567806424,
+      "alpha[1]": 0.04092337224021323,
+      "beta[1]": 0.9584143086347225,
+      "nu": 6.98927636382584
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2014-07-31",
+    "params": {
+      "omega": 0.004187537835693307,
+      "alpha[1]": 0.04204180296799572,
+      "beta[1]": 0.9575588780291192,
+      "nu": 6.805231271974645
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2014-08-31",
+    "params": {
+      "omega": 0.004009138181029598,
+      "alpha[1]": 0.04062874149702237,
+      "beta[1]": 0.9588717857632114,
+      "nu": 6.815885095058321
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2014-09-30",
+    "params": {
+      "omega": 0.003988724317437441,
+      "alpha[1]": 0.04075860256944811,
+      "beta[1]": 0.9588711925022589,
+      "nu": 6.7735213580369455
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2014-10-31",
+    "params": {
+      "omega": 0.003947402962137022,
+      "alpha[1]": 0.040232348552774896,
+      "beta[1]": 0.9593526549974398,
+      "nu": 6.752384835616835
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2014-11-30",
+    "params": {
+      "omega": 0.0038267250146733285,
+      "alpha[1]": 0.040083812266284706,
+      "beta[1]": 0.9598023974897137,
+      "nu": 6.598617639017788
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2014-12-31",
+    "params": {
+      "omega": 0.003850938382313773,
+      "alpha[1]": 0.040084630027056464,
+      "beta[1]": 0.9597154959394996,
+      "nu": 6.658295053249335
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2015-01-31",
+    "params": {
+      "omega": 0.00379021823547236,
+      "alpha[1]": 0.040201868961856686,
+      "beta[1]": 0.9596473383180522,
+      "nu": 6.728069596727496
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2015-02-28",
+    "params": {
+      "omega": 0.0037506672874308704,
+      "alpha[1]": 0.04034524299291431,
+      "beta[1]": 0.9595654538755082,
+      "nu": 6.7570201492174204
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2015-03-31",
+    "params": {
+      "omega": 0.003861416152170416,
+      "alpha[1]": 0.04019055944792393,
+      "beta[1]": 0.959519421765491,
+      "nu": 6.781794615698577
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2015-04-30",
+    "params": {
+      "omega": 0.0038668001368201803,
+      "alpha[1]": 0.04004992060616488,
+      "beta[1]": 0.9596016016114387,
+      "nu": 6.803836986249304
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2015-05-31",
+    "params": {
+      "omega": 0.003948407235723132,
+      "alpha[1]": 0.04016290521457513,
+      "beta[1]": 0.959380684145058,
+      "nu": 6.827075292400838
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2015-06-30",
+    "params": {
+      "omega": 0.004122161214718278,
+      "alpha[1]": 0.04074894542566973,
+      "beta[1]": 0.9586047890097904,
+      "nu": 6.864856448289726
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2015-07-31",
+    "params": {
+      "omega": 0.003998296257296747,
+      "alpha[1]": 0.039801576646973695,
+      "beta[1]": 0.9595916023333181,
+      "nu": 6.784005483986676
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2015-08-31",
+    "params": {
+      "omega": 0.004003409747823393,
+      "alpha[1]": 0.04034921171068358,
+      "beta[1]": 0.9593033470702811,
+      "nu": 6.740884553045979
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2015-09-30",
+    "params": {
+      "omega": 0.004013411788786506,
+      "alpha[1]": 0.04010572148714363,
+      "beta[1]": 0.9594663526670154,
+      "nu": 6.749464445251976
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2015-10-31",
+    "params": {
+      "omega": 0.0040664682024064685,
+      "alpha[1]": 0.03992712815706549,
+      "beta[1]": 0.9595182631368223,
+      "nu": 6.732165211423516
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2015-11-30",
+    "params": {
+      "omega": 0.0041544295227026835,
+      "alpha[1]": 0.04022047262102787,
+      "beta[1]": 0.959092456844088,
+      "nu": 6.766921325936171
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2015-12-31",
+    "params": {
+      "omega": 0.004117106763481515,
+      "alpha[1]": 0.03986203199755634,
+      "beta[1]": 0.9594126937306564,
+      "nu": 6.815945735421905
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2016-01-31",
+    "params": {
+      "omega": 0.004186892156521144,
+      "alpha[1]": 0.04033612822810412,
+      "beta[1]": 0.9590697152343828,
+      "nu": 6.8632492870427
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2016-02-29",
+    "params": {
+      "omega": 0.004240539806565671,
+      "alpha[1]": 0.04072870352542049,
+      "beta[1]": 0.9586721146180794,
+      "nu": 6.924557180205654
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2016-03-31",
+    "params": {
+      "omega": 0.004209023619998483,
+      "alpha[1]": 0.04043478987720534,
+      "beta[1]": 0.9589303443403132,
+      "nu": 6.946536750881573
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2016-04-30",
+    "params": {
+      "omega": 0.004161844026974376,
+      "alpha[1]": 0.04018176254804028,
+      "beta[1]": 0.959204079011659,
+      "nu": 6.9550992237216915
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2016-05-31",
+    "params": {
+      "omega": 0.004339794972913812,
+      "alpha[1]": 0.04087723631333321,
+      "beta[1]": 0.9583130201575204,
+      "nu": 6.949079070172583
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2016-06-30",
+    "params": {
+      "omega": 0.004380693634854748,
+      "alpha[1]": 0.04084774397051307,
+      "beta[1]": 0.9583926784258403,
+      "nu": 6.984048620252462
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2016-07-31",
+    "params": {
+      "omega": 0.004393175653636607,
+      "alpha[1]": 0.04081254206965438,
+      "beta[1]": 0.9583635809601727,
+      "nu": 6.995132829092126
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2016-08-31",
+    "params": {
+      "omega": 0.004383068849965153,
+      "alpha[1]": 0.040608038881875246,
+      "beta[1]": 0.958512750799772,
+      "nu": 7.083788052432287
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2016-09-30",
+    "params": {
+      "omega": 0.004401119544596362,
+      "alpha[1]": 0.04054193525111094,
+      "beta[1]": 0.958585358916931,
+      "nu": 7.1514347689963405
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2016-10-31",
+    "params": {
+      "omega": 0.004384576266362016,
+      "alpha[1]": 0.04036117663787706,
+      "beta[1]": 0.9586762885396545,
+      "nu": 7.17614712145878
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2016-11-30",
+    "params": {
+      "omega": 0.004388167875989552,
+      "alpha[1]": 0.04015647478413047,
+      "beta[1]": 0.9589998043594969,
+      "nu": 7.068712911871808
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2016-12-31",
+    "params": {
+      "omega": 0.004296389039722702,
+      "alpha[1]": 0.039590850445739276,
+      "beta[1]": 0.9594655053763974,
+      "nu": 7.069006057814004
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2017-01-31",
+    "params": {
+      "omega": 0.004285199522142352,
+      "alpha[1]": 0.039640136201700774,
+      "beta[1]": 0.9593635087718452,
+      "nu": 7.092482897385647
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2017-02-28",
+    "params": {
+      "omega": 0.0042874621820668925,
+      "alpha[1]": 0.040734475572577075,
+      "beta[1]": 0.9582586444596292,
+      "nu": 7.094558670873766
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2017-03-31",
+    "params": {
+      "omega": 0.004214660232800109,
+      "alpha[1]": 0.03990856238296334,
+      "beta[1]": 0.9590927137021624,
+      "nu": 7.046759135340139
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2017-04-30",
+    "params": {
+      "omega": 0.004020648372137666,
+      "alpha[1]": 0.039972288605404624,
+      "beta[1]": 0.9591128925551272,
+      "nu": 7.010106243126866
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2017-05-31",
+    "params": {
+      "omega": 0.004174234664347864,
+      "alpha[1]": 0.03961767741824971,
+      "beta[1]": 0.9594184087892681,
+      "nu": 6.976613114950144
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2017-06-30",
+    "params": {
+      "omega": 0.00400946542170585,
+      "alpha[1]": 0.03906594301179711,
+      "beta[1]": 0.9599947009064336,
+      "nu": 6.949391049157126
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2017-07-31",
+    "params": {
+      "omega": 0.003964292560743438,
+      "alpha[1]": 0.03893842884525028,
+      "beta[1]": 0.9600883711011923,
+      "nu": 6.9856600490018534
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2017-08-31",
+    "params": {
+      "omega": 0.004095953344332735,
+      "alpha[1]": 0.038879480451721106,
+      "beta[1]": 0.9600358835518958,
+      "nu": 7.048498450630599
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2017-09-30",
+    "params": {
+      "omega": 0.0039497186525250284,
+      "alpha[1]": 0.0385989419056212,
+      "beta[1]": 0.9603508292257773,
+      "nu": 7.039475482909932
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2017-10-31",
+    "params": {
+      "omega": 0.0038618076557509805,
+      "alpha[1]": 0.03840838934244662,
+      "beta[1]": 0.9605476233590485,
+      "nu": 7.051820688868981
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2017-11-30",
+    "params": {
+      "omega": 0.0038633057404149447,
+      "alpha[1]": 0.038408308809447476,
+      "beta[1]": 0.9605475483652323,
+      "nu": 7.051820761687209
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2017-12-31",
+    "params": {
+      "omega": 0.00376771997128856,
+      "alpha[1]": 0.03797639855197307,
+      "beta[1]": 0.9609576976446195,
+      "nu": 7.074796978846235
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2018-01-31",
+    "params": {
+      "omega": 0.003694240632469816,
+      "alpha[1]": 0.03782421418357377,
+      "beta[1]": 0.961108285172566,
+      "nu": 7.09801326485602
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2018-02-28",
+    "params": {
+      "omega": 0.004112972690879128,
+      "alpha[1]": 0.03813586513498443,
+      "beta[1]": 0.9605910914673726,
+      "nu": 7.141288002619026
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2018-03-31",
+    "params": {
+      "omega": 0.004303380308472446,
+      "alpha[1]": 0.03848870653872729,
+      "beta[1]": 0.9601522462382803,
+      "nu": 7.194800853290921
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2018-04-30",
+    "params": {
+      "omega": 0.004317345499020116,
+      "alpha[1]": 0.0384615442404136,
+      "beta[1]": 0.9601606197770206,
+      "nu": 7.1896507856052905
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2018-05-31",
+    "params": {
+      "omega": 0.004429991200512165,
+      "alpha[1]": 0.03856244753573861,
+      "beta[1]": 0.9600669423396209,
+      "nu": 7.19455785621509
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2018-06-30",
+    "params": {
+      "omega": 0.004654635125285348,
+      "alpha[1]": 0.040120511754791616,
+      "beta[1]": 0.958748756004683,
+      "nu": 7.06128242799566
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2018-07-31",
+    "params": {
+      "omega": 0.004570143634412499,
+      "alpha[1]": 0.03973748356120074,
+      "beta[1]": 0.9591690659916103,
+      "nu": 7.05360921250147
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2018-08-31",
+    "params": {
+      "omega": 0.004684077941044848,
+      "alpha[1]": 0.03928701228527847,
+      "beta[1]": 0.9593560010870343,
+      "nu": 7.029235912733937
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2018-09-30",
+    "params": {
+      "omega": 0.004739826756954238,
+      "alpha[1]": 0.039360872171737636,
+      "beta[1]": 0.9592005818947039,
+      "nu": 7.039815849200186
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2018-10-31",
+    "params": {
+      "omega": 0.004645831128131659,
+      "alpha[1]": 0.03885751809056963,
+      "beta[1]": 0.9597427241208494,
+      "nu": 7.039438390321286
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2018-11-30",
+    "params": {
+      "omega": 0.004579247138610649,
+      "alpha[1]": 0.0386488444937129,
+      "beta[1]": 0.9601105426170974,
+      "nu": 6.936852539386674
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2018-12-31",
+    "params": {
+      "omega": 0.004570229867925803,
+      "alpha[1]": 0.03882751661851929,
+      "beta[1]": 0.9599740078019112,
+      "nu": 6.973474107382733
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2019-01-31",
+    "params": {
+      "omega": 0.004599294216756442,
+      "alpha[1]": 0.03859892349507066,
+      "beta[1]": 0.960082613636862,
+      "nu": 6.9942282079240385
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2019-02-28",
+    "params": {
+      "omega": 0.0047411238970134495,
+      "alpha[1]": 0.03901600511120961,
+      "beta[1]": 0.9595153693068953,
+      "nu": 7.002533715962708
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2019-03-31",
+    "params": {
+      "omega": 0.004910323080850239,
+      "alpha[1]": 0.0399721900652511,
+      "beta[1]": 0.9584540751048848,
+      "nu": 7.002520124893205
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2019-04-30",
+    "params": {
+      "omega": 0.004854866695708113,
+      "alpha[1]": 0.03958041987104371,
+      "beta[1]": 0.9588058806337846,
+      "nu": 7.034791494751993
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2019-05-31",
+    "params": {
+      "omega": 0.005001748785167851,
+      "alpha[1]": 0.039935207438490675,
+      "beta[1]": 0.9585633868351672,
+      "nu": 6.9294815877293
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2019-06-30",
+    "params": {
+      "omega": 0.004973891645709344,
+      "alpha[1]": 0.0397154661232071,
+      "beta[1]": 0.9587819660483762,
+      "nu": 6.926567055923507
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2019-07-31",
+    "params": {
+      "omega": 0.004970076740158549,
+      "alpha[1]": 0.03952760487701883,
+      "beta[1]": 0.9589229770708785,
+      "nu": 6.91338968360079
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2019-08-31",
+    "params": {
+      "omega": 0.00496429830433772,
+      "alpha[1]": 0.03960810379900896,
+      "beta[1]": 0.9589438787058742,
+      "nu": 6.880886871485854
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2019-09-30",
+    "params": {
+      "omega": 0.004826070887890801,
+      "alpha[1]": 0.03895647038600876,
+      "beta[1]": 0.9598217996325437,
+      "nu": 6.69123231778485
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2019-10-31",
+    "params": {
+      "omega": 0.005123243371559532,
+      "alpha[1]": 0.03887636406879906,
+      "beta[1]": 0.9595234900953115,
+      "nu": 6.653441788954946
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2019-11-30",
+    "params": {
+      "omega": 0.005320599313803924,
+      "alpha[1]": 0.03946901634918252,
+      "beta[1]": 0.9587774598230278,
+      "nu": 6.659481038136688
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2019-12-31",
+    "params": {
+      "omega": 0.0055864688974958335,
+      "alpha[1]": 0.04068829477052672,
+      "beta[1]": 0.9574021066188902,
+      "nu": 6.6380975666328785
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2020-01-31",
+    "params": {
+      "omega": 0.005456532839272839,
+      "alpha[1]": 0.03990815924760889,
+      "beta[1]": 0.9582317264292195,
+      "nu": 6.610636322720238
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2020-02-29",
+    "params": {
+      "omega": 0.005520763520319518,
+      "alpha[1]": 0.039873277019848094,
+      "beta[1]": 0.9582566141006403,
+      "nu": 6.649286456401759
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2020-03-31",
+    "params": {
+      "omega": 0.006165199763203832,
+      "alpha[1]": 0.044550663661952365,
+      "beta[1]": 0.9541583203023163,
+      "nu": 6.446374067439349
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2020-04-30",
+    "params": {
+      "omega": 0.006020621309788875,
+      "alpha[1]": 0.0445126367200342,
+      "beta[1]": 0.9549845497320409,
+      "nu": 5.973396727746739
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2020-05-31",
+    "params": {
+      "omega": 0.006363010075034088,
+      "alpha[1]": 0.04246600766903724,
+      "beta[1]": 0.9563781858295073,
+      "nu": 5.9027775237604345
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2020-06-30",
+    "params": {
+      "omega": 0.012234429754379257,
+      "alpha[1]": 0.05615496293149491,
+      "beta[1]": 0.9400554877762508,
+      "nu": 5.897270156662642
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2020-07-31",
+    "params": {
+      "omega": 0.03269126214611132,
+      "alpha[1]": 0.09512810858819808,
+      "beta[1]": 0.8932033651023468,
+      "nu": 5.875378348438729
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2020-08-31",
+    "params": {
+      "omega": 0.032337447796792984,
+      "alpha[1]": 0.09736253387831026,
+      "beta[1]": 0.8913649940731221,
+      "nu": 5.87335299513228
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2020-09-30",
+    "params": {
+      "omega": 0.0334271398987436,
+      "alpha[1]": 0.09715480022386848,
+      "beta[1]": 0.8910084496802334,
+      "nu": 5.85826946183665
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2020-10-31",
+    "params": {
+      "omega": 0.03367094331411159,
+      "alpha[1]": 0.09723995763031519,
+      "beta[1]": 0.8907449381431463,
+      "nu": 5.903217916115895
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2020-11-30",
+    "params": {
+      "omega": 0.033711167896171755,
+      "alpha[1]": 0.09696056575969977,
+      "beta[1]": 0.8909153849500364,
+      "nu": 5.909462046593812
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2020-12-31",
+    "params": {
+      "omega": 0.03337614503471582,
+      "alpha[1]": 0.09732994145031218,
+      "beta[1]": 0.8905850449125965,
+      "nu": 5.912874592497961
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2021-01-31",
+    "params": {
+      "omega": 0.03323223213835197,
+      "alpha[1]": 0.09699205040833778,
+      "beta[1]": 0.8909076221767936,
+      "nu": 5.902843243669514
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2021-02-28",
+    "params": {
+      "omega": 0.03408495593895966,
+      "alpha[1]": 0.09697624656528717,
+      "beta[1]": 0.8904558154554597,
+      "nu": 5.939428901497577
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2021-03-31",
+    "params": {
+      "omega": 0.03437552782462207,
+      "alpha[1]": 0.09822960189343093,
+      "beta[1]": 0.8895786177230849,
+      "nu": 5.923944269165465
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2021-04-30",
+    "params": {
+      "omega": 0.03493343762616948,
+      "alpha[1]": 0.0981576025782783,
+      "beta[1]": 0.8890755143330363,
+      "nu": 5.922504147938606
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2021-05-31",
+    "params": {
+      "omega": 0.03502706340803449,
+      "alpha[1]": 0.09806842913833252,
+      "beta[1]": 0.889076784508876,
+      "nu": 5.938693579784475
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2021-06-30",
+    "params": {
+      "omega": 0.03498999741806236,
+      "alpha[1]": 0.09789724129255008,
+      "beta[1]": 0.8890587245786081,
+      "nu": 5.941600664465967
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2021-07-31",
+    "params": {
+      "omega": 0.035631992581513505,
+      "alpha[1]": 0.09816393598240766,
+      "beta[1]": 0.8887605197453438,
+      "nu": 5.908857090058492
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2021-08-31",
+    "params": {
+      "omega": 0.035327784153946405,
+      "alpha[1]": 0.09789428893141319,
+      "beta[1]": 0.8891529569191886,
+      "nu": 5.942904598755612
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2021-09-30",
+    "params": {
+      "omega": 0.03532584335948403,
+      "alpha[1]": 0.09755210129625659,
+      "beta[1]": 0.8892756636214565,
+      "nu": 5.960421854142729
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2021-10-31",
+    "params": {
+      "omega": 0.035327189415661625,
+      "alpha[1]": 0.0971971534604556,
+      "beta[1]": 0.8896068935677773,
+      "nu": 5.9882151845015
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2021-11-30",
+    "params": {
+      "omega": 0.03530263803733819,
+      "alpha[1]": 0.09853492278751526,
+      "beta[1]": 0.8891694191989685,
+      "nu": 5.911785786958978
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2021-12-31",
+    "params": {
+      "omega": 0.03578270595076084,
+      "alpha[1]": 0.09759809529726124,
+      "beta[1]": 0.8893414422080939,
+      "nu": 5.918914338350636
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2022-01-31",
+    "params": {
+      "omega": 0.03551392042856815,
+      "alpha[1]": 0.09713073249698642,
+      "beta[1]": 0.8898309422048867,
+      "nu": 5.947198450852206
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2022-02-28",
+    "params": {
+      "omega": 0.03516602846523767,
+      "alpha[1]": 0.09748227804664243,
+      "beta[1]": 0.8900275086688294,
+      "nu": 5.94896194910938
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2022-03-31",
+    "params": {
+      "omega": 0.0352050555259808,
+      "alpha[1]": 0.10186758144213943,
+      "beta[1]": 0.8871636698561323,
+      "nu": 5.910229655192521
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2022-04-30",
+    "params": {
+      "omega": 0.03564318690450841,
+      "alpha[1]": 0.10160368757001552,
+      "beta[1]": 0.8869087808488303,
+      "nu": 5.9270376294078515
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2022-05-31",
+    "params": {
+      "omega": 0.03514442897862251,
+      "alpha[1]": 0.10118880003129363,
+      "beta[1]": 0.8875544272805298,
+      "nu": 5.944107192301789
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2022-06-30",
+    "params": {
+      "omega": 0.03462178633159192,
+      "alpha[1]": 0.10116919621595344,
+      "beta[1]": 0.8881001273348869,
+      "nu": 5.9313727123563105
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2022-07-31",
+    "params": {
+      "omega": 0.03435328477330322,
+      "alpha[1]": 0.10121992976792722,
+      "beta[1]": 0.8883806879470861,
+      "nu": 5.911436884922732
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2022-08-31",
+    "params": {
+      "omega": 0.03367475939959297,
+      "alpha[1]": 0.10073600149187799,
+      "beta[1]": 0.889212561144499,
+      "nu": 5.939204798049964
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2022-09-30",
+    "params": {
+      "omega": 0.03334828652767233,
+      "alpha[1]": 0.10022418824524994,
+      "beta[1]": 0.8898496981377527,
+      "nu": 5.941555785607658
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2022-10-31",
+    "params": {
+      "omega": 0.03328524883197695,
+      "alpha[1]": 0.10022293501598967,
+      "beta[1]": 0.8898123914204755,
+      "nu": 5.966902590879973
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2022-11-30",
+    "params": {
+      "omega": 0.032517273079476584,
+      "alpha[1]": 0.09995778519382614,
+      "beta[1]": 0.8905893376080789,
+      "nu": 6.002343444275405
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2022-12-31",
+    "params": {
+      "omega": 0.03244856998729434,
+      "alpha[1]": 0.0997236201982301,
+      "beta[1]": 0.8906943827130922,
+      "nu": 6.033929403356945
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2023-01-31",
+    "params": {
+      "omega": 0.03231482895503002,
+      "alpha[1]": 0.09930582946651251,
+      "beta[1]": 0.8911015681453903,
+      "nu": 6.036488523207669
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2023-02-28",
+    "params": {
+      "omega": 0.03201674112592106,
+      "alpha[1]": 0.09883878547946996,
+      "beta[1]": 0.891699152591538,
+      "nu": 6.053579109158052
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2023-03-31",
+    "params": {
+      "omega": 0.031850274226268065,
+      "alpha[1]": 0.09885234679460259,
+      "beta[1]": 0.891929822814664,
+      "nu": 6.059188608228336
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2023-04-30",
+    "params": {
+      "omega": 0.03158758299738375,
+      "alpha[1]": 0.09832533949455695,
+      "beta[1]": 0.8925489799865021,
+      "nu": 6.062681945221519
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2023-05-31",
+    "params": {
+      "omega": 0.03138570394492327,
+      "alpha[1]": 0.09828605933723117,
+      "beta[1]": 0.8927555607334787,
+      "nu": 6.080461456643136
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2023-06-30",
+    "params": {
+      "omega": 0.03121567189308874,
+      "alpha[1]": 0.09809975320401819,
+      "beta[1]": 0.8929854493524831,
+      "nu": 6.10639248065501
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2023-07-31",
+    "params": {
+      "omega": 0.031132134686208547,
+      "alpha[1]": 0.09784553647959626,
+      "beta[1]": 0.8931126936657662,
+      "nu": 6.143464944680765
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2023-08-31",
+    "params": {
+      "omega": 0.03100893101906787,
+      "alpha[1]": 0.09747832666176115,
+      "beta[1]": 0.893397447336534,
+      "nu": 6.181478133017221
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2023-09-30",
+    "params": {
+      "omega": 0.031081074001572617,
+      "alpha[1]": 0.09737978034782094,
+      "beta[1]": 0.8934624066488838,
+      "nu": 6.207838487453779
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2023-10-31",
+    "params": {
+      "omega": 0.03112656519972236,
+      "alpha[1]": 0.09844914789410081,
+      "beta[1]": 0.8928482411650565,
+      "nu": 6.197615123352431
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2023-11-30",
+    "params": {
+      "omega": 0.03087989531851609,
+      "alpha[1]": 0.0982794474770653,
+      "beta[1]": 0.8930981629757917,
+      "nu": 6.23039528159885
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2023-12-31",
+    "params": {
+      "omega": 0.030738891144259258,
+      "alpha[1]": 0.09786141753927094,
+      "beta[1]": 0.893467171484082,
+      "nu": 6.248305904318214
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2024-01-31",
+    "params": {
+      "omega": 0.03058128148287254,
+      "alpha[1]": 0.09750331687486034,
+      "beta[1]": 0.8938099321157666,
+      "nu": 6.275906403696831
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2024-02-29",
+    "params": {
+      "omega": 0.030518274442429626,
+      "alpha[1]": 0.09719126112106538,
+      "beta[1]": 0.894003627805987,
+      "nu": 6.297022512025005
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2024-03-31",
+    "params": {
+      "omega": 0.030473135218042242,
+      "alpha[1]": 0.09685568155714237,
+      "beta[1]": 0.8942754945442118,
+      "nu": 6.3243452385136365
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2024-04-30",
+    "params": {
+      "omega": 0.030296075192115156,
+      "alpha[1]": 0.09634205186254254,
+      "beta[1]": 0.894701082665046,
+      "nu": 6.3194364472411095
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2024-05-31",
+    "params": {
+      "omega": 0.03049130512365851,
+      "alpha[1]": 0.09603380522321693,
+      "beta[1]": 0.8948920332819669,
+      "nu": 6.331509543809784
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2024-06-30",
+    "params": {
+      "omega": 0.03053812017619358,
+      "alpha[1]": 0.09595621203072079,
+      "beta[1]": 0.8948791185224529,
+      "nu": 6.340793615354148
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2024-07-31",
+    "params": {
+      "omega": 0.030653057340565927,
+      "alpha[1]": 0.09602261336758267,
+      "beta[1]": 0.894920852540795,
+      "nu": 6.3420378451121575
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2024-08-31",
+    "params": {
+      "omega": 0.030495288892398758,
+      "alpha[1]": 0.0964838932338164,
+      "beta[1]": 0.8946684908833847,
+      "nu": 6.395811412533118
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2024-09-30",
+    "params": {
+      "omega": 0.03052053084534607,
+      "alpha[1]": 0.09632058210480239,
+      "beta[1]": 0.894696180262298,
+      "nu": 6.416748531064156
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2024-10-31",
+    "params": {
+      "omega": 0.030128508499030017,
+      "alpha[1]": 0.09616954431347483,
+      "beta[1]": 0.8952751525336768,
+      "nu": 6.401750609801708
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2024-11-30",
+    "params": {
+      "omega": 0.03028757749449632,
+      "alpha[1]": 0.09591653089001057,
+      "beta[1]": 0.8952574513118904,
+      "nu": 6.412275777024481
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2024-12-31",
+    "params": {
+      "omega": 0.030477790024370746,
+      "alpha[1]": 0.09624626937077504,
+      "beta[1]": 0.8947032006616119,
+      "nu": 6.418008057901694
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2025-01-31",
+    "params": {
+      "omega": 0.030854821173310683,
+      "alpha[1]": 0.0964152460442279,
+      "beta[1]": 0.8944353145734425,
+      "nu": 6.4217544911520905
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2025-02-28",
+    "params": {
+      "omega": 0.030804437845802935,
+      "alpha[1]": 0.09604746260573391,
+      "beta[1]": 0.8947458402543671,
+      "nu": 6.438615874385603
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2025-03-31",
+    "params": {
+      "omega": 0.03079464679219243,
+      "alpha[1]": 0.0958861918341547,
+      "beta[1]": 0.8947952441408786,
+      "nu": 6.436693325362918
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2025-04-30",
+    "params": {
+      "omega": 0.03127170126161307,
+      "alpha[1]": 0.09656301934829159,
+      "beta[1]": 0.8942520143369406,
+      "nu": 6.373624900051693
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2025-05-31",
+    "params": {
+      "omega": 0.03150319737386889,
+      "alpha[1]": 0.09672168361638671,
+      "beta[1]": 0.8937992410669306,
+      "nu": 6.39488471219815
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2025-06-30",
+    "params": {
+      "omega": 0.0315930360885205,
+      "alpha[1]": 0.09700638401429898,
+      "beta[1]": 0.893966936946581,
+      "nu": 6.309905256689697
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2025-07-31",
+    "params": {
+      "omega": 0.031987348255325544,
+      "alpha[1]": 0.09676901231471917,
+      "beta[1]": 0.8937397867328987,
+      "nu": 6.321176763330148
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2025-08-31",
+    "params": {
+      "omega": 0.03210793888091084,
+      "alpha[1]": 0.0968215228440078,
+      "beta[1]": 0.8934659194905684,
+      "nu": 6.344576582745337
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2025-09-30",
+    "params": {
+      "omega": 0.03218257967499793,
+      "alpha[1]": 0.09651529441319369,
+      "beta[1]": 0.8936555284960862,
+      "nu": 6.376252847752502
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2025-10-31",
+    "params": {
+      "omega": 0.03195552889576077,
+      "alpha[1]": 0.0956106811758921,
+      "beta[1]": 0.8945443596310829,
+      "nu": 6.3353202595720965
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2025-11-30",
+    "params": {
+      "omega": 0.03179302730939341,
+      "alpha[1]": 0.09546249608144941,
+      "beta[1]": 0.8946528331963621,
+      "nu": 6.340705304121249
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2025-12-31",
+    "params": {
+      "omega": 0.031846812111004714,
+      "alpha[1]": 0.09515577909079861,
+      "beta[1]": 0.8948278855730276,
+      "nu": 6.354765574016087
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2026-01-31",
+    "params": {
+      "omega": 0.03214396671210904,
+      "alpha[1]": 0.09523937312432826,
+      "beta[1]": 0.8946041245209292,
+      "nu": 6.38515304778272
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2026-02-28",
+    "params": {
+      "omega": 0.03217951352701229,
+      "alpha[1]": 0.09512081370051076,
+      "beta[1]": 0.8947008363150506,
+      "nu": 6.387517460477904
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2026-03-31",
+    "params": {
+      "omega": 0.03279860448126271,
+      "alpha[1]": 0.09902642712026476,
+      "beta[1]": 0.8918504180953827,
+      "nu": 6.307689211465387
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2026-04-30",
+    "params": {
+      "omega": 0.0323745721665948,
+      "alpha[1]": 0.09865295036510262,
+      "beta[1]": 0.8926410472840296,
+      "nu": 6.246787016773397
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2026-05-31",
+    "params": {
+      "omega": 0.03222273171257484,
+      "alpha[1]": 0.09805105349908791,
+      "beta[1]": 0.8932121038031313,
+      "nu": 6.237872485392074
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2026-06-30",
+    "params": {
+      "omega": 0.03222913015156047,
+      "alpha[1]": 0.09780604329443976,
+      "beta[1]": 0.8932917145134928,
+      "nu": 6.266063289801984
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "WTI",
+    "origin": "2026-07-31",
+    "params": {
+      "omega": 0.03166064478089621,
+      "alpha[1]": 0.09753645540310324,
+      "beta[1]": 0.8940743587216174,
+      "nu": 6.231053535794139
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2009-01-31",
+    "params": {
+      "omega": 0.0026828928746187113,
+      "alpha[1]": 0.03490624706754546,
+      "beta[1]": 0.9650937528918144,
+      "nu": 6.475437236587824
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2009-02-28",
+    "params": {
+      "omega": 0.002681455541819528,
+      "alpha[1]": 0.03502372948913039,
+      "beta[1]": 0.964976275206212,
+      "nu": 6.489082623614348
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2009-03-31",
+    "params": {
+      "omega": 0.0027439130732449385,
+      "alpha[1]": 0.03575938247212257,
+      "beta[1]": 0.9642406172743971,
+      "nu": 6.492738234454568
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2009-04-30",
+    "params": {
+      "omega": 0.002942656942035681,
+      "alpha[1]": 0.03708317167708614,
+      "beta[1]": 0.9629168283118337,
+      "nu": 6.35838213519414
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2009-05-31",
+    "params": {
+      "omega": 0.00313503275511539,
+      "alpha[1]": 0.03849497734254778,
+      "beta[1]": 0.9614135264812353,
+      "nu": 6.359956415827942
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2009-06-30",
+    "params": {
+      "omega": 0.0028911167944496163,
+      "alpha[1]": 0.037095012270487955,
+      "beta[1]": 0.9629049877320712,
+      "nu": 6.462168515612925
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2009-07-31",
+    "params": {
+      "omega": 0.0027903802901266934,
+      "alpha[1]": 0.03666015797538149,
+      "beta[1]": 0.9633398420521591,
+      "nu": 6.605571886789823
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2009-08-31",
+    "params": {
+      "omega": 0.0027670662160847767,
+      "alpha[1]": 0.03652507377775633,
+      "beta[1]": 0.9634749262678309,
+      "nu": 6.682594285507898
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2009-09-30",
+    "params": {
+      "omega": 0.0027681461813391403,
+      "alpha[1]": 0.036525011799318476,
+      "beta[1]": 0.9634749882462684,
+      "nu": 6.682594409531719
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2009-10-31",
+    "params": {
+      "omega": 0.0026606041208486267,
+      "alpha[1]": 0.036114696521824925,
+      "beta[1]": 0.9638853033466649,
+      "nu": 6.779883371175814
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2009-11-30",
+    "params": {
+      "omega": 0.0025794585331145306,
+      "alpha[1]": 0.03564950811169835,
+      "beta[1]": 0.9643504911037503,
+      "nu": 6.897101971050605
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2009-12-31",
+    "params": {
+      "omega": 0.0025269124787253576,
+      "alpha[1]": 0.03556280501512303,
+      "beta[1]": 0.964437195205239,
+      "nu": 6.976149460518876
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2010-01-31",
+    "params": {
+      "omega": 0.0025941229030199834,
+      "alpha[1]": 0.036345943860909176,
+      "beta[1]": 0.9636361104626334,
+      "nu": 6.9376563839141285
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2010-02-28",
+    "params": {
+      "omega": 0.0025252365032450356,
+      "alpha[1]": 0.035119263474438035,
+      "beta[1]": 0.9648807364981026,
+      "nu": 6.918947628039045
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2010-03-31",
+    "params": {
+      "omega": 0.0024765615726062844,
+      "alpha[1]": 0.03498152166223585,
+      "beta[1]": 0.9650184783071771,
+      "nu": 6.941436667957481
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2010-04-30",
+    "params": {
+      "omega": 0.0024128169211473194,
+      "alpha[1]": 0.034705529139380326,
+      "beta[1]": 0.9652944708997891,
+      "nu": 7.128953562242587
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2010-05-31",
+    "params": {
+      "omega": 0.0025797886597875306,
+      "alpha[1]": 0.03650942521416254,
+      "beta[1]": 0.9634905773958463,
+      "nu": 7.402341686747053
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2010-06-30",
+    "params": {
+      "omega": 0.002483842074821525,
+      "alpha[1]": 0.035625112600316956,
+      "beta[1]": 0.964374886413048,
+      "nu": 7.3341376819979995
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2010-07-31",
+    "params": {
+      "omega": 0.0024612626076460824,
+      "alpha[1]": 0.035579560182975326,
+      "beta[1]": 0.9644204403871638,
+      "nu": 7.347454785543302
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2010-08-31",
+    "params": {
+      "omega": 0.0024109892910727584,
+      "alpha[1]": 0.034859848733691634,
+      "beta[1]": 0.9651401527943748,
+      "nu": 7.36146155601739
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2010-09-30",
+    "params": {
+      "omega": 0.0024084024642715912,
+      "alpha[1]": 0.035089787631387606,
+      "beta[1]": 0.9649102138790996,
+      "nu": 7.332220089282536
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2010-10-31",
+    "params": {
+      "omega": 0.002417951352548857,
+      "alpha[1]": 0.0356106442117693,
+      "beta[1]": 0.9643893557834032,
+      "nu": 7.3669539043725045
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2010-11-30",
+    "params": {
+      "omega": 0.0024543072109140572,
+      "alpha[1]": 0.03590807233992192,
+      "beta[1]": 0.9640369024371465,
+      "nu": 7.367175148739276
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2010-12-31",
+    "params": {
+      "omega": 0.0025499472412752757,
+      "alpha[1]": 0.03644053896359523,
+      "beta[1]": 0.9633609509265085,
+      "nu": 7.336250176253751
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2011-01-31",
+    "params": {
+      "omega": 0.002439314847724987,
+      "alpha[1]": 0.03541855860726251,
+      "beta[1]": 0.96450140336976,
+      "nu": 7.3083030976739956
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2011-02-28",
+    "params": {
+      "omega": 0.002749218125288068,
+      "alpha[1]": 0.03713953790412762,
+      "beta[1]": 0.9628604611793483,
+      "nu": 7.190059568857797
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2011-03-31",
+    "params": {
+      "omega": 0.0028131725940627184,
+      "alpha[1]": 0.037616549502540564,
+      "beta[1]": 0.9623834503436124,
+      "nu": 7.155265860682525
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2011-04-30",
+    "params": {
+      "omega": 0.002837865391735221,
+      "alpha[1]": 0.0376347226399314,
+      "beta[1]": 0.9623652756023873,
+      "nu": 7.167670025476228
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2011-05-31",
+    "params": {
+      "omega": 0.0029767153304748376,
+      "alpha[1]": 0.03801280904331127,
+      "beta[1]": 0.9619872063968207,
+      "nu": 7.0240807359443655
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2011-06-30",
+    "params": {
+      "omega": 0.002944665440631071,
+      "alpha[1]": 0.03757865748365572,
+      "beta[1]": 0.9624213545497318,
+      "nu": 6.995042690951364
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2011-07-31",
+    "params": {
+      "omega": 0.00304579711794116,
+      "alpha[1]": 0.03815383654680236,
+      "beta[1]": 0.9618461643744337,
+      "nu": 6.869276667463163
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2011-08-31",
+    "params": {
+      "omega": 0.0029462544629643437,
+      "alpha[1]": 0.03739334591485702,
+      "beta[1]": 0.9626066561907596,
+      "nu": 6.9089847685835375
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2011-09-30",
+    "params": {
+      "omega": 0.0028831597806575075,
+      "alpha[1]": 0.036780183450113135,
+      "beta[1]": 0.9632198171109985,
+      "nu": 6.919617535770554
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2011-10-31",
+    "params": {
+      "omega": 0.0028172936632857373,
+      "alpha[1]": 0.036619892855030575,
+      "beta[1]": 0.9633801062956587,
+      "nu": 7.021199385101084
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2011-11-30",
+    "params": {
+      "omega": 0.0027632291993653245,
+      "alpha[1]": 0.036389478248587744,
+      "beta[1]": 0.9636105207887538,
+      "nu": 7.085535414979312
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2011-12-31",
+    "params": {
+      "omega": 0.0027795322129932827,
+      "alpha[1]": 0.03651308999125396,
+      "beta[1]": 0.9634869128340947,
+      "nu": 7.0442274833531435
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2012-01-31",
+    "params": {
+      "omega": 0.002778591965925973,
+      "alpha[1]": 0.03669374035559326,
+      "beta[1]": 0.9633062605153463,
+      "nu": 7.060309267118528
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2012-02-29",
+    "params": {
+      "omega": 0.0027040250801081455,
+      "alpha[1]": 0.036259612473217455,
+      "beta[1]": 0.9637403879643716,
+      "nu": 7.147017481142861
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2012-03-31",
+    "params": {
+      "omega": 0.0026608320045948693,
+      "alpha[1]": 0.03582995093796374,
+      "beta[1]": 0.9641700475371665,
+      "nu": 7.154119077966519
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2012-04-30",
+    "params": {
+      "omega": 0.0026237349826958474,
+      "alpha[1]": 0.03576675979440713,
+      "beta[1]": 0.9642332401734216,
+      "nu": 7.219605401074077
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2012-05-31",
+    "params": {
+      "omega": 0.0025907925279013157,
+      "alpha[1]": 0.03512168814026155,
+      "beta[1]": 0.96487831252935,
+      "nu": 7.20226230033942
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2012-06-30",
+    "params": {
+      "omega": 0.002628785310865793,
+      "alpha[1]": 0.03516645269642555,
+      "beta[1]": 0.9648335491192198,
+      "nu": 7.20443740657772
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2012-07-31",
+    "params": {
+      "omega": 0.002625544212477282,
+      "alpha[1]": 0.035239481247059744,
+      "beta[1]": 0.9647605200066218,
+      "nu": 7.246956831711067
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2012-08-31",
+    "params": {
+      "omega": 0.002639768097739183,
+      "alpha[1]": 0.03558761094126992,
+      "beta[1]": 0.9644123893465185,
+      "nu": 7.222737872606377
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2012-09-30",
+    "params": {
+      "omega": 0.0026165173485971287,
+      "alpha[1]": 0.03516294374763933,
+      "beta[1]": 0.9648370614284868,
+      "nu": 7.2517047701274056
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2012-10-31",
+    "params": {
+      "omega": 0.002609543671433682,
+      "alpha[1]": 0.0352860970862229,
+      "beta[1]": 0.9647139046747087,
+      "nu": 7.22521771318039
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2012-11-30",
+    "params": {
+      "omega": 0.002553129238299252,
+      "alpha[1]": 0.034705441071879325,
+      "beta[1]": 0.9652945563614136,
+      "nu": 7.265175574083816
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2012-12-31",
+    "params": {
+      "omega": 0.0025536593262595947,
+      "alpha[1]": 0.03507238439443101,
+      "beta[1]": 0.9649276130397928,
+      "nu": 7.265146757718199
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2013-01-31",
+    "params": {
+      "omega": 0.0026392032146880682,
+      "alpha[1]": 0.03597103082094499,
+      "beta[1]": 0.9640289691665369,
+      "nu": 7.162542846496545
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2013-02-28",
+    "params": {
+      "omega": 0.002663983984723272,
+      "alpha[1]": 0.03648053750123504,
+      "beta[1]": 0.9635194624957936,
+      "nu": 7.165079150333324
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2013-03-31",
+    "params": {
+      "omega": 0.002622921302880053,
+      "alpha[1]": 0.03613674543268305,
+      "beta[1]": 0.9638632545710537,
+      "nu": 7.20109674122958
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2013-04-30",
+    "params": {
+      "omega": 0.0026415802849108685,
+      "alpha[1]": 0.03585279305864968,
+      "beta[1]": 0.9641472069505291,
+      "nu": 7.270947806747762
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2013-05-31",
+    "params": {
+      "omega": 0.0027690735741506428,
+      "alpha[1]": 0.03634893985981224,
+      "beta[1]": 0.9636510612367037,
+      "nu": 7.293915987712449
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2013-06-30",
+    "params": {
+      "omega": 0.0027411205475927395,
+      "alpha[1]": 0.0362039431184773,
+      "beta[1]": 0.9637960566239705,
+      "nu": 7.341827510497539
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2013-07-31",
+    "params": {
+      "omega": 0.002798723412244689,
+      "alpha[1]": 0.037206556792931306,
+      "beta[1]": 0.9627934432069538,
+      "nu": 7.2245401507662566
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2013-08-31",
+    "params": {
+      "omega": 0.002756920924348698,
+      "alpha[1]": 0.036677138335660005,
+      "beta[1]": 0.9633228616638526,
+      "nu": 7.226795242563767
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2013-09-30",
+    "params": {
+      "omega": 0.0027761963590493604,
+      "alpha[1]": 0.03650560417651592,
+      "beta[1]": 0.9634943958539419,
+      "nu": 7.272434213558218
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2013-10-31",
+    "params": {
+      "omega": 0.002730135793436275,
+      "alpha[1]": 0.036166523264183764,
+      "beta[1]": 0.9638334767103792,
+      "nu": 7.26441332869731
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2013-11-30",
+    "params": {
+      "omega": 0.0026950962590586718,
+      "alpha[1]": 0.03609763621830617,
+      "beta[1]": 0.9639023637827677,
+      "nu": 7.304006222873233
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2013-12-31",
+    "params": {
+      "omega": 0.002655316610198909,
+      "alpha[1]": 0.03595320996044692,
+      "beta[1]": 0.9640467900395536,
+      "nu": 7.367746004459008
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2014-01-31",
+    "params": {
+      "omega": 0.0026761019752519896,
+      "alpha[1]": 0.036117866714980705,
+      "beta[1]": 0.9637930534030716,
+      "nu": 7.403824889443387
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2014-02-28",
+    "params": {
+      "omega": 0.0026620768240996746,
+      "alpha[1]": 0.03598018308826029,
+      "beta[1]": 0.9638870806328944,
+      "nu": 7.436222800696726
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2014-03-31",
+    "params": {
+      "omega": 0.002640547181863383,
+      "alpha[1]": 0.035608310344361606,
+      "beta[1]": 0.9642396508059591,
+      "nu": 7.458780758541271
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2014-04-30",
+    "params": {
+      "omega": 0.0026511947715349773,
+      "alpha[1]": 0.035383353173350916,
+      "beta[1]": 0.9644561623406201,
+      "nu": 7.516614052561856
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2014-05-31",
+    "params": {
+      "omega": 0.002627468899411725,
+      "alpha[1]": 0.035758710140406366,
+      "beta[1]": 0.964014407633754,
+      "nu": 7.520368765024391
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2014-06-30",
+    "params": {
+      "omega": 0.0026520957980994742,
+      "alpha[1]": 0.03528098311973934,
+      "beta[1]": 0.9644626376782616,
+      "nu": 7.542743750991317
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2014-07-31",
+    "params": {
+      "omega": 0.0026299053095583027,
+      "alpha[1]": 0.035152263645270895,
+      "beta[1]": 0.9645351935857321,
+      "nu": 7.6063998596445845
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2014-08-31",
+    "params": {
+      "omega": 0.002592199631637249,
+      "alpha[1]": 0.034945771273282036,
+      "beta[1]": 0.964735558634023,
+      "nu": 7.588253330412956
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2014-09-30",
+    "params": {
+      "omega": 0.0026154792761925614,
+      "alpha[1]": 0.034647768017882,
+      "beta[1]": 0.9649917816281106,
+      "nu": 7.626821537395479
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2014-10-31",
+    "params": {
+      "omega": 0.002681255330839016,
+      "alpha[1]": 0.03447793307770874,
+      "beta[1]": 0.965305802633868,
+      "nu": 7.389120512066875
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2014-11-30",
+    "params": {
+      "omega": 0.0027559723291202065,
+      "alpha[1]": 0.03517780733084694,
+      "beta[1]": 0.9648221926695911,
+      "nu": 7.209777215478973
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2014-12-31",
+    "params": {
+      "omega": 0.0027031385451299315,
+      "alpha[1]": 0.03443192162007532,
+      "beta[1]": 0.9654925488906112,
+      "nu": 7.193302521058107
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2015-01-31",
+    "params": {
+      "omega": 0.0027283033385743093,
+      "alpha[1]": 0.03416276917089485,
+      "beta[1]": 0.965702422839782,
+      "nu": 7.116771118942422
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2015-02-28",
+    "params": {
+      "omega": 0.002704211696474645,
+      "alpha[1]": 0.03431197367534264,
+      "beta[1]": 0.9656880263246586,
+      "nu": 7.103052541845007
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2015-03-31",
+    "params": {
+      "omega": 0.0026715767660569012,
+      "alpha[1]": 0.034074635021414994,
+      "beta[1]": 0.9659253649778523,
+      "nu": 7.098224869461993
+    },
+    "converged": true,
+    "warnings": [
+      "Starting values do not satisfy the parameter constraints in the model.  The\nprovided starting values will be ignored.\n"
+    ]
+  },
+  {
+    "asset": "Brent",
+    "origin": "2015-04-30",
+    "params": {
+      "omega": 0.002742153788965382,
+      "alpha[1]": 0.03416059200711837,
+      "beta[1]": 0.9657214875587867,
+      "nu": 7.086632655126938
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2015-05-31",
+    "params": {
+      "omega": 0.002681052052573136,
+      "alpha[1]": 0.03388924197171765,
+      "beta[1]": 0.966057259890588,
+      "nu": 7.103093296673021
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2015-06-30",
+    "params": {
+      "omega": 0.0026883344337425034,
+      "alpha[1]": 0.033704985254520974,
+      "beta[1]": 0.9661661701061072,
+      "nu": 7.1424472550878315
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2015-07-31",
+    "params": {
+      "omega": 0.0027407017085871793,
+      "alpha[1]": 0.03380713307971682,
+      "beta[1]": 0.9659784241355596,
+      "nu": 7.132745731000853
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2015-08-31",
+    "params": {
+      "omega": 0.002652572011039693,
+      "alpha[1]": 0.033386274300231396,
+      "beta[1]": 0.9665747256585141,
+      "nu": 7.031869207313096
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2015-09-30",
+    "params": {
+      "omega": 0.0026559678828269725,
+      "alpha[1]": 0.03351626711214469,
+      "beta[1]": 0.9664514733125088,
+      "nu": 7.073164462347411
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2015-10-31",
+    "params": {
+      "omega": 0.0027031471839138394,
+      "alpha[1]": 0.03342113885956345,
+      "beta[1]": 0.9664390513628491,
+      "nu": 7.064370283166118
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2015-11-30",
+    "params": {
+      "omega": 0.002746256813614017,
+      "alpha[1]": 0.03346568299782454,
+      "beta[1]": 0.9663163461020307,
+      "nu": 7.054019516400658
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2015-12-31",
+    "params": {
+      "omega": 0.0027910647150951465,
+      "alpha[1]": 0.03366238496889814,
+      "beta[1]": 0.9660266956052368,
+      "nu": 7.093013476787221
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2016-01-31",
+    "params": {
+      "omega": 0.0027454747233704047,
+      "alpha[1]": 0.03321186714858779,
+      "beta[1]": 0.9665174618996668,
+      "nu": 7.136968896378082
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2016-02-29",
+    "params": {
+      "omega": 0.0027537771688532354,
+      "alpha[1]": 0.03354578470940143,
+      "beta[1]": 0.9662850566393896,
+      "nu": 7.186270722623079
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2016-03-31",
+    "params": {
+      "omega": 0.0027572104207976883,
+      "alpha[1]": 0.033238516359796945,
+      "beta[1]": 0.9664796253233148,
+      "nu": 7.209789640264975
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2016-04-30",
+    "params": {
+      "omega": 0.0027406301574186363,
+      "alpha[1]": 0.03295353844871405,
+      "beta[1]": 0.9667620766001992,
+      "nu": 7.160151270821922
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2016-05-31",
+    "params": {
+      "omega": 0.002727109651946913,
+      "alpha[1]": 0.03282318542642442,
+      "beta[1]": 0.9668965813139353,
+      "nu": 7.174555656716827
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2016-06-30",
+    "params": {
+      "omega": 0.002722109530266006,
+      "alpha[1]": 0.03269774892579739,
+      "beta[1]": 0.9670108704880502,
+      "nu": 7.219497037385091
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2016-07-31",
+    "params": {
+      "omega": 0.002716342072268524,
+      "alpha[1]": 0.03253684067012715,
+      "beta[1]": 0.9671478248722291,
+      "nu": 7.215249306304471
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2016-08-31",
+    "params": {
+      "omega": 0.002707002084520826,
+      "alpha[1]": 0.03235787020646954,
+      "beta[1]": 0.9672925824420426,
+      "nu": 7.2662816914968245
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2016-09-30",
+    "params": {
+      "omega": 0.0026835776271176134,
+      "alpha[1]": 0.03213458532508928,
+      "beta[1]": 0.967559202090462,
+      "nu": 7.252068530339955
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2016-10-31",
+    "params": {
+      "omega": 0.002681383231205216,
+      "alpha[1]": 0.03194290412121816,
+      "beta[1]": 0.96767703177984,
+      "nu": 7.26069231410894
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2016-11-30",
+    "params": {
+      "omega": 0.002678748967917858,
+      "alpha[1]": 0.03185892555706322,
+      "beta[1]": 0.9678311539225902,
+      "nu": 7.23320350859979
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2016-12-31",
+    "params": {
+      "omega": 0.0026711533471583514,
+      "alpha[1]": 0.03164737481737837,
+      "beta[1]": 0.9680665406695167,
+      "nu": 7.159824797862158
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2017-01-31",
+    "params": {
+      "omega": 0.002695572033945835,
+      "alpha[1]": 0.031549013284308876,
+      "beta[1]": 0.9680580069842604,
+      "nu": 7.153303423817776
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2017-02-28",
+    "params": {
+      "omega": 0.002715690815438944,
+      "alpha[1]": 0.03161149730708653,
+      "beta[1]": 0.9679242616709703,
+      "nu": 7.2128672031334276
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2017-03-31",
+    "params": {
+      "omega": 0.0026986406380584585,
+      "alpha[1]": 0.031497587172570285,
+      "beta[1]": 0.9680256744294642,
+      "nu": 7.163133943292636
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2017-04-30",
+    "params": {
+      "omega": 0.0026970713362124157,
+      "alpha[1]": 0.031768691546729844,
+      "beta[1]": 0.9677522116002049,
+      "nu": 7.111170667080986
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2017-05-31",
+    "params": {
+      "omega": 0.0027397557266423908,
+      "alpha[1]": 0.031447567572638946,
+      "beta[1]": 0.9680349353789244,
+      "nu": 7.191508265425139
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2017-06-30",
+    "params": {
+      "omega": 0.002705779715575038,
+      "alpha[1]": 0.031199979971200657,
+      "beta[1]": 0.9682814705371553,
+      "nu": 7.160321409460865
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2017-07-31",
+    "params": {
+      "omega": 0.002701766837201616,
+      "alpha[1]": 0.031046988475795553,
+      "beta[1]": 0.968417626103213,
+      "nu": 7.170984160693881
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2017-08-31",
+    "params": {
+      "omega": 0.0026583702878147223,
+      "alpha[1]": 0.03124428525010137,
+      "beta[1]": 0.9681950681451277,
+      "nu": 7.193365276093319
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2017-09-30",
+    "params": {
+      "omega": 0.0026985934570665335,
+      "alpha[1]": 0.03103292874403889,
+      "beta[1]": 0.9683431059398216,
+      "nu": 7.2651447157751745
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2017-10-31",
+    "params": {
+      "omega": 0.0026515673860948727,
+      "alpha[1]": 0.030974040074065862,
+      "beta[1]": 0.9683961401131879,
+      "nu": 7.27902744934985
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2017-11-30",
+    "params": {
+      "omega": 0.0025727437100128677,
+      "alpha[1]": 0.030542206599335413,
+      "beta[1]": 0.9688922507432747,
+      "nu": 7.143385827115449
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2017-12-31",
+    "params": {
+      "omega": 0.002627195235445028,
+      "alpha[1]": 0.03042526144966565,
+      "beta[1]": 0.9689585164382799,
+      "nu": 7.1971513425709395
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2018-01-31",
+    "params": {
+      "omega": 0.0026374850659628625,
+      "alpha[1]": 0.030319459085349748,
+      "beta[1]": 0.9690113522079192,
+      "nu": 7.267513382569599
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2018-02-28",
+    "params": {
+      "omega": 0.00274425920008747,
+      "alpha[1]": 0.03037468038108867,
+      "beta[1]": 0.9688754283326281,
+      "nu": 7.373236720680575
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2018-03-31",
+    "params": {
+      "omega": 0.0027776423473896447,
+      "alpha[1]": 0.030339552438578228,
+      "beta[1]": 0.9688865026596605,
+      "nu": 7.397543172066695
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2018-04-30",
+    "params": {
+      "omega": 0.0029702162977306456,
+      "alpha[1]": 0.03142996459064135,
+      "beta[1]": 0.9678507041519354,
+      "nu": 7.410994202422167
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2018-05-31",
+    "params": {
+      "omega": 0.0030209365759763887,
+      "alpha[1]": 0.03205544235065768,
+      "beta[1]": 0.9672911497391383,
+      "nu": 7.459244082299092
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2018-06-30",
+    "params": {
+      "omega": 0.0030073074660851027,
+      "alpha[1]": 0.031948044088355644,
+      "beta[1]": 0.9674060932185391,
+      "nu": 7.459468132814785
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2018-07-31",
+    "params": {
+      "omega": 0.003012580183243689,
+      "alpha[1]": 0.03206377097707172,
+      "beta[1]": 0.967311149120225,
+      "nu": 7.474376704676897
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2018-08-31",
+    "params": {
+      "omega": 0.0030852174257461366,
+      "alpha[1]": 0.032069232333502555,
+      "beta[1]": 0.9671731379085768,
+      "nu": 7.468488213926647
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2018-09-30",
+    "params": {
+      "omega": 0.003086648394984418,
+      "alpha[1]": 0.03206920026427022,
+      "beta[1]": 0.967173170735439,
+      "nu": 7.468488265623424
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2018-10-31",
+    "params": {
+      "omega": 0.0030634148866816886,
+      "alpha[1]": 0.0317425811019063,
+      "beta[1]": 0.9674534206617126,
+      "nu": 7.511655995539198
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2018-11-30",
+    "params": {
+      "omega": 0.0030096301831625547,
+      "alpha[1]": 0.03169789469090386,
+      "beta[1]": 0.9676987313153399,
+      "nu": 7.379427774049098
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2018-12-31",
+    "params": {
+      "omega": 0.0030078969810827406,
+      "alpha[1]": 0.03199054124344669,
+      "beta[1]": 0.9674788178208245,
+      "nu": 7.370604399577842
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2019-01-31",
+    "params": {
+      "omega": 0.003045938327938098,
+      "alpha[1]": 0.03194378613238635,
+      "beta[1]": 0.9674550099283048,
+      "nu": 7.382759542409617
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2019-02-28",
+    "params": {
+      "omega": 0.0031551662271978053,
+      "alpha[1]": 0.0321077269603906,
+      "beta[1]": 0.9671616916332536,
+      "nu": 7.356331063328195
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2019-03-31",
+    "params": {
+      "omega": 0.003286053734361416,
+      "alpha[1]": 0.03260932161934877,
+      "beta[1]": 0.9665367400348747,
+      "nu": 7.354247950262066
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2019-04-30",
+    "params": {
+      "omega": 0.003316556400781813,
+      "alpha[1]": 0.03278461193094831,
+      "beta[1]": 0.9664529571535951,
+      "nu": 7.183960055533141
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2019-05-31",
+    "params": {
+      "omega": 0.0032978793319272948,
+      "alpha[1]": 0.03269685839408763,
+      "beta[1]": 0.9665801447936051,
+      "nu": 7.159092179706044
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2019-06-30",
+    "params": {
+      "omega": 0.003302099017006894,
+      "alpha[1]": 0.03255555613273726,
+      "beta[1]": 0.9666960202656693,
+      "nu": 7.144379938242855
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2019-07-31",
+    "params": {
+      "omega": 0.0032788398812892716,
+      "alpha[1]": 0.032448995250617986,
+      "beta[1]": 0.9668103489084632,
+      "nu": 7.172999060897693
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2019-08-31",
+    "params": {
+      "omega": 0.003249602560435566,
+      "alpha[1]": 0.03243581077527276,
+      "beta[1]": 0.9668617758396103,
+      "nu": 7.2044770438608525
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2019-09-30",
+    "params": {
+      "omega": 0.003167974854690742,
+      "alpha[1]": 0.03255660018370597,
+      "beta[1]": 0.966962665679523,
+      "nu": 7.113292794336499
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2019-10-31",
+    "params": {
+      "omega": 0.003282747837054884,
+      "alpha[1]": 0.032299517822168215,
+      "beta[1]": 0.9670113098635784,
+      "nu": 7.112597864669161
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2019-11-30",
+    "params": {
+      "omega": 0.0036445811987873915,
+      "alpha[1]": 0.03370069640703583,
+      "beta[1]": 0.9653464557221793,
+      "nu": 7.072587873932393
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2019-12-31",
+    "params": {
+      "omega": 0.003695571123635156,
+      "alpha[1]": 0.03390704276050837,
+      "beta[1]": 0.9650723110172301,
+      "nu": 7.097028108678256
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2020-01-31",
+    "params": {
+      "omega": 0.003560045496193062,
+      "alpha[1]": 0.033109501860837956,
+      "beta[1]": 0.9659332492044835,
+      "nu": 7.160787023198088
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2020-02-29",
+    "params": {
+      "omega": 0.003504997216327146,
+      "alpha[1]": 0.03290305639415456,
+      "beta[1]": 0.9662337295625014,
+      "nu": 7.139706192229871
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2020-03-31",
+    "params": {
+      "omega": 0.0035750018114664044,
+      "alpha[1]": 0.03446753555178828,
+      "beta[1]": 0.9650970308571646,
+      "nu": 6.829876207095591
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2020-04-30",
+    "params": {
+      "omega": 0.0035776689270942447,
+      "alpha[1]": 0.035064013157715325,
+      "beta[1]": 0.9646190368784632,
+      "nu": 6.807226469172948
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2020-05-31",
+    "params": {
+      "omega": 0.003767083189476679,
+      "alpha[1]": 0.03474601961337732,
+      "beta[1]": 0.9646820231288631,
+      "nu": 6.77644058506303
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2020-06-30",
+    "params": {
+      "omega": 0.00421756862812159,
+      "alpha[1]": 0.03585351564285174,
+      "beta[1]": 0.963234609118053,
+      "nu": 6.7647179812711915
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2020-07-31",
+    "params": {
+      "omega": 0.005796871087227797,
+      "alpha[1]": 0.04198705605805695,
+      "beta[1]": 0.95631916324092,
+      "nu": 6.726975600408334
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2020-08-31",
+    "params": {
+      "omega": 0.006543925736536,
+      "alpha[1]": 0.0454421857462052,
+      "beta[1]": 0.9525532876393732,
+      "nu": 6.726375846443596
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2020-09-30",
+    "params": {
+      "omega": 0.006277555263900802,
+      "alpha[1]": 0.04389427106908041,
+      "beta[1]": 0.954210135168008,
+      "nu": 6.700783669828953
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2020-10-31",
+    "params": {
+      "omega": 0.0062271127995644155,
+      "alpha[1]": 0.043535467569398446,
+      "beta[1]": 0.954560708896239,
+      "nu": 6.760609686422116
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2020-11-30",
+    "params": {
+      "omega": 0.006206890914883572,
+      "alpha[1]": 0.04332581229268837,
+      "beta[1]": 0.9547501724664128,
+      "nu": 6.7767463549860105
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2020-12-31",
+    "params": {
+      "omega": 0.006222669761976399,
+      "alpha[1]": 0.043691638616583525,
+      "beta[1]": 0.9543206764725187,
+      "nu": 6.767197836123577
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2021-01-31",
+    "params": {
+      "omega": 0.006157595163242854,
+      "alpha[1]": 0.04339038802316545,
+      "beta[1]": 0.9546469125245806,
+      "nu": 6.724342180606703
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2021-02-28",
+    "params": {
+      "omega": 0.006236162396020385,
+      "alpha[1]": 0.04308634687726591,
+      "beta[1]": 0.9548679030693854,
+      "nu": 6.794833930505243
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2021-03-31",
+    "params": {
+      "omega": 0.006776205639491789,
+      "alpha[1]": 0.0459328819972664,
+      "beta[1]": 0.9522363909220082,
+      "nu": 6.7271861097688905
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2021-04-30",
+    "params": {
+      "omega": 0.006814223613366172,
+      "alpha[1]": 0.04508460975346696,
+      "beta[1]": 0.9528700666297499,
+      "nu": 6.695583459754766
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2021-05-31",
+    "params": {
+      "omega": 0.006846735146345549,
+      "alpha[1]": 0.045027629622740185,
+      "beta[1]": 0.9528489681781244,
+      "nu": 6.714626396343553
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2021-06-30",
+    "params": {
+      "omega": 0.007162514051288919,
+      "alpha[1]": 0.04599550022943738,
+      "beta[1]": 0.9516515750619662,
+      "nu": 6.710378571208066
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2021-07-31",
+    "params": {
+      "omega": 0.007053334924249191,
+      "alpha[1]": 0.04546580211786784,
+      "beta[1]": 0.952380028805402,
+      "nu": 6.644738344658835
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2021-08-31",
+    "params": {
+      "omega": 0.007029648750815868,
+      "alpha[1]": 0.045796947112919484,
+      "beta[1]": 0.9521416165778644,
+      "nu": 6.676601753571483
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2021-09-30",
+    "params": {
+      "omega": 0.007176098282474587,
+      "alpha[1]": 0.04580756259352907,
+      "beta[1]": 0.9519125249881593,
+      "nu": 6.685621602808389
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2021-10-31",
+    "params": {
+      "omega": 0.007282219660869128,
+      "alpha[1]": 0.04615759500116142,
+      "beta[1]": 0.9514365389924253,
+      "nu": 6.716136305922054
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2021-11-30",
+    "params": {
+      "omega": 0.007143210407857838,
+      "alpha[1]": 0.04626784115832282,
+      "beta[1]": 0.9518534507780968,
+      "nu": 6.54584772589997
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2021-12-31",
+    "params": {
+      "omega": 0.0070164043931367805,
+      "alpha[1]": 0.04512339110215254,
+      "beta[1]": 0.9528806472432414,
+      "nu": 6.563763516478246
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2022-01-31",
+    "params": {
+      "omega": 0.007220801182276875,
+      "alpha[1]": 0.04512595439386472,
+      "beta[1]": 0.9526368013368107,
+      "nu": 6.5620558898233625
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2022-02-28",
+    "params": {
+      "omega": 0.006857188040770133,
+      "alpha[1]": 0.0449809313532027,
+      "beta[1]": 0.9531637831115565,
+      "nu": 6.589997907299632
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2022-03-31",
+    "params": {
+      "omega": 0.007432150454933652,
+      "alpha[1]": 0.05094427375167767,
+      "beta[1]": 0.9479429064020178,
+      "nu": 6.483576360265466
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2022-04-30",
+    "params": {
+      "omega": 0.007541443349061008,
+      "alpha[1]": 0.05042316723153274,
+      "beta[1]": 0.9482286623004844,
+      "nu": 6.493281125197628
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2022-05-31",
+    "params": {
+      "omega": 0.007813623815160993,
+      "alpha[1]": 0.050793501549311636,
+      "beta[1]": 0.9476184699691671,
+      "nu": 6.516080694743773
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2022-06-30",
+    "params": {
+      "omega": 0.0082076405522029,
+      "alpha[1]": 0.05145328019818222,
+      "beta[1]": 0.946677319247165,
+      "nu": 6.51670290176155
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2022-07-31",
+    "params": {
+      "omega": 0.007796144041219729,
+      "alpha[1]": 0.05046419889287686,
+      "beta[1]": 0.9479957588180511,
+      "nu": 6.443725064864305
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2022-08-31",
+    "params": {
+      "omega": 0.007812968579696399,
+      "alpha[1]": 0.05039258907765983,
+      "beta[1]": 0.9479881987807836,
+      "nu": 6.478275603774488
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2022-09-30",
+    "params": {
+      "omega": 0.007727905669823784,
+      "alpha[1]": 0.05005696814571866,
+      "beta[1]": 0.9483339354106082,
+      "nu": 6.486737710400831
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2022-10-31",
+    "params": {
+      "omega": 0.008274413400511707,
+      "alpha[1]": 0.05109345213050317,
+      "beta[1]": 0.9469093097344127,
+      "nu": 6.49600181549634
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2022-11-30",
+    "params": {
+      "omega": 0.008020238458587388,
+      "alpha[1]": 0.050367563330903066,
+      "beta[1]": 0.9477218833371901,
+      "nu": 6.525523573296601
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2022-12-31",
+    "params": {
+      "omega": 0.007839408448678817,
+      "alpha[1]": 0.049989530381053845,
+      "beta[1]": 0.9481696706535782,
+      "nu": 6.568185662539868
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2023-01-31",
+    "params": {
+      "omega": 0.007866665651811107,
+      "alpha[1]": 0.049852364462782246,
+      "beta[1]": 0.9482378231649249,
+      "nu": 6.573127510163366
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2023-02-28",
+    "params": {
+      "omega": 0.007755303283463674,
+      "alpha[1]": 0.049526478710231484,
+      "beta[1]": 0.9485676016841559,
+      "nu": 6.621000464923972
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2023-03-31",
+    "params": {
+      "omega": 0.007613555721345091,
+      "alpha[1]": 0.04939391621878321,
+      "beta[1]": 0.9487919836113584,
+      "nu": 6.674330278189136
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2023-04-30",
+    "params": {
+      "omega": 0.007502963889406344,
+      "alpha[1]": 0.04871333138154298,
+      "beta[1]": 0.9495341085379145,
+      "nu": 6.609815497406725
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2023-05-31",
+    "params": {
+      "omega": 0.007444526580959561,
+      "alpha[1]": 0.04864405832950155,
+      "beta[1]": 0.9496516449299135,
+      "nu": 6.618691851842262
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2023-06-30",
+    "params": {
+      "omega": 0.007436903462009751,
+      "alpha[1]": 0.048465247164070586,
+      "beta[1]": 0.9497702666911513,
+      "nu": 6.643476395238959
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2023-07-31",
+    "params": {
+      "omega": 0.007535625014707205,
+      "alpha[1]": 0.048597187005075856,
+      "beta[1]": 0.9495046489268895,
+      "nu": 6.673091896316241
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2023-08-31",
+    "params": {
+      "omega": 0.007572047058373962,
+      "alpha[1]": 0.04866571848861851,
+      "beta[1]": 0.9493470934160416,
+      "nu": 6.709886412730064
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2023-09-30",
+    "params": {
+      "omega": 0.007489126403716717,
+      "alpha[1]": 0.048171120273819173,
+      "beta[1]": 0.9498579522491264,
+      "nu": 6.6917552741681705
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2023-10-31",
+    "params": {
+      "omega": 0.007701479820764136,
+      "alpha[1]": 0.05054497763862182,
+      "beta[1]": 0.94793030459565,
+      "nu": 6.634500379218733
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2023-11-30",
+    "params": {
+      "omega": 0.007703836402896721,
+      "alpha[1]": 0.0502016798046623,
+      "beta[1]": 0.9481902177303628,
+      "nu": 6.639184156260711
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2023-12-31",
+    "params": {
+      "omega": 0.0078062004722750135,
+      "alpha[1]": 0.05022901412904048,
+      "beta[1]": 0.9480318380874978,
+      "nu": 6.654462180445854
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2024-01-31",
+    "params": {
+      "omega": 0.00799879525223867,
+      "alpha[1]": 0.05063282412160025,
+      "beta[1]": 0.9474651825614572,
+      "nu": 6.668535103950963
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2024-02-29",
+    "params": {
+      "omega": 0.008313180070298144,
+      "alpha[1]": 0.05165126464911273,
+      "beta[1]": 0.9462655534486342,
+      "nu": 6.66126763862775
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2024-03-31",
+    "params": {
+      "omega": 0.008205260819170048,
+      "alpha[1]": 0.051100536764862294,
+      "beta[1]": 0.9468077207723575,
+      "nu": 6.697349363502895
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2024-04-30",
+    "params": {
+      "omega": 0.008150276184272984,
+      "alpha[1]": 0.05084196457978012,
+      "beta[1]": 0.9471171797809532,
+      "nu": 6.720741614279571
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2024-05-31",
+    "params": {
+      "omega": 0.008087714149119697,
+      "alpha[1]": 0.0504227226805041,
+      "beta[1]": 0.9475898786077744,
+      "nu": 6.6760730464222915
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2024-06-30",
+    "params": {
+      "omega": 0.00811279537400739,
+      "alpha[1]": 0.05034902387761132,
+      "beta[1]": 0.9475991009983125,
+      "nu": 6.675015300722883
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2024-07-31",
+    "params": {
+      "omega": 0.00813736443325652,
+      "alpha[1]": 0.05027842579452284,
+      "beta[1]": 0.9476103940581351,
+      "nu": 6.708168236901662
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2024-08-31",
+    "params": {
+      "omega": 0.008148070401885145,
+      "alpha[1]": 0.050394495577592596,
+      "beta[1]": 0.9475392468182986,
+      "nu": 6.738942900029572
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2024-09-30",
+    "params": {
+      "omega": 0.008121877974382,
+      "alpha[1]": 0.05025788678196555,
+      "beta[1]": 0.9476913207671958,
+      "nu": 6.743649437903753
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2024-10-31",
+    "params": {
+      "omega": 0.008134193053243097,
+      "alpha[1]": 0.051099647066626924,
+      "beta[1]": 0.9470696483151516,
+      "nu": 6.760800272918594
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2024-11-30",
+    "params": {
+      "omega": 0.008432352058522155,
+      "alpha[1]": 0.0514264273706103,
+      "beta[1]": 0.9464622198661319,
+      "nu": 6.7443973699843855
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2024-12-31",
+    "params": {
+      "omega": 0.008583165220555768,
+      "alpha[1]": 0.0518990324140261,
+      "beta[1]": 0.9458615510217737,
+      "nu": 6.765894874146172
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2025-01-31",
+    "params": {
+      "omega": 0.008490051360020888,
+      "alpha[1]": 0.051400269036303514,
+      "beta[1]": 0.9463539309067455,
+      "nu": 6.786673397027272
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2025-02-28",
+    "params": {
+      "omega": 0.00844391324328236,
+      "alpha[1]": 0.05106117927080301,
+      "beta[1]": 0.9466934035427431,
+      "nu": 6.794857180165151
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2025-03-31",
+    "params": {
+      "omega": 0.008426034942172528,
+      "alpha[1]": 0.050887935770530884,
+      "beta[1]": 0.9468489959440243,
+      "nu": 6.799846443935222
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2025-04-30",
+    "params": {
+      "omega": 0.008585306944525962,
+      "alpha[1]": 0.05149659219971808,
+      "beta[1]": 0.9463507690812754,
+      "nu": 6.730521549408935
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2025-05-31",
+    "params": {
+      "omega": 0.008605585844405786,
+      "alpha[1]": 0.051498066119237816,
+      "beta[1]": 0.9462684853450362,
+      "nu": 6.775027113113553
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2025-06-30",
+    "params": {
+      "omega": 0.008568727053321406,
+      "alpha[1]": 0.05209295590365755,
+      "beta[1]": 0.9459929771280347,
+      "nu": 6.705889815885346
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2025-07-31",
+    "params": {
+      "omega": 0.008632927193944729,
+      "alpha[1]": 0.05160919167107117,
+      "beta[1]": 0.9462791344305811,
+      "nu": 6.712923231480377
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2025-08-31",
+    "params": {
+      "omega": 0.008817287158036795,
+      "alpha[1]": 0.051934802798379746,
+      "beta[1]": 0.9457883542482517,
+      "nu": 6.724170220916761
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2025-09-30",
+    "params": {
+      "omega": 0.008767554353191617,
+      "alpha[1]": 0.05164080004681662,
+      "beta[1]": 0.946052687862293,
+      "nu": 6.747960771432032
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2025-10-31",
+    "params": {
+      "omega": 0.008662358025816464,
+      "alpha[1]": 0.051038073977835316,
+      "beta[1]": 0.9467064359242319,
+      "nu": 6.700434531431541
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2025-11-30",
+    "params": {
+      "omega": 0.008647881271691804,
+      "alpha[1]": 0.050854305949376066,
+      "beta[1]": 0.9468254267118393,
+      "nu": 6.7155031431614
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2025-12-31",
+    "params": {
+      "omega": 0.008680537218089783,
+      "alpha[1]": 0.050997010477903046,
+      "beta[1]": 0.9465825987995037,
+      "nu": 6.715511838066383
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2026-01-31",
+    "params": {
+      "omega": 0.008818290222539668,
+      "alpha[1]": 0.05122606054927403,
+      "beta[1]": 0.9464072956401679,
+      "nu": 6.763701937914565
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2026-02-28",
+    "params": {
+      "omega": 0.00887071612657817,
+      "alpha[1]": 0.05122680508750371,
+      "beta[1]": 0.9463813863642091,
+      "nu": 6.737197744955861
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2026-03-31",
+    "params": {
+      "omega": 0.00954025630175412,
+      "alpha[1]": 0.057451990229149257,
+      "beta[1]": 0.9411147551406994,
+      "nu": 6.5893175068376815
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2026-04-30",
+    "params": {
+      "omega": 0.009581018905785185,
+      "alpha[1]": 0.058118327517152304,
+      "beta[1]": 0.9405811654533065,
+      "nu": 6.573278613931318
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2026-05-31",
+    "params": {
+      "omega": 0.009882677504820338,
+      "alpha[1]": 0.058244800224219226,
+      "beta[1]": 0.9401834844792442,
+      "nu": 6.57939805554962
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2026-06-30",
+    "params": {
+      "omega": 0.010520304993785657,
+      "alpha[1]": 0.059293610252777955,
+      "beta[1]": 0.9387258480954688,
+      "nu": 6.598228910723925
+    },
+    "converged": true,
+    "warnings": []
+  },
+  {
+    "asset": "Brent",
+    "origin": "2026-07-31",
+    "params": {
+      "omega": 0.010143524363843885,
+      "alpha[1]": 0.05954457935245837,
+      "beta[1]": 0.9389349999346683,
+      "nu": 6.576314557953703
+    },
+    "converged": true,
+    "warnings": []
+  }
+]

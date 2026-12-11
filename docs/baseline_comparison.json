@@ -1,0 +1,408 @@
+{
+  "checks": "Four original Python scripts. Each fresh JSON scalar was compared separately with the authored reference and archived rerun.",
+  "environment": {
+    "platform": "Linux x86_64",
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "arch": "8.0.0",
+    "matplotlib": "3.10.8",
+    "numba": "0.63.1",
+    "statsmodels": "0.14.6"
+  },
+  "results": {
+    "('results', 'archived rerun')": {
+      "nfields": 340,
+      "changed": 24,
+      "changed_keys": {
+        "p_garch": 9,
+        "garch_band_share_95": 15
+      },
+      "max_p_abs_change": 0.0040000000000000036,
+      "threshold_crossings": [],
+      "examples": [
+        [
+          "/main/2/p_garch",
+          0.383,
+          0.38
+        ],
+        [
+          "/variants/0/p_garch",
+          0.383,
+          0.38
+        ],
+        [
+          "/variants/3/p_garch",
+          0.419,
+          0.421
+        ],
+        [
+          "/variants/5/p_garch",
+          0.128,
+          0.132
+        ]
+      ],
+      "differences": [
+        [
+          "/main/2/p_garch",
+          0.383,
+          0.38
+        ],
+        [
+          "/main/2/garch_band_share_95",
+          0.334,
+          0.333
+        ],
+        [
+          "/main/3/garch_band_share_95",
+          0.352,
+          0.351
+        ],
+        [
+          "/variants/0/p_garch",
+          0.383,
+          0.38
+        ],
+        [
+          "/variants/0/garch_band_share_95",
+          0.334,
+          0.333
+        ],
+        [
+          "/variants/2/garch_band_share_95",
+          0.352,
+          0.351
+        ],
+        [
+          "/variants/3/p_garch",
+          0.419,
+          0.421
+        ],
+        [
+          "/variants/4/garch_band_share_95",
+          0.311,
+          0.312
+        ],
+        [
+          "/variants/5/p_garch",
+          0.128,
+          0.132
+        ],
+        [
+          "/variants/6/p_garch",
+          0.553,
+          0.555
+        ],
+        [
+          "/variants/6/garch_band_share_95",
+          0.372,
+          0.375
+        ],
+        [
+          "/variants/7/p_garch",
+          0.038,
+          0.04
+        ],
+        [
+          "/variants/7/garch_band_share_95",
+          0.376,
+          0.379
+        ],
+        [
+          "/variants/8/garch_band_share_95",
+          0.421,
+          0.422
+        ],
+        [
+          "/variants/9/p_garch",
+          0.311,
+          0.313
+        ],
+        [
+          "/variants/9/garch_band_share_95",
+          0.367,
+          0.364
+        ],
+        [
+          "/variants/10/p_garch",
+          0.096,
+          0.092
+        ],
+        [
+          "/variants/11/p_garch",
+          0.347,
+          0.343
+        ],
+        [
+          "/variants/11/garch_band_share_95",
+          0.385,
+          0.386
+        ],
+        [
+          "/robust/0/garch_band_share_95",
+          0.322,
+          0.317
+        ],
+        [
+          "/robust/1/garch_band_share_95",
+          0.293,
+          0.295
+        ],
+        [
+          "/robust/2/garch_band_share_95",
+          0.295,
+          0.296
+        ],
+        [
+          "/robust/3/garch_band_share_95",
+          0.322,
+          0.32
+        ],
+        [
+          "/robust/4/garch_band_share_95",
+          0.301,
+          0.3
+        ]
+      ]
+    },
+    "('results', 'original record')": {
+      "nfields": 340,
+      "changed": 24,
+      "changed_keys": {
+        "p_garch": 9,
+        "garch_band_share_95": 15
+      },
+      "max_p_abs_change": 0.0040000000000000036,
+      "threshold_crossings": [],
+      "examples": [
+        [
+          "/main/2/p_garch",
+          0.383,
+          0.38
+        ],
+        [
+          "/variants/0/p_garch",
+          0.383,
+          0.38
+        ],
+        [
+          "/variants/3/p_garch",
+          0.419,
+          0.421
+        ],
+        [
+          "/variants/5/p_garch",
+          0.128,
+          0.132
+        ]
+      ],
+      "differences": [
+        [
+          "/main/2/p_garch",
+          0.383,
+          0.38
+        ],
+        [
+          "/main/2/garch_band_share_95",
+          0.334,
+          0.333
+        ],
+        [
+          "/main/3/garch_band_share_95",
+          0.352,
+          0.351
+        ],
+        [
+          "/variants/0/p_garch",
+          0.383,
+          0.38
+        ],
+        [
+          "/variants/0/garch_band_share_95",
+          0.334,
+          0.333
+        ],
+        [
+          "/variants/2/garch_band_share_95",
+          0.352,
+          0.351
+        ],
+        [
+          "/variants/3/p_garch",
+          0.419,
+          0.421
+        ],
+        [
+          "/variants/4/garch_band_share_95",
+          0.311,
+          0.312
+        ],
+        [
+          "/variants/5/p_garch",
+          0.128,
+          0.132
+        ],
+        [
+          "/variants/6/p_garch",
+          0.553,
+          0.555
+        ],
+        [
+          "/variants/6/garch_band_share_95",
+          0.372,
+          0.375
+        ],
+        [
+          "/variants/7/p_garch",
+          0.038,
+          0.04
+        ],
+        [
+          "/variants/7/garch_band_share_95",
+          0.376,
+          0.379
+        ],
+        [
+          "/variants/8/garch_band_share_95",
+          0.421,
+          0.422
+        ],
+        [
+          "/variants/9/p_garch",
+          0.311,
+          0.313
+        ],
+        [
+          "/variants/9/garch_band_share_95",
+          0.367,
+          0.364
+        ],
+        [
+          "/variants/10/p_garch",
+          0.096,
+          0.092
+        ],
+        [
+          "/variants/11/p_garch",
+          0.347,
+          0.343
+        ],
+        [
+          "/variants/11/garch_band_share_95",
+          0.385,
+          0.386
+        ],
+        [
+          "/robust/0/garch_band_share_95",
+          0.322,
+          0.317
+        ],
+        [
+          "/robust/1/garch_band_share_95",
+          0.293,
+          0.295
+        ],
+        [
+          "/robust/2/garch_band_share_95",
+          0.295,
+          0.296
+        ],
+        [
+          "/robust/3/garch_band_share_95",
+          0.322,
+          0.32
+        ],
+        [
+          "/robust/4/garch_band_share_95",
+          0.301,
+          0.3
+        ]
+      ]
+    },
+    "('brent_results', 'archived rerun')": {
+      "nfields": 125,
+      "changed": 0,
+      "changed_keys": {},
+      "max_p_abs_change": 0,
+      "threshold_crossings": [],
+      "examples": [],
+      "differences": []
+    },
+    "('brent_results', 'original record')": {
+      "nfields": 125,
+      "changed": 0,
+      "changed_keys": {},
+      "max_p_abs_change": 0,
+      "threshold_crossings": [],
+      "examples": [],
+      "differences": []
+    },
+    "('brent_spectra_results', 'archived rerun')": {
+      "nfields": 93,
+      "changed": 0,
+      "changed_keys": {},
+      "max_p_abs_change": 0,
+      "threshold_crossings": [],
+      "examples": [],
+      "differences": []
+    },
+    "('brent_spectra_results', 'original record')": {
+      "nfields": 93,
+      "changed": 0,
+      "changed_keys": {},
+      "max_p_abs_change": 0,
+      "threshold_crossings": [],
+      "examples": [],
+      "differences": []
+    },
+    "('price_preserving_results', 'archived rerun')": {
+      "nfields": 52,
+      "changed": 0,
+      "changed_keys": {},
+      "max_p_abs_change": 0,
+      "threshold_crossings": [],
+      "examples": [],
+      "differences": []
+    },
+    "('price_preserving_results', 'original record')": {
+      "nfields": 52,
+      "changed": 3,
+      "changed_keys": {
+        "p_garch_price_preserving": 2,
+        "garch_95th": 1
+      },
+      "max_p_abs_change": 0.0040000000000000036,
+      "threshold_crossings": [],
+      "examples": [
+        [
+          "/1/p_garch_price_preserving",
+          0.419,
+          0.415
+        ],
+        [
+          "/3/p_garch_price_preserving",
+          0.314,
+          0.315
+        ]
+      ],
+      "differences": [
+        [
+          "/1/p_garch_price_preserving",
+          0.419,
+          0.415
+        ],
+        [
+          "/1/garch_95th",
+          0.325,
+          0.324
+        ],
+        [
+          "/3/p_garch_price_preserving",
+          0.314,
+          0.315
+        ]
+      ]
+    }
+  }
+}

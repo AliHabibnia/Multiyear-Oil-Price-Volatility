@@ -1,0 +1,59 @@
+[
+  {
+    "series": "DCOILWTICO",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=1986-01-01&coed=2026-09-30",
+    "bytes": 175714,
+    "sha256": "fa70b9109909266150383adac37b84b7e43aaca4fd4df75ae7be0fa32f27d4ab",
+    "retrieved_utc": "2026-10-23T06:34:44.683380+00:00",
+    "note": "Re-downloaded at packaging to establish an exact URL/timestamp; bytes equal the independent snapshot used in the analysis."
+  },
+  {
+    "series": "DCOILBRENTEU",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=1986-01-01&coed=2026-09-30",
+    "bytes": 169931,
+    "sha256": "50ad6844581ef80bf1e6f7fd1a18514e2607c82c9c900a0e41edba8920f1ca20",
+    "retrieved_utc": "2026-10-23T05:57:45.475221+00:00"
+  },
+  {
+    "series": "DHHNGSP",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DHHNGSP&cosd=1986-01-01&coed=2026-09-30",
+    "bytes": 116009,
+    "sha256": "f1b895319f8c8796371ac1933cf3a90d4a1016a875d9605baad0c4c4076896ac",
+    "retrieved_utc": "2026-10-23T05:57:43.995313+00:00"
+  },
+  {
+    "series": "DHOILNYH",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DHOILNYH&cosd=1986-01-01&coed=2026-09-30",
+    "bytes": 170282,
+    "sha256": "e3d6ed61674f4402558caa8f1f2ab706180d178e9b8c936ae1ea8d804b20fb99",
+    "retrieved_utc": "2026-10-23T05:57:44.719409+00:00"
+  },
+  {
+    "series": "DGASNYH",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGASNYH&cosd=1986-01-01&coed=2026-09-30",
+    "bytes": 172036,
+    "sha256": "054873a81729f1a9e879b6d2920c0d84d1003392609d506c98955ff095521354",
+    "retrieved_utc": "2026-10-23T05:57:45.708296+00:00"
+  },
+  {
+    "series": "DPROPANEMBTX",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DPROPANEMBTX&cosd=1986-01-01&coed=2026-09-30",
+    "bytes": 147800,
+    "sha256": "0f75499f1f1a0bb314700e7a13e652b3d5cac0a3ef2f16e891072fcd26607c5b",
+    "retrieved_utc": "2026-10-23T05:57:43.895325+00:00"
+  },
+  {
+    "series": "OVXCLS",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=OVXCLS&cosd=1986-01-01&coed=2026-09-30",
+    "bytes": 85197,
+    "sha256": "a84f4a6fe75a6e2ac0651d0df06c3a2ee793d9dd4e19878782fa769eaf5a9a0b",
+    "retrieved_utc": "2026-10-23T05:57:43.823132+00:00"
+  },
+  {
+    "series": "CPIAUCSL",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=1986-01-01&coed=2026-09-30",
+    "bytes": 9310,
+    "sha256": "1101a98a89f1ffffdc965a477bda07195a76c74c15c2b8573c31dc800a29c9e3",
+    "retrieved_utc": "2026-10-23T05:57:42.851669+00:00"
+  }
+]

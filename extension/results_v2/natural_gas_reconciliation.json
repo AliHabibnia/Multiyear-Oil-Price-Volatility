@@ -1,0 +1,328 @@
+{
+  "fits": [
+    {
+      "endpoint": "2026-09-29",
+      "clipping": 0,
+      "max_gap_days": null,
+      "n_returns": 5402,
+      "parameters": {
+        "mu": -0.020204368731429712,
+        "omega": 1.0409221213816389,
+        "alpha[1]": 0.22853276842479803,
+        "beta[1]": 0.771467231575202,
+        "nu": 3.6412077919807726
+      },
+      "persistence": 1.0,
+      "converged": true,
+      "warnings": []
+    },
+    {
+      "endpoint": "2026-09-29",
+      "clipping": 0,
+      "max_gap_days": 4,
+      "n_returns": 5189,
+      "parameters": {
+        "mu": -0.023452113421585735,
+        "omega": 1.1019351826028108,
+        "alpha[1]": 0.23919363135830263,
+        "beta[1]": 0.7608063686416974,
+        "nu": 3.6447860665700413
+      },
+      "persistence": 1.0,
+      "converged": true,
+      "warnings": []
+    },
+    {
+      "endpoint": "2026-09-29",
+      "clipping": 0.0005,
+      "max_gap_days": null,
+      "n_returns": 5402,
+      "parameters": {
+        "mu": -0.02061904154758561,
+        "omega": 0.9251820558791473,
+        "alpha[1]": 0.21689267871675122,
+        "beta[1]": 0.7831073212832488,
+        "nu": 3.7204381050216964
+      },
+      "persistence": 1.0,
+      "converged": true,
+      "warnings": []
+    },
+    {
+      "endpoint": "2026-09-29",
+      "clipping": 0.0005,
+      "max_gap_days": 4,
+      "n_returns": 5189,
+      "parameters": {
+        "mu": -0.02374202665759372,
+        "omega": 0.9697270657825433,
+        "alpha[1]": 0.22583739769360972,
+        "beta[1]": 0.7741626023063903,
+        "nu": 3.730936614226278
+      },
+      "persistence": 1.0,
+      "converged": true,
+      "warnings": []
+    },
+    {
+      "endpoint": "2026-09-29",
+      "clipping": 0.001,
+      "max_gap_days": null,
+      "n_returns": 5402,
+      "parameters": {
+        "mu": -0.020821301528300667,
+        "omega": 0.8624424241767604,
+        "alpha[1]": 0.21064018797109785,
+        "beta[1]": 0.789359812028613,
+        "nu": 3.775613362747404
+      },
+      "persistence": 0.9999999999997109,
+      "converged": true,
+      "warnings": []
+    },
+    {
+      "endpoint": "2026-09-29",
+      "clipping": 0.001,
+      "max_gap_days": 4,
+      "n_returns": 5189,
+      "parameters": {
+        "mu": -0.023957523207711353,
+        "omega": 0.8874878266029714,
+        "alpha[1]": 0.21746519450981733,
+        "beta[1]": 0.7825348054901827,
+        "nu": 3.8002968375595954
+      },
+      "persistence": 1.0,
+      "converged": true,
+      "warnings": []
+    },
+    {
+      "endpoint": "2026-09-30",
+      "clipping": 0,
+      "max_gap_days": null,
+      "n_returns": 5403,
+      "parameters": {
+        "mu": -0.021084883383162792,
+        "omega": 1.0410360429071774,
+        "alpha[1]": 0.2286305627538372,
+        "beta[1]": 0.771369437246163,
+        "nu": 3.6440413485936767
+      },
+      "persistence": 1.0000000000000002,
+      "converged": true,
+      "warnings": []
+    },
+    {
+      "endpoint": "2026-09-30",
+      "clipping": 0,
+      "max_gap_days": 4,
+      "n_returns": 5190,
+      "parameters": {
+        "mu": -0.024332207771057483,
+        "omega": 1.1019918230954706,
+        "alpha[1]": 0.23930340726303054,
+        "beta[1]": 0.7606965927369695,
+        "nu": 3.6479807596167055
+      },
+      "persistence": 1.0,
+      "converged": true,
+      "warnings": []
+    },
+    {
+      "endpoint": "2026-09-30",
+      "clipping": 0.0005,
+      "max_gap_days": null,
+      "n_returns": 5403,
+      "parameters": {
+        "mu": -0.021500292746908557,
+        "omega": 0.9254031254628847,
+        "alpha[1]": 0.21699708053824002,
+        "beta[1]": 0.7830029194617598,
+        "nu": 3.7234595690282704
+      },
+      "persistence": 0.9999999999999998,
+      "converged": true,
+      "warnings": []
+    },
+    {
+      "endpoint": "2026-09-30",
+      "clipping": 0.0005,
+      "max_gap_days": 4,
+      "n_returns": 5190,
+      "parameters": {
+        "mu": -0.024633597190763547,
+        "omega": 0.9698184068637555,
+        "alpha[1]": 0.2259479913194607,
+        "beta[1]": 0.7740520086805392,
+        "nu": 3.734321364856992
+      },
+      "persistence": 1.0,
+      "converged": true,
+      "warnings": []
+    },
+    {
+      "endpoint": "2026-09-30",
+      "clipping": 0.001,
+      "max_gap_days": null,
+      "n_returns": 5403,
+      "parameters": {
+        "mu": -0.02170494697849745,
+        "omega": 0.8626305152760825,
+        "alpha[1]": 0.21074089890036832,
+        "beta[1]": 0.789259101345065,
+        "nu": 3.7787379693194234
+      },
+      "persistence": 1.0000000002454335,
+      "converged": true,
+      "warnings": []
+    },
+    {
+      "endpoint": "2026-09-30",
+      "clipping": 0.001,
+      "max_gap_days": 4,
+      "n_returns": 5190,
+      "parameters": {
+        "mu": -0.024846981853690418,
+        "omega": 0.8876363934934506,
+        "alpha[1]": 0.21758343198382887,
+        "beta[1]": 0.7824165680161712,
+        "nu": 3.803920515223389
+      },
+      "persistence": 1.0,
+      "converged": true,
+      "warnings": []
+    }
+  ],
+  "boundary_simulations": [
+    {
+      "initialization": "omega",
+      "burn": 500,
+      "treatment": "raw",
+      "S": 0.15675955049001014,
+      "label": "Boundary GARCH finite-initialization sensitivity; no finite unconditional variance assumed",
+      "p": 0.3475,
+      "exceedances": 694,
+      "replicates": 1999,
+      "mc_se": 0.010647622974166581,
+      "mc_interval95": [
+        0.3265370216965106,
+        0.36825233767043797
+      ],
+      "null_q95": 0.2662633433144332
+    },
+    {
+      "initialization": "omega",
+      "burn": 500,
+      "treatment": "mar_jun",
+      "S": 0.15785817207881164,
+      "label": "Boundary GARCH finite-initialization sensitivity; no finite unconditional variance assumed",
+      "p": 0.346,
+      "exceedances": 691,
+      "replicates": 1999,
+      "mc_se": 0.010636822833910509,
+      "mc_interval95": [
+        0.32505964869385306,
+        0.3667325520780887
+      ],
+      "null_q95": 0.26724278471191315
+    },
+    {
+      "initialization": "sample variance",
+      "burn": 500,
+      "treatment": "raw",
+      "S": 0.15675955049001014,
+      "label": "Boundary GARCH finite-initialization sensitivity; no finite unconditional variance assumed",
+      "p": 0.3585,
+      "exceedances": 716,
+      "replicates": 1999,
+      "mc_se": 0.01072328657641863,
+      "mc_interval95": [
+        0.33737802730598976,
+        0.37939049499906236
+      ],
+      "null_q95": 0.27188312890444855
+    },
+    {
+      "initialization": "sample variance",
+      "burn": 500,
+      "treatment": "mar_jun",
+      "S": 0.15785817207881164,
+      "label": "Boundary GARCH finite-initialization sensitivity; no finite unconditional variance assumed",
+      "p": 0.355,
+      "exceedances": 709,
+      "replicates": 1999,
+      "mc_se": 0.010699883176932354,
+      "mc_interval95": [
+        0.33392729986058767,
+        0.3758478524356836
+      ],
+      "null_q95": 0.27277015923197345
+    },
+    {
+      "initialization": "omega",
+      "burn": 2000,
+      "treatment": "raw",
+      "S": 0.15675955049001014,
+      "label": "Boundary GARCH finite-initialization sensitivity; no finite unconditional variance assumed",
+      "p": 0.3535,
+      "exceedances": 706,
+      "replicates": 1999,
+      "mc_se": 0.010689662062011128,
+      "mc_interval95": [
+        0.3324487913834637,
+        0.37432920233287187
+      ],
+      "null_q95": 0.27364302994566075
+    },
+    {
+      "initialization": "omega",
+      "burn": 2000,
+      "treatment": "mar_jun",
+      "S": 0.15785817207881164,
+      "label": "Boundary GARCH finite-initialization sensitivity; no finite unconditional variance assumed",
+      "p": 0.349,
+      "exceedances": 697,
+      "replicates": 1999,
+      "mc_se": 0.010658306619721539,
+      "mc_interval95": [
+        0.32801462314962393,
+        0.36977189480921685
+      ],
+      "null_q95": 0.2738048334034346
+    },
+    {
+      "initialization": "sample variance",
+      "burn": 2000,
+      "treatment": "raw",
+      "S": 0.15675955049001014,
+      "label": "Boundary GARCH finite-initialization sensitivity; no finite unconditional variance assumed",
+      "p": 0.3765,
+      "exceedances": 752,
+      "replicates": 1999,
+      "mc_se": 0.01083392241988099,
+      "mc_interval95": [
+        0.35514369433356924,
+        0.397590730648796
+      ],
+      "null_q95": 0.27123278764497444
+    },
+    {
+      "initialization": "sample variance",
+      "burn": 2000,
+      "treatment": "mar_jun",
+      "S": 0.15785817207881164,
+      "label": "Boundary GARCH finite-initialization sensitivity; no finite unconditional variance assumed",
+      "p": 0.371,
+      "exceedances": 741,
+      "replicates": 1999,
+      "mc_se": 0.01080182854890782,
+      "mc_interval95": [
+        0.34971194002763517,
+        0.3920329036187273
+      ],
+      "null_q95": 0.2700213655494266
+    }
+  ],
+  "prior_archive_persistence": "1.0 in both masked and raw rows, rounded; prior raw input absent",
+  "conclusion": "Earlier code allows an integrated-variance boundary and initializes at omega. The previous extension declined a finite-variance stationary null. Different policies, not demonstrated contradictory data."
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "file": "results.json",
+    "exact_json_match": true,
+    "differences": []
+  },
+  {
+    "file": "brent_results.json",
+    "exact_json_match": true,
+    "differences": []
+  },
+  {
+    "file": "brent_spectra_results.json",
+    "exact_json_match": true,
+    "differences": []
+  },
+  {
+    "file": "price_preserving_results.json",
+    "exact_json_match": false,
+    "differences": [
+      {
+        "path": "/1/garch_95th",
+        "published": 0.325,
+        "rerun": 0.324
+      },
+      {
+        "path": "/1/p_garch_price_preserving",
+        "published": 0.419,
+        "rerun": 0.415
+      },
+      {
+        "path": "/3/p_garch_price_preserving",
+        "published": 0.314,
+        "rerun": 0.315
+      }
+    ]
+  }
+]

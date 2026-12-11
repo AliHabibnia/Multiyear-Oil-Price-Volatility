@@ -1,0 +1,13 @@
+asset,target,horizon,min,median,max
+Brent,Absolute,1,36.0,45.0,52.0
+Brent,Absolute,6,42.0,44.0,48.0
+Brent,Absolute,12,42.0,44.0,54.0
+Brent,Squared,1,36.0,45.0,51.0
+Brent,Squared,6,43.0,44.0,48.0
+Brent,Squared,12,42.0,43.0,54.0
+WTI,Absolute,1,36.0,44.0,52.0
+WTI,Absolute,6,43.0,44.0,51.0
+WTI,Absolute,12,42.0,43.0,54.0
+WTI,Squared,1,36.0,44.0,51.0
+WTI,Squared,6,43.0,44.0,50.0
+WTI,Squared,12,42.0,43.0,54.0

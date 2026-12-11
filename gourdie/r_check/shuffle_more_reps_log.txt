@@ -1,0 +1,4 @@
+Days: 9512  range: 1986-01-02 to 2026-09-29  min price: -36.98 on 2020-04-20 
+seed batch 1 p = 0.0057 
+seed batch 2 p = 0.0053 
+seed batch 3 p = 0.0073 

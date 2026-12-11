@@ -1,0 +1,65 @@
+[
+  {
+    "asset": "WTI",
+    "treatment": "mar_jun",
+    "intercept": 0.004591695597914667,
+    "phi": [
+      0.5872461837586357,
+      0.2316355950997917
+    ],
+    "companion_roots": [
+      0.8574050667459874,
+      -0.2701588829873517
+    ],
+    "ar_polynomial_roots": [
+      1.1663098794076259,
+      -3.7015255206204642
+    ],
+    "complex_pair": false,
+    "pseudo_period_months": null,
+    "theoretical_spectral_max_cycles_per_month": 0.0,
+    "p": 0.0635
+  },
+  {
+    "asset": "WTI",
+    "treatment": "raw",
+    "intercept": 0.007484831453814054,
+    "phi": [
+      0.6271105695181582,
+      0.154162750792005
+    ],
+    "companion_roots": [
+      0.8160288337070334,
+      -0.18891826418887517
+    ],
+    "ar_polynomial_roots": [
+      1.2254468943912527,
+      -5.2932944535221225
+    ],
+    "complex_pair": false,
+    "pseudo_period_months": null,
+    "theoretical_spectral_max_cycles_per_month": 0.0,
+    "p": 0.112
+  },
+  {
+    "asset": "Brent",
+    "treatment": "raw",
+    "intercept": 0.0008917115737806074,
+    "phi": [
+      0.588073915904706,
+      0.22709716420686885
+    ],
+    "companion_roots": [
+      0.8539966858335131,
+      -0.26592276992880687
+    ],
+    "ar_polynomial_roots": [
+      1.170964731583221,
+      -3.760490311783835
+    ],
+    "complex_pair": false,
+    "pseudo_period_months": null,
+    "theoretical_spectral_max_cycles_per_month": 0.0,
+    "p": 0.0665
+  }
+]

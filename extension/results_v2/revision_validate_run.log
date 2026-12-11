@@ -1,0 +1,17 @@
+{
+  "forecast_information_cutoff_and_positive_predictions": true,
+  "all_forecast_gains_recomputed": true,
+  "Clark_West_attached_only_to_log_squared_error": true,
+  "original_band_adjustment_recomputed_from_null_maxima": true,
+  "three_original_AR2_fits_have_real_roots_and_zero_frequency_maximum": true,
+  "price_weighted_log_scaling_band_error": 1.1102230246251565e-16,
+  "FIGARCH_implementation_max_error": 1.4921397450962104e-13,
+  "all_persistent_and_spline_fits_converged": true,
+  "Monte_Carlo_add_one_and_probability_checks": true,
+  "limitations": [
+    "Plug-in parameters; no refit for each simulated path.",
+    "Pre-2000 WTI FIGARCH fit is at d=1 boundary and is diagnostic only.",
+    "Historical design and data vintage were selected retrospectively.",
+    "The graphs are descriptive, not formal Giacomini-Rossi tests."
+  ]
+}

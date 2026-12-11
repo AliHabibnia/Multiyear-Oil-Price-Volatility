@@ -1,0 +1,7 @@
+Diagnostics complete. Root, search, forecast and essay results saved.
+asset       model   baseline   gain_pct
+Brent HARselected        AR1  -1.301979
+Brent       HAR42        AR1  25.061770
+  WTI HARselected Historical -13.518475
+  WTI       HAR42 Historical  12.244919
+Original band adjusted within bands: 0.206

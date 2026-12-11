@@ -1,0 +1,149 @@
+[
+  {
+    "asset": "WTI",
+    "S": 0.3020574022919312,
+    "p": 0.0585,
+    "exceedances": 116,
+    "replicates": 1999,
+    "mc_se": 0.0052477495176503994,
+    "mc_interval95": [
+      0.04841347668787955,
+      0.06892292743816507
+    ],
+    "null_q95": 0.3140279570344955,
+    "n_months": 321,
+    "missing_months_interpolated": [],
+    "p_holm_six_assets": 0.234
+  },
+  {
+    "asset": "Brent",
+    "S": 0.36581821894758093,
+    "p": 0.029,
+    "exceedances": 57,
+    "replicates": 1999,
+    "mc_se": 0.003752265982043384,
+    "mc_interval95": [
+      0.02188514026185322,
+      0.03650654889480984
+    ],
+    "null_q95": 0.3302550532438695,
+    "n_months": 321,
+    "missing_months_interpolated": [],
+    "p_holm_six_assets": 0.14500000000000002
+  },
+  {
+    "asset": "Natural gas",
+    "S": 0.15675955049001014,
+    "parameters": {
+      "params": {
+        "mu": -0.02061904154758561,
+        "omega": 0.9251820558791473,
+        "alpha[1]": 0.21689267871675122,
+        "beta[1]": 0.7831073212832488,
+        "nu": 3.7204381050216964
+      },
+      "converged": true,
+      "warnings": [],
+      "loglikelihood": -15409.682927331934,
+      "aic": 30829.36585466387,
+      "persistence": 1.0
+    },
+    "p": null,
+    "limitation": "Fitted persistence at or above one; stationary-variance GARCH null not simulated",
+    "n_months": 321,
+    "missing_months_interpolated": [
+      "2004-03"
+    ],
+    "p_holm_six_assets": null
+  },
+  {
+    "asset": "Heating oil",
+    "S": 0.22607060497157005,
+    "parameters": {
+      "params": {
+        "mu": 0.04630484722400853,
+        "omega": 0.05418157404933458,
+        "alpha[1]": 0.07628029047680329,
+        "beta[1]": 0.9176515756410399,
+        "nu": 6.372192367314226
+      },
+      "converged": true,
+      "warnings": [],
+      "loglikelihood": -13929.2404186668,
+      "aic": 27868.4808373336,
+      "persistence": 0.9939318661178432
+    },
+    "p": 0.2175,
+    "exceedances": 434,
+    "replicates": 1999,
+    "mc_se": 0.00922479674572833,
+    "mc_interval95": [
+      0.19945294336683378,
+      0.23558265094897732
+    ],
+    "null_q95": 0.314043519740919,
+    "n_months": 321,
+    "missing_months_interpolated": [],
+    "p_holm_six_assets": 0.6525
+  },
+  {
+    "asset": "Gasoline",
+    "S": 0.3657157708430577,
+    "parameters": {
+      "params": {
+        "mu": 0.0780314358547691,
+        "omega": 0.09641098662856189,
+        "alpha[1]": 0.06562532270304018,
+        "beta[1]": 0.9231637001636996,
+        "nu": 5.848102948896043
+      },
+      "converged": true,
+      "warnings": [],
+      "loglikelihood": -14747.556395491287,
+      "aic": 29505.112790982574,
+      "persistence": 0.9887890228667399
+    },
+    "p": 0.0205,
+    "exceedances": 40,
+    "replicates": 1999,
+    "mc_se": 0.00316857617866448,
+    "mc_interval95": [
+      0.014545229699616665,
+      0.026862058736556928
+    ],
+    "null_q95": 0.31602955044948755,
+    "n_months": 321,
+    "missing_months_interpolated": [],
+    "p_holm_six_assets": 0.123
+  },
+  {
+    "asset": "Propane",
+    "S": 0.15846236208014067,
+    "parameters": {
+      "params": {
+        "mu": 0.07832091898302553,
+        "omega": 0.2570838194953282,
+        "alpha[1]": 0.17039091911302642,
+        "beta[1]": 0.8233427190546747,
+        "nu": 3.658702058199763
+      },
+      "converged": true,
+      "warnings": [],
+      "loglikelihood": -14357.436675537143,
+      "aic": 28724.873351074286,
+      "persistence": 0.9937336381677011
+    },
+    "p": 0.308,
+    "exceedances": 615,
+    "replicates": 1999,
+    "mc_se": 0.010323177805307822,
+    "mc_interval95": [
+      0.28771139416820196,
+      0.3281527876507738
+    ],
+    "null_q95": 0.2660799618639832,
+    "n_months": 321,
+    "missing_months_interpolated": [],
+    "p_holm_six_assets": 0.6525
+  }
+]

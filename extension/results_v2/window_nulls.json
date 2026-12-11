@@ -1,0 +1,776 @@
+[
+  {
+    "asset": "WTI",
+    "window": "2000-2026",
+    "treatment": "raw",
+    "model": "GARCH",
+    "construction": "own-price-path",
+    "parameters": {
+      "params": {
+        "mu": 0.08738180765519547,
+        "omega": 0.08250248354564337,
+        "alpha[1]": 0.08152518178143905,
+        "beta[1]": 0.9083118756545308,
+        "nu": 6.3241583490177
+      },
+      "converged": true,
+      "warnings": [],
+      "loglikelihood": -14054.513119366708,
+      "aic": 28119.026238733415,
+      "persistence": 0.9898370574359698
+    },
+    "S": 0.3020574022919312,
+    "p": 0.051,
+    "exceedances": 101,
+    "replicates": 1999,
+    "mc_se": 0.004919298730510275,
+    "mc_interval95": [
+      0.04156647633923049,
+      0.06078405027134294
+    ],
+    "null_q95": 0.30235086329991673
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2026",
+    "treatment": "mar_jun",
+    "model": "GARCH",
+    "construction": "own-price-path",
+    "parameters": {
+      "params": {
+        "mu": 0.08738180765519547,
+        "omega": 0.08250248354564337,
+        "alpha[1]": 0.08152518178143905,
+        "beta[1]": 0.9083118756545308,
+        "nu": 6.3241583490177
+      },
+      "converged": true,
+      "warnings": [],
+      "loglikelihood": -14054.513119366708,
+      "aic": 28119.026238733415,
+      "persistence": 0.9898370574359698
+    },
+    "S": 0.3702474429274271,
+    "p": 0.0145,
+    "exceedances": 28,
+    "replicates": 1999,
+    "mc_se": 0.0026729898989708138,
+    "mc_interval95": [
+      0.00953173531041375,
+      0.01988619726752466
+    ],
+    "null_q95": 0.3029594346947514
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2026",
+    "treatment": "raw",
+    "model": "GJR",
+    "construction": "own-price-path",
+    "parameters": {
+      "params": {
+        "mu": 0.07416616772828422,
+        "omega": 0.07862403555000802,
+        "alpha[1]": 0.05138301505748994,
+        "gamma[1]": 0.04684705223463762,
+        "beta[1]": 0.9135349880891244,
+        "nu": 6.328925331791492
+      },
+      "converged": true,
+      "warnings": [],
+      "loglikelihood": -14046.126414824881,
+      "aic": 28104.252829649762,
+      "persistence": 0.9883415292639331
+    },
+    "S": 0.3020574022919312,
+    "p": 0.0595,
+    "exceedances": 118,
+    "replicates": 1999,
+    "mc_se": 0.005289600646551685,
+    "mc_interval95": [
+      0.049330247559675675,
+      0.07000427189995373
+    ],
+    "null_q95": 0.31019241620389215
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2026",
+    "treatment": "mar_jun",
+    "model": "GJR",
+    "construction": "own-price-path",
+    "parameters": {
+      "params": {
+        "mu": 0.07416616772828422,
+        "omega": 0.07862403555000802,
+        "alpha[1]": 0.05138301505748994,
+        "gamma[1]": 0.04684705223463762,
+        "beta[1]": 0.9135349880891244,
+        "nu": 6.328925331791492
+      },
+      "converged": true,
+      "warnings": [],
+      "loglikelihood": -14046.126414824881,
+      "aic": 28104.252829649762,
+      "persistence": 0.9883415292639331
+    },
+    "S": 0.3702474429274271,
+    "p": 0.02,
+    "exceedances": 39,
+    "replicates": 1999,
+    "mc_se": 0.0031304951684997056,
+    "mc_interval95": [
+      0.014120965673458611,
+      0.026287226714019563
+    ],
+    "null_q95": 0.3155391841088208
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2026",
+    "treatment": "raw",
+    "model": "EGARCH",
+    "construction": "own-price-path",
+    "parameters": {
+      "params": {
+        "mu": 0.06687528246962124,
+        "omega": 0.028539555156634065,
+        "alpha[1]": 0.15329360736153214,
+        "gamma[1]": -0.04563088865399728,
+        "beta[1]": 0.9861436814751603,
+        "nu": 6.215059075478785
+      },
+      "converged": true,
+      "warnings": [],
+      "loglikelihood": -14039.270292739417,
+      "aic": 28090.540585478833,
+      "persistence": 0.9861436814751603
+    },
+    "S": 0.3020574022919312,
+    "p": 0.0775,
+    "exceedances": 154,
+    "replicates": 1999,
+    "mc_se": 0.005978869040211535,
+    "mc_interval95": [
+      0.0659585307791697,
+      0.08934202064056417
+    ],
+    "null_q95": 0.32880214806562297
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2026",
+    "treatment": "mar_jun",
+    "model": "EGARCH",
+    "construction": "own-price-path",
+    "parameters": {
+      "params": {
+        "mu": 0.06687528246962124,
+        "omega": 0.028539555156634065,
+        "alpha[1]": 0.15329360736153214,
+        "gamma[1]": -0.04563088865399728,
+        "beta[1]": 0.9861436814751603,
+        "nu": 6.215059075478785
+      },
+      "converged": true,
+      "warnings": [],
+      "loglikelihood": -14039.270292739417,
+      "aic": 28090.540585478833,
+      "persistence": 0.9861436814751603
+    },
+    "S": 0.3702474429274271,
+    "p": 0.0275,
+    "exceedances": 54,
+    "replicates": 1999,
+    "mc_se": 0.0036567574434189644,
+    "mc_interval95": [
+      0.020574897020106418,
+      0.03481956798323509
+    ],
+    "null_q95": 0.329732897093173
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2026",
+    "treatment": "raw",
+    "model": "Block 252",
+    "construction": "price-weighted",
+    "S": 0.3020574022919312,
+    "p": 0.069,
+    "exceedances": 137,
+    "replicates": 1999,
+    "mc_se": 0.005667406814408156,
+    "mc_interval95": [
+      0.05807861748454926,
+      0.08023798320490372
+    ],
+    "null_q95": 0.3257209640750074
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2026",
+    "treatment": "mar_jun",
+    "model": "Block 252",
+    "construction": "price-weighted",
+    "S": 0.3702474429274271,
+    "p": 0.027,
+    "exceedances": 53,
+    "replicates": 1999,
+    "mc_se": 0.0036242930345103167,
+    "mc_interval95": [
+      0.020139401411150913,
+      0.0342559872173903
+    ],
+    "null_q95": 0.3226717916071911
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2026",
+    "treatment": "raw",
+    "model": "Block 504",
+    "construction": "price-weighted",
+    "S": 0.3020574022919312,
+    "p": 0.088,
+    "exceedances": 175,
+    "replicates": 1999,
+    "mc_se": 0.006334666526345329,
+    "mc_interval95": [
+      0.07574960072488207,
+      0.10053111045306393
+    ],
+    "null_q95": 0.35469024946815475
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2026",
+    "treatment": "mar_jun",
+    "model": "Block 504",
+    "construction": "price-weighted",
+    "S": 0.3702474429274271,
+    "p": 0.0375,
+    "exceedances": 74,
+    "replicates": 1999,
+    "mc_se": 0.004248161366991607,
+    "mc_interval95": [
+      0.029400021175725616,
+      0.04597583722758487
+    ],
+    "null_q95": 0.3497047788145356
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2019",
+    "treatment": "raw",
+    "model": "GARCH",
+    "construction": "own-price-path",
+    "parameters": {
+      "params": {
+        "mu": 0.07442816081188344,
+        "omega": 0.03390042802108595,
+        "alpha[1]": 0.05466114107590489,
+        "beta[1]": 0.9407426143278788,
+        "nu": 6.497602445390462
+      },
+      "converged": true,
+      "warnings": [],
+      "loglikelihood": -10146.056139155507,
+      "aic": 20302.112278311015,
+      "persistence": 0.9954037554037837
+    },
+    "S": 0.3034335695753825,
+    "p": 0.1045,
+    "exceedances": 208,
+    "replicates": 1999,
+    "mc_se": 0.006840312492861711,
+    "mc_interval95": [
+      0.09124085810953943,
+      0.11800865396332443
+    ],
+    "null_q95": 0.35713879240840973
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2019",
+    "treatment": "raw",
+    "model": "GJR",
+    "construction": "own-price-path",
+    "parameters": {
+      "params": {
+        "mu": 0.058894295776389646,
+        "omega": 0.029683308714889205,
+        "alpha[1]": 0.021534816333144045,
+        "gamma[1]": 0.05060444345737814,
+        "beta[1]": 0.9474918641880951,
+        "nu": 6.642674861418427
+      },
+      "converged": true,
+      "warnings": [],
+      "loglikelihood": -10132.928089060897,
+      "aic": 20277.856178121794,
+      "persistence": 0.9943289022499282
+    },
+    "S": 0.3034335695753825,
+    "p": 0.096,
+    "exceedances": 191,
+    "replicates": 1999,
+    "mc_se": 0.006587260432076449,
+    "mc_interval95": [
+      0.08324588235903928,
+      0.10901970463600848
+    ],
+    "null_q95": 0.3511258324336814
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2019",
+    "treatment": "raw",
+    "model": "EGARCH",
+    "construction": "own-price-path",
+    "parameters": {
+      "params": {
+        "mu": 0.04851634242841512,
+        "omega": 0.01503272720201459,
+        "alpha[1]": 0.10414659466930107,
+        "gamma[1]": -0.05323862901147934,
+        "beta[1]": 0.9921871250302082,
+        "nu": 6.701974873208461
+      },
+      "converged": true,
+      "warnings": [],
+      "loglikelihood": -10123.127526231001,
+      "aic": 20258.255052462002,
+      "persistence": 0.9921871250302082
+    },
+    "S": 0.3034335695753825,
+    "p": 0.1055,
+    "exceedances": 210,
+    "replicates": 1999,
+    "mc_se": 0.006869124762296867,
+    "mc_interval95": [
+      0.09218332993606862,
+      0.11906429066031135
+    ],
+    "null_q95": 0.3663230105233674
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2019",
+    "treatment": "raw",
+    "model": "Block 252",
+    "construction": "price-weighted",
+    "S": 0.3034335695753825,
+    "p": 0.085,
+    "exceedances": 169,
+    "replicates": 1999,
+    "mc_se": 0.0062359842847781455,
+    "mc_interval95": [
+      0.07294629267251258,
+      0.09734008848754226
+    ],
+    "null_q95": 0.3322819937010323
+  },
+  {
+    "asset": "WTI",
+    "window": "2000-2019",
+    "treatment": "raw",
+    "model": "Block 504",
+    "construction": "price-weighted",
+    "S": 0.3034335695753825,
+    "p": 0.104,
+    "exceedances": 207,
+    "replicates": 1999,
+    "mc_se": 0.0068258332824644935,
+    "mc_interval95": [
+      0.09076976599034925,
+      0.11748069179823689
+    ],
+    "null_q95": 0.35673669031796673
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2026",
+    "treatment": "raw",
+    "model": "GARCH",
+    "construction": "own-price-path",
+    "parameters": {
+      "params": {
+        "mu": 0.07053002816120449,
+        "omega": 0.049595900513703904,
+        "alpha[1]": 0.07378321880431918,
+        "beta[1]": 0.9209835135519224,
+        "nu": 6.201628384741307
+      },
+      "converged": true,
+      "warnings": [],
+      "loglikelihood": -14037.48912184137,
+      "aic": 28084.97824368274,
+      "persistence": 0.9947667323562416
+    },
+    "S": 0.36581821894758093,
+    "p": 0.027,
+    "exceedances": 53,
+    "replicates": 1999,
+    "mc_se": 0.0036242930345103167,
+    "mc_interval95": [
+      0.020139401411150913,
+      0.0342559872173903
+    ],
+    "null_q95": 0.32195424546571955
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2026",
+    "treatment": "mar_jun",
+    "model": "GARCH",
+    "construction": "own-price-path",
+    "parameters": {
+      "params": {
+        "mu": 0.07053002816120449,
+        "omega": 0.049595900513703904,
+        "alpha[1]": 0.07378321880431918,
+        "beta[1]": 0.9209835135519224,
+        "nu": 6.201628384741307
+      },
+      "converged": true,
+      "warnings": [],
+      "loglikelihood": -14037.48912184137,
+      "aic": 28084.97824368274,
+      "persistence": 0.9947667323562416
+    },
+    "S": 0.39833746658783314,
+    "p": 0.0155,
+    "exceedances": 30,
+    "replicates": 1999,
+    "mc_se": 0.0027622228367747597,
+    "mc_interval95": [
+      0.010353939991532177,
+      0.02106225855526263
+    ],
+    "null_q95": 0.32301043360609727
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2026",
+    "treatment": "raw",
+    "model": "GJR",
+    "construction": "own-price-path",
+    "parameters": {
+      "params": {
+        "mu": 0.060239555963454774,
+        "omega": 0.04902989840590762,
+        "alpha[1]": 0.050681008274462105,
+        "gamma[1]": 0.03977976542546025,
+        "beta[1]": 0.9230425425578402,
+        "nu": 6.301109624528667
+      },
+      "converged": true,
+      "warnings": [],
+      "loglikelihood": -14029.424556590831,
+      "aic": 28070.849113181663,
+      "persistence": 0.9936134335450325
+    },
+    "S": 0.36581821894758093,
+    "p": 0.0265,
+    "exceedances": 52,
+    "replicates": 1999,
+    "mc_se": 0.0035915003828483716,
+    "mc_interval95": [
+      0.019704560372392304,
+      0.03369175097339442
+    ],
+    "null_q95": 0.331174699498252
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2026",
+    "treatment": "mar_jun",
+    "model": "GJR",
+    "construction": "own-price-path",
+    "parameters": {
+      "params": {
+        "mu": 0.060239555963454774,
+        "omega": 0.04902989840590762,
+        "alpha[1]": 0.050681008274462105,
+        "gamma[1]": 0.03977976542546025,
+        "beta[1]": 0.9230425425578402,
+        "nu": 6.301109624528667
+      },
+      "converged": true,
+      "warnings": [],
+      "loglikelihood": -14029.424556590831,
+      "aic": 28070.849113181663,
+      "persistence": 0.9936134335450325
+    },
+    "S": 0.39833746658783314,
+    "p": 0.0175,
+    "exceedances": 34,
+    "replicates": 1999,
+    "mc_se": 0.002932042803234632,
+    "mc_interval95": [
+      0.01201580654411539,
+      0.023396867517973312
+    ],
+    "null_q95": 0.329733493186488
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2026",
+    "treatment": "raw",
+    "model": "EGARCH",
+    "construction": "own-price-path",
+    "parameters": {
+      "params": {
+        "mu": 0.05098064606129082,
+        "omega": 0.024665866893389874,
+        "alpha[1]": 0.14661834824463613,
+        "gamma[1]": -0.03969114075344558,
+        "beta[1]": 0.9882516526677722,
+        "nu": 6.310782529791576
+      },
+      "converged": true,
+      "warnings": [],
+      "loglikelihood": -14023.444952240354,
+      "aic": 28058.889904480708,
+      "persistence": 0.9882516526677722
+    },
+    "S": 0.36581821894758093,
+    "p": 0.0335,
+    "exceedances": 66,
+    "replicates": 1999,
+    "mc_se": 0.004023540107914919,
+    "mc_interval95": [
+      0.025846232135531576,
+      0.04153709353432536
+    ],
+    "null_q95": 0.3382632435675821
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2026",
+    "treatment": "mar_jun",
+    "model": "EGARCH",
+    "construction": "own-price-path",
+    "parameters": {
+      "params": {
+        "mu": 0.05098064606129082,
+        "omega": 0.024665866893389874,
+        "alpha[1]": 0.14661834824463613,
+        "gamma[1]": -0.03969114075344558,
+        "beta[1]": 0.9882516526677722,
+        "nu": 6.310782529791576
+      },
+      "converged": true,
+      "warnings": [],
+      "loglikelihood": -14023.444952240354,
+      "aic": 28058.889904480708,
+      "persistence": 0.9882516526677722
+    },
+    "S": 0.39833746658783314,
+    "p": 0.02,
+    "exceedances": 39,
+    "replicates": 1999,
+    "mc_se": 0.0031304951684997056,
+    "mc_interval95": [
+      0.014120965673458611,
+      0.026287226714019563
+    ],
+    "null_q95": 0.3377583929735652
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2026",
+    "treatment": "raw",
+    "model": "Block 252",
+    "construction": "price-weighted",
+    "S": 0.36581821894758093,
+    "p": 0.0255,
+    "exceedances": 50,
+    "replicates": 1999,
+    "mc_se": 0.003524893615415932,
+    "mc_interval95": [
+      0.018836916182632016,
+      0.032561237656512074
+    ],
+    "null_q95": 0.3252306968969369
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2026",
+    "treatment": "mar_jun",
+    "model": "Block 252",
+    "construction": "price-weighted",
+    "S": 0.39833746658783314,
+    "p": 0.0135,
+    "exceedances": 26,
+    "replicates": 1999,
+    "mc_se": 0.0025804796065847916,
+    "mc_interval95": [
+      0.008716165626787137,
+      0.018703476421672777
+    ],
+    "null_q95": 0.3198390003464494
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2026",
+    "treatment": "raw",
+    "model": "Block 504",
+    "construction": "price-weighted",
+    "S": 0.36581821894758093,
+    "p": 0.0325,
+    "exceedances": 64,
+    "replicates": 1999,
+    "mc_se": 0.003965081966365891,
+    "mc_interval95": [
+      0.02496235953256175,
+      0.04042282862324516
+    ],
+    "null_q95": 0.33737242203409384
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2026",
+    "treatment": "mar_jun",
+    "model": "Block 504",
+    "construction": "price-weighted",
+    "S": 0.39833746658783314,
+    "p": 0.0205,
+    "exceedances": 40,
+    "replicates": 1999,
+    "mc_se": 0.00316857617866448,
+    "mc_interval95": [
+      0.014545229699616665,
+      0.026862058736556928
+    ],
+    "null_q95": 0.3340995965598697
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2019",
+    "treatment": "raw",
+    "model": "GARCH",
+    "construction": "own-price-path",
+    "parameters": {
+      "params": {
+        "mu": 0.051976968947982635,
+        "omega": 0.014832842310804404,
+        "alpha[1]": 0.04384513677773701,
+        "beta[1]": 0.9547016509273044,
+        "nu": 6.524774675554861
+      },
+      "converged": true,
+      "warnings": [],
+      "loglikelihood": -10113.647183040846,
+      "aic": 20237.294366081693,
+      "persistence": 0.9985467877050415
+    },
+    "S": 0.3190573397620775,
+    "p": 0.0855,
+    "exceedances": 170,
+    "replicates": 1999,
+    "mc_se": 0.006252589463574272,
+    "mc_interval95": [
+      0.07341319918920938,
+      0.09787223704134586
+    ],
+    "null_q95": 0.35848682897450523
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2019",
+    "treatment": "raw",
+    "model": "GJR",
+    "construction": "own-price-path",
+    "parameters": {
+      "params": {
+        "mu": 0.03821784139202659,
+        "omega": 0.011141944620127481,
+        "alpha[1]": 0.014739940554090333,
+        "gamma[1]": 0.043657291862581216,
+        "beta[1]": 0.9615868819415803,
+        "nu": 6.93235837700849
+      },
+      "converged": true,
+      "warnings": [],
+      "loglikelihood": -10098.072167057102,
+      "aic": 20208.144334114204,
+      "persistence": 0.9981554684269612
+    },
+    "S": 0.3190573397620775,
+    "p": 0.082,
+    "exceedances": 163,
+    "replicates": 1999,
+    "mc_se": 0.006134981662564282,
+    "mc_interval95": [
+      0.07014755553880894,
+      0.0941444945893327
+    ],
+    "null_q95": 0.355563130564691
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2019",
+    "treatment": "raw",
+    "model": "EGARCH",
+    "construction": "own-price-path",
+    "parameters": {
+      "params": {
+        "mu": 0.03043903476950569,
+        "omega": 0.010559224061024209,
+        "alpha[1]": 0.08772326697383816,
+        "gamma[1]": -0.04140687930100997,
+        "beta[1]": 0.9950430821031176,
+        "nu": 6.906069905259635
+      },
+      "converged": true,
+      "warnings": [],
+      "loglikelihood": -10097.804741020052,
+      "aic": 20207.609482040105,
+      "persistence": 0.9950430821031176
+    },
+    "S": 0.3190573397620775,
+    "p": 0.0845,
+    "exceedances": 168,
+    "replicates": 1999,
+    "mc_se": 0.006219314672855845,
+    "mc_interval95": [
+      0.07247951308230426,
+      0.09680781297911738
+    ],
+    "null_q95": 0.3600434312796323
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2019",
+    "treatment": "raw",
+    "model": "Block 252",
+    "construction": "price-weighted",
+    "S": 0.3190573397620775,
+    "p": 0.0685,
+    "exceedances": 136,
+    "replicates": 1999,
+    "mc_se": 0.0056483515294287415,
+    "mc_interval95": [
+      0.057616540609276935,
+      0.07970100372901616
+    ],
+    "null_q95": 0.3363576190869944
+  },
+  {
+    "asset": "Brent",
+    "window": "2000-2019",
+    "treatment": "raw",
+    "model": "Block 504",
+    "construction": "price-weighted",
+    "S": 0.3190573397620775,
+    "p": 0.0815,
+    "exceedances": 162,
+    "replicates": 1999,
+    "mc_se": 0.006117914268768401,
+    "mc_interval95": [
+      0.06968155963383074,
+      0.09361143521582893
+    ],
+    "null_q95": 0.35193080810537697
+  }
+]

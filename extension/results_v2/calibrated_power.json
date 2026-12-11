@@ -1,0 +1,138 @@
+{
+  "calibrations": [
+    {
+      "target_S": 0.3702474429274271,
+      "grid": [
+        [
+          0.0,
+          0.17321405938644155
+        ],
+        [
+          0.2,
+          0.25405849336470404
+        ],
+        [
+          0.4,
+          0.4176308633231603
+        ]
+      ],
+      "calibrated_amplitude": 0.3404541015625,
+      "calibration_median_S": 0.3702471755009464,
+      "design": "Monthly log AR2",
+      "amplitude_units": "log monthly absolute-change index",
+      "parameters": [
+        0.004591695597914667,
+        0.5872461837586357,
+        0.2316355950997917
+      ],
+      "n_calibration": 1999
+    },
+    {
+      "target_S": 0.3702474429274271,
+      "grid": [
+        [
+          0.0,
+          0.14733861513214494
+        ],
+        [
+          0.2,
+          0.15684414706967173
+        ],
+        [
+          0.4,
+          0.18960687730918838
+        ],
+        [
+          0.6000000000000001,
+          0.23836213081243687
+        ],
+        [
+          0.8,
+          0.29250817888945724
+        ],
+        [
+          1.0,
+          0.3474070000472485
+        ],
+        [
+          1.2000000000000002,
+          0.3891844307374699
+        ]
+      ],
+      "calibrated_amplitude": 1.0967529296874998,
+      "calibration_median_S": 0.3702441511574743,
+      "design": "Daily GARCH with log-variance modulation",
+      "amplitude_units": "log multiplicative daily variance",
+      "parameters": {
+        "params": {
+          "mu": 0.08738180765519547,
+          "omega": 0.08250248354564337,
+          "alpha[1]": 0.08152518178143905,
+          "beta[1]": 0.9083118756545308,
+          "nu": 6.3241583490177
+        },
+        "converged": true,
+        "warnings": [],
+        "loglikelihood": -14054.513119366708,
+        "aic": 28119.026238733415,
+        "persistence": 0.9898370574359698
+      },
+      "n_calibration": 1999
+    }
+  ],
+  "evaluations": [
+    {
+      "design": "Monthly log AR2",
+      "n_months": 168,
+      "amplitude": 0.3404541015625,
+      "median_S": 0.3260538205180291,
+      "power": 0.3106553276638319,
+      "mc_se": 0.010350259004473483,
+      "null_size_check": 0.04352176088044022,
+      "critical_S": 0.4006983392815716,
+      "n_evaluation": 1999,
+      "n_null_calibration": 1999,
+      "mask": "raw"
+    },
+    {
+      "design": "Monthly log AR2",
+      "n_months": 321,
+      "amplitude": 0.3404541015625,
+      "median_S": 0.363370063506498,
+      "power": 0.4332166083041521,
+      "mc_se": 0.011082933050384231,
+      "null_size_check": 0.04452226113056528,
+      "critical_S": 0.3850534585319269,
+      "n_evaluation": 1999,
+      "n_null_calibration": 1999,
+      "mask": "mar_jun"
+    },
+    {
+      "design": "Daily GARCH with log-variance modulation",
+      "n_months": 168,
+      "amplitude": 1.0967529296874998,
+      "median_S": 0.3375329239562654,
+      "power": 0.5587793896948474,
+      "mc_se": 0.01110559132837721,
+      "null_size_check": 0.05652826413206603,
+      "critical_S": 0.3160889274548364,
+      "n_evaluation": 1999,
+      "n_null_calibration": 1999,
+      "mask": "raw"
+    },
+    {
+      "design": "Daily GARCH with log-variance modulation",
+      "n_months": 321,
+      "amplitude": 1.0967529296874998,
+      "median_S": 0.36112147019859336,
+      "power": 0.6543271635817909,
+      "mc_se": 0.010637111325875984,
+      "null_size_check": 0.05252626313156578,
+      "critical_S": 0.3100014395681909,
+      "n_evaluation": 1999,
+      "n_null_calibration": 1999,
+      "mask": "mar_jun"
+    }
+  ],
+  "limitation": "Matching one statistic does not identify a unique DGP or amplitude. Masking differs by historical window; amplitudes in the two models have different units."
+}

@@ -1,0 +1,117 @@
+{
+ "nominal": [
+  {
+   "index": "nominal",
+   "period": "2000-2026",
+   "covid_masked": false,
+   "dominant_period_yr": 11.77,
+   "band_peak_yr": 3.48,
+   "band_share": 0.366,
+   "p_ar1": 0.032,
+   "ar1": 0.66,
+   "p_garch": 0.019,
+   "garch_band_share_95": 0.323,
+   "p_shuffle": 0.005
+  },
+  {
+   "index": "nominal",
+   "period": "2000-2026",
+   "covid_masked": true,
+   "dominant_period_yr": 11.77,
+   "band_peak_yr": 3.45,
+   "band_share": 0.398,
+   "p_ar1": 0.019,
+   "ar1": 0.67,
+   "p_garch": 0.017,
+   "garch_band_share_95": 0.331,
+   "p_shuffle": 0.007
+  },
+  {
+   "index": "nominal",
+   "period": "1987-1999",
+   "covid_masked": false,
+   "dominant_period_yr": 5.89,
+   "band_peak_yr": 3.16,
+   "band_share": 0.21,
+   "p_ar1": 0.229,
+   "ar1": 0.64,
+   "p_garch": 0.274,
+   "garch_band_share_95": 0.355,
+   "p_shuffle": 0.156
+  }
+ ],
+ "variants": [
+  {
+   "index": "real",
+   "period": "1987-1999",
+   "covid_masked": false,
+   "dominant_period_yr": 5.89,
+   "band_peak_yr": 3.19,
+   "band_share": 0.209,
+   "p_ar1": 0.219,
+   "ar1": 0.64,
+   "p_garch": 0.303,
+   "garch_band_share_95": 0.341
+  },
+  {
+   "index": "real",
+   "period": "2000-2026",
+   "covid_masked": false,
+   "dominant_period_yr": 11.77,
+   "band_peak_yr": 3.48,
+   "band_share": 0.367,
+   "p_ar1": 0.024,
+   "ar1": 0.66,
+   "p_garch": 0.042,
+   "garch_band_share_95": 0.353
+  },
+  {
+   "index": "normalized",
+   "period": "1987-1999",
+   "covid_masked": false,
+   "dominant_period_yr": 5.6,
+   "band_peak_yr": 4.49,
+   "band_share": 0.203,
+   "p_ar1": 0.253,
+   "ar1": 0.63,
+   "p_garch": 0.389,
+   "garch_band_share_95": 0.363
+  },
+  {
+   "index": "normalized",
+   "period": "2000-2026",
+   "covid_masked": false,
+   "dominant_period_yr": 3.48,
+   "band_peak_yr": 3.48,
+   "band_share": 0.379,
+   "p_ar1": 0.014,
+   "ar1": 0.64,
+   "p_garch": 0.058,
+   "garch_band_share_95": 0.384
+  },
+  {
+   "index": "pct",
+   "period": "1987-1999",
+   "covid_masked": false,
+   "dominant_period_yr": 3.75,
+   "band_peak_yr": 3.75,
+   "band_share": 0.319,
+   "p_ar1": 0.048,
+   "ar1": 0.53,
+   "p_garch": 0.094,
+   "garch_band_share_95": 0.369
+  },
+  {
+   "index": "pct",
+   "period": "2000-2026",
+   "covid_masked": false,
+   "dominant_period_yr": 3.67,
+   "band_peak_yr": 3.67,
+   "band_share": 0.256,
+   "p_ar1": 0.128,
+   "ar1": 0.59,
+   "p_garch": 0.214,
+   "garch_band_share_95": 0.364
+  }
+ ]
+}

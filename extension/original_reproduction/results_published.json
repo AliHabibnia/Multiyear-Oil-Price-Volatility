@@ -1,0 +1,459 @@
+{
+ "data": {
+  "start": "1986-01-02",
+  "end": "2026-09-29",
+  "n_days": 9512,
+  "min_price": -36.98,
+  "min_date": "2020-04-20",
+  "cpi_last": "2026-08-01"
+ },
+ "main": [
+  {
+   "index": "nominal",
+   "period": "2000-2026",
+   "covid_masked": true,
+   "dominant_period_yr": 3.45,
+   "band_share": 0.37,
+   "p_ar1": 0.031,
+   "ar1": 0.67,
+   "p_garch": 0.013,
+   "garch_band_share_95": 0.313,
+   "p_shuffle": 0.014
+  },
+  {
+   "index": "nominal",
+   "period": "2000-2026",
+   "covid_masked": false,
+   "dominant_period_yr": 11.77,
+   "band_share": 0.302,
+   "p_ar1": 0.053,
+   "ar1": 0.59,
+   "p_garch": 0.069,
+   "garch_band_share_95": 0.319,
+   "p_shuffle": 0.027
+  },
+  {
+   "index": "nominal",
+   "period": "1986-1999",
+   "covid_masked": false,
+   "dominant_period_yr": 6.56,
+   "band_share": 0.169,
+   "p_ar1": 0.34,
+   "ar1": 0.64,
+   "p_garch": 0.383,
+   "garch_band_share_95": 0.334,
+   "p_shuffle": 0.249
+  },
+  {
+   "index": "nominal",
+   "period": "2000-2019",
+   "covid_masked": false,
+   "dominant_period_yr": 11.77,
+   "band_share": 0.303,
+   "p_ar1": 0.095,
+   "ar1": 0.72,
+   "p_garch": 0.09,
+   "garch_band_share_95": 0.352,
+   "p_shuffle": 0.027
+  }
+ ],
+ "variants": [
+  {
+   "index": "nominal",
+   "period": "1986-1999",
+   "covid_masked": false,
+   "dominant_period_yr": 6.56,
+   "band_share": 0.169,
+   "p_ar1": 0.34,
+   "ar1": 0.64,
+   "p_garch": 0.383,
+   "garch_band_share_95": 0.334,
+   "p_shuffle": 0.249
+  },
+  {
+   "index": "nominal",
+   "period": "2000-2026",
+   "covid_masked": true,
+   "dominant_period_yr": 3.45,
+   "band_share": 0.37,
+   "p_ar1": 0.031,
+   "ar1": 0.67,
+   "p_garch": 0.013,
+   "garch_band_share_95": 0.313,
+   "p_shuffle": 0.014
+  },
+  {
+   "index": "nominal",
+   "period": "2000-2019",
+   "covid_masked": false,
+   "dominant_period_yr": 11.77,
+   "band_share": 0.303,
+   "p_ar1": 0.095,
+   "ar1": 0.72,
+   "p_garch": 0.09,
+   "garch_band_share_95": 0.352,
+   "p_shuffle": 0.027
+  },
+  {
+   "index": "real",
+   "period": "1986-1999",
+   "covid_masked": false,
+   "dominant_period_yr": 6.56,
+   "band_share": 0.17,
+   "p_ar1": 0.337,
+   "ar1": 0.64,
+   "p_garch": 0.419,
+   "garch_band_share_95": 0.309
+  },
+  {
+   "index": "real",
+   "period": "2000-2026",
+   "covid_masked": true,
+   "dominant_period_yr": 3.45,
+   "band_share": 0.365,
+   "p_ar1": 0.024,
+   "ar1": 0.67,
+   "p_garch": 0.024,
+   "garch_band_share_95": 0.311
+  },
+  {
+   "index": "real",
+   "period": "2000-2019",
+   "covid_masked": false,
+   "dominant_period_yr": 11.77,
+   "band_share": 0.302,
+   "p_ar1": 0.089,
+   "ar1": 0.7,
+   "p_garch": 0.128,
+   "garch_band_share_95": 0.357
+  },
+  {
+   "index": "normalized",
+   "period": "1986-1999",
+   "covid_masked": false,
+   "dominant_period_yr": 6.32,
+   "band_share": 0.166,
+   "p_ar1": 0.38,
+   "ar1": 0.64,
+   "p_garch": 0.553,
+   "garch_band_share_95": 0.372
+  },
+  {
+   "index": "normalized",
+   "period": "2000-2026",
+   "covid_masked": true,
+   "dominant_period_yr": 3.45,
+   "band_share": 0.399,
+   "p_ar1": 0.013,
+   "ar1": 0.6,
+   "p_garch": 0.038,
+   "garch_band_share_95": 0.376
+  },
+  {
+   "index": "normalized",
+   "period": "2000-2019",
+   "covid_masked": false,
+   "dominant_period_yr": 3.31,
+   "band_share": 0.34,
+   "p_ar1": 0.043,
+   "ar1": 0.55,
+   "p_garch": 0.148,
+   "garch_band_share_95": 0.421
+  },
+  {
+   "index": "pct",
+   "period": "1986-1999",
+   "covid_masked": false,
+   "dominant_period_yr": 2.99,
+   "band_share": 0.212,
+   "p_ar1": 0.24,
+   "ar1": 0.63,
+   "p_garch": 0.311,
+   "garch_band_share_95": 0.367
+  },
+  {
+   "index": "pct",
+   "period": "2000-2026",
+   "covid_masked": true,
+   "dominant_period_yr": 6.44,
+   "band_share": 0.276,
+   "p_ar1": 0.097,
+   "ar1": 0.6,
+   "p_garch": 0.096,
+   "garch_band_share_95": 0.312
+  },
+  {
+   "index": "pct",
+   "period": "2000-2019",
+   "covid_masked": false,
+   "dominant_period_yr": 6.69,
+   "band_share": 0.213,
+   "p_ar1": 0.21,
+   "ar1": 0.62,
+   "p_garch": 0.347,
+   "garch_band_share_95": 0.385
+  }
+ ],
+ "robust": [
+  {
+   "index": "nominal",
+   "period": "1996-2026",
+   "covid_masked": true,
+   "dominant_period_yr": 3.45,
+   "band_share": 0.346,
+   "p_ar1": 0.046,
+   "ar1": 0.68,
+   "p_garch": 0.037,
+   "garch_band_share_95": 0.322,
+   "test": "Start 1996"
+  },
+  {
+   "index": "nominal",
+   "period": "1998-2026",
+   "covid_masked": true,
+   "dominant_period_yr": 3.45,
+   "band_share": 0.356,
+   "p_ar1": 0.027,
+   "ar1": 0.68,
+   "p_garch": 0.02,
+   "garch_band_share_95": 0.293,
+   "test": "Start 1998"
+  },
+  {
+   "index": "nominal",
+   "period": "2000-2026",
+   "covid_masked": true,
+   "dominant_period_yr": 3.45,
+   "band_share": 0.37,
+   "p_ar1": 0.027,
+   "ar1": 0.67,
+   "p_garch": 0.02,
+   "garch_band_share_95": 0.295,
+   "test": "Start 2000"
+  },
+  {
+   "index": "nominal",
+   "period": "2002-2026",
+   "covid_masked": true,
+   "dominant_period_yr": 3.45,
+   "band_share": 0.388,
+   "p_ar1": 0.02,
+   "ar1": 0.67,
+   "p_garch": 0.017,
+   "garch_band_share_95": 0.322,
+   "test": "Start 2002"
+  },
+  {
+   "index": "nominal",
+   "period": "2004-2026",
+   "covid_masked": true,
+   "dominant_period_yr": 3.48,
+   "band_share": 0.407,
+   "p_ar1": 0.015,
+   "ar1": 0.67,
+   "p_garch": 0.007,
+   "garch_band_share_95": 0.301,
+   "test": "Start 2004"
+  },
+  {
+   "test": "Mask 2020-04 to 2020-04",
+   "dominant_period_yr": 11.77,
+   "band_share": 0.343,
+   "p_ar1": 0.036
+  },
+  {
+   "test": "Mask 2020-03 to 2020-05",
+   "dominant_period_yr": 3.45,
+   "band_share": 0.367,
+   "p_ar1": 0.029
+  },
+  {
+   "test": "Mask 2020-03 to 2020-06",
+   "dominant_period_yr": 3.45,
+   "band_share": 0.37,
+   "p_ar1": 0.032
+  },
+  {
+   "test": "Mask 2020-02 to 2020-07",
+   "dominant_period_yr": 3.45,
+   "band_share": 0.373,
+   "p_ar1": 0.024
+  },
+  {
+   "test": "Winsorize daily at 99.5th pct (no mask)",
+   "dominant_period_yr": 11.77,
+   "band_share": 0.349,
+   "p_ar1": 0.04
+  },
+  {
+   "test": "Band 2.5-5.0 yr",
+   "dominant_period_yr": 3.45,
+   "band_share": 0.508,
+   "p_ar1": 0.037
+  },
+  {
+   "test": "Band 3.0-4.0 yr",
+   "dominant_period_yr": 3.45,
+   "band_share": 0.36,
+   "p_ar1": 0.014
+  },
+  {
+   "test": "Band 3.0-4.5 yr",
+   "dominant_period_yr": 3.45,
+   "band_share": 0.37,
+   "p_ar1": 0.038
+  },
+  {
+   "test": "Band 3.5-4.5 yr",
+   "dominant_period_yr": 3.45,
+   "band_share": 0.152,
+   "p_ar1": 0.195
+  }
+ ],
+ "peaks": [
+  {
+   "peak": "1990-11",
+   "level": 1.28,
+   "onset": "1989-05",
+   "lead_months": 18
+  },
+  {
+   "peak": "2000-10",
+   "level": 0.81,
+   "onset": "1999-05",
+   "lead_months": 17
+  },
+  {
+   "peak": "2003-04",
+   "level": 1.1,
+   "onset": "2003-01",
+   "lead_months": 3,
+   "interval_yr": 2.5
+  },
+  {
+   "peak": "2008-09",
+   "level": 3.02,
+   "onset": "2007-10",
+   "lead_months": 11,
+   "interval_yr": 5.42
+  },
+  {
+   "peak": "2011-08",
+   "level": 2.02,
+   "onset": "2011-05",
+   "lead_months": 3,
+   "interval_yr": 2.92
+  },
+  {
+   "peak": "2014-12",
+   "level": 1.48,
+   "onset": "2014-11",
+   "lead_months": 1,
+   "interval_yr": 3.33
+  },
+  {
+   "peak": "2018-10",
+   "level": 1.01,
+   "onset": "2018-06",
+   "lead_months": 4,
+   "interval_yr": 3.83
+  },
+  {
+   "peak": "2022-06",
+   "level": 2.86,
+   "onset": "2021-03",
+   "lead_months": 15,
+   "interval_yr": 3.67
+  },
+  {
+   "peak": "2026-06",
+   "level": 2.96,
+   "onset": "2026-03",
+   "lead_months": 3,
+   "interval_yr": 4.0
+  }
+ ],
+ "clock": {
+  "period": 3.68,
+  "resid_sd_yr": 0.54,
+  "next_peak": 2029.94,
+  "pi68": [
+   2029.26,
+   2030.63
+  ],
+  "pi95": [
+   2028.27,
+   2031.61
+  ],
+  "mean_interval": 3.67,
+  "sd_interval": 0.93,
+  "median_lead_months": 3.5
+ },
+ "idx2021": {
+  "2021-01": 0.63,
+  "2021-02": 0.95,
+  "2021-03": 1.52,
+  "2021-04": 0.88,
+  "2021-05": 0.94,
+  "2021-06": 0.64,
+  "2021-07": 1.25,
+  "2021-08": 1.32,
+  "2021-09": 0.84,
+  "2021-10": 1.0,
+  "2021-11": 1.76,
+  "2021-12": 1.21,
+  "2022-01": 1.19,
+  "2022-02": 1.53,
+  "2022-03": 5.08,
+  "2022-04": 2.61,
+  "2022-05": 2.48,
+  "2022-06": 2.16
+ },
+ "wavelet": {
+  "nominal": {
+   "sig_runs": [
+    "2007-01 to 2011-04",
+    "2020-03 to 2026-04"
+   ],
+   "pct_months_sig_inside_coi": {
+    "1986-1999": 0.0,
+    "2000-2026": 26.9
+   },
+   "sig_level": 0.22,
+   "ar1": 0.68
+  },
+  "normalized": {
+   "sig_runs": [
+    "1989-03 to 1992-09",
+    "2021-03 to 2024-07"
+   ],
+   "pct_months_sig_inside_coi": {
+    "1986-1999": 18.7,
+    "2000-2026": 2.3
+   },
+   "sig_level": 0.187,
+   "ar1": 0.62
+  },
+  "pct": {
+   "sig_runs": [],
+   "pct_months_sig_inside_coi": {
+    "1986-1999": 0.0,
+    "2000-2026": 0.0
+   },
+   "sig_level": 0.186,
+   "ar1": 0.62
+  }
+ },
+ "events": {
+  "ovx_2021_12_01": 78.18,
+  "ovx_2022_03_07": 78.91,
+  "ovx_2026_01_02": 28.4,
+  "ovx_2026_01_30": 55.91,
+  "ovx_2026_02_27": 64.68,
+  "ovx_2026_max": 120.91,
+  "ovx_2020_max": 325.15,
+  "brent_2025_12_31": 60.85,
+  "brent_2026_02_27": 72.87,
+  "ovx_2026_max_date": "2026-03-11"
+ }
+}

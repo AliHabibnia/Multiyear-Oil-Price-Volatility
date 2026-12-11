@@ -1,0 +1,6 @@
+19-month interval centered on None S, period of maximum: 0.37024744292742695 3.4478114478114477
+19-month interval centered on 2008-09 S, period of maximum: 0.39839316996034607 11.770114942528735
+19-month interval centered on 2014-12 S, period of maximum: 0.30029906709176957 11.770114942528735
+Consecutive exceedance months: 1 First qualifying run starts: 2021-03
+Consecutive exceedance months: 2 First qualifying run starts: 2021-07
+Consecutive exceedance months: 3 First qualifying run starts: 2022-02

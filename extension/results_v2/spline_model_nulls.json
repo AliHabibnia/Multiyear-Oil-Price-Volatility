@@ -1,0 +1,130 @@
+[
+  {
+    "asset": "WTI",
+    "treatment": "raw",
+    "construction": "price-weighted",
+    "S": 0.3020574022919312,
+    "model": "Multiplicative spline-scale GARCH-t",
+    "p": 0.029,
+    "exceedances": 57,
+    "replicates": 1999,
+    "mc_se": 0.003752265982043384,
+    "mc_interval95": [
+      0.02188514026185322,
+      0.03650654889480984
+    ],
+    "null_q95": 0.27756013434452115
+  },
+  {
+    "asset": "WTI",
+    "treatment": "raw",
+    "construction": "own-price-path",
+    "S": 0.3020574022919312,
+    "model": "Multiplicative spline-scale GARCH-t",
+    "p": 0.0375,
+    "exceedances": 74,
+    "replicates": 1999,
+    "mc_se": 0.004248161366991607,
+    "mc_interval95": [
+      0.029400021175725616,
+      0.04597583722758487
+    ],
+    "null_q95": 0.2876222269864187
+  },
+  {
+    "asset": "WTI",
+    "treatment": "mar_jun",
+    "construction": "price-weighted",
+    "S": 0.3702474429274271,
+    "model": "Multiplicative spline-scale GARCH-t",
+    "p": 0.006,
+    "exceedances": 11,
+    "replicates": 1999,
+    "mc_se": 0.0017268468374467957,
+    "mc_interval95": [
+      0.002927012128733899,
+      0.009503334955640687
+    ],
+    "null_q95": 0.2715840780667709
+  },
+  {
+    "asset": "WTI",
+    "treatment": "mar_jun",
+    "construction": "own-price-path",
+    "S": 0.3702474429274271,
+    "model": "Multiplicative spline-scale GARCH-t",
+    "p": 0.0115,
+    "exceedances": 22,
+    "replicates": 1999,
+    "mc_se": 0.0023840878758971955,
+    "mc_interval95": [
+      0.007108124915986504,
+      0.016314835784410307
+    ],
+    "null_q95": 0.28673510545205244
+  },
+  {
+    "asset": "Brent",
+    "treatment": "raw",
+    "construction": "price-weighted",
+    "S": 0.36581821894758093,
+    "model": "Multiplicative spline-scale GARCH-t",
+    "p": 0.006,
+    "exceedances": 11,
+    "replicates": 1999,
+    "mc_se": 0.0017268468374467957,
+    "mc_interval95": [
+      0.002927012128733899,
+      0.009503334955640687
+    ],
+    "null_q95": 0.26420266945273935
+  },
+  {
+    "asset": "Brent",
+    "treatment": "raw",
+    "construction": "own-price-path",
+    "S": 0.36581821894758093,
+    "model": "Multiplicative spline-scale GARCH-t",
+    "p": 0.0095,
+    "exceedances": 18,
+    "replicates": 1999,
+    "mc_se": 0.002169072382379159,
+    "mc_interval95": [
+      0.005538119002969506,
+      0.013887952979657744
+    ],
+    "null_q95": 0.2791614876885915
+  },
+  {
+    "asset": "Brent",
+    "treatment": "mar_jun",
+    "construction": "price-weighted",
+    "S": 0.39833746658783314,
+    "model": "Multiplicative spline-scale GARCH-t",
+    "p": 0.0035,
+    "exceedances": 6,
+    "replicates": 1999,
+    "mc_se": 0.0013205585939290994,
+    "mc_interval95": [
+      0.0012537540049172848,
+      0.006176372205481887
+    ],
+    "null_q95": 0.2606406638109925
+  },
+  {
+    "asset": "Brent",
+    "treatment": "mar_jun",
+    "construction": "own-price-path",
+    "S": 0.39833746658783314,
+    "model": "Multiplicative spline-scale GARCH-t",
+    "p": 0.0065,
+    "exceedances": 12,
+    "replicates": 1999,
+    "mc_se": 0.0017969070649312946,
+    "mc_interval95": [
+      0.0032856356657146443,
+      0.010144266757507256
+    ],
+    "null_q95": 0.2782289587737858
+  }
+]

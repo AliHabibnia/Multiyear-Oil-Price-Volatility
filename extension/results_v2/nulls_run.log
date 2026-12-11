@@ -1,0 +1,19 @@
+10.3 WTI 2000-2026 FIGARCH 1000 complete
+20.4 WTI 2000-2026 FIGARCH 2000 complete
+24.4 WTI 2000-2026 Markov complete
+29.9 WTI 2000-2019 FIGARCH 1000 complete
+32.8 WTI 2000-2019 Markov complete
+38.2 WTI Pre-2000 FIGARCH 1000 complete
+40.2 WTI Pre-2000 Markov complete
+50.0 Brent 2000-2026 FIGARCH 1000 complete
+69.8 Brent 2000-2026 FIGARCH 2000 complete
+77.5 Brent 2000-2026 Markov complete
+85.3 Brent 2000-2019 FIGARCH 1000 complete
+87.9 Brent 2000-2019 Markov complete
+92.0 Brent Pre-2000 FIGARCH 1000 complete
+93.6 Brent Pre-2000 Markov complete
+101.2 WTI 2000-2026 short-memory and block checks complete
+106.3 WTI 2000-2019 short-memory and block checks complete
+114.0 Brent 2000-2026 short-memory and block checks complete
+120.1 Brent 2000-2019 short-memory and block checks complete
+120.1 All null checks complete

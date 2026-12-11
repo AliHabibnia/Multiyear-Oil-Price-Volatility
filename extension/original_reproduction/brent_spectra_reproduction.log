@@ -1,0 +1,13 @@
+     index     period  covid_masked  dominant_period_yr  band_peak_yr  band_share  p_ar1   ar1  p_garch  garch_band_share_95  p_shuffle
+0  nominal  2000-2026         False               11.77          3.48       0.366  0.032  0.66    0.019                0.323      0.005
+1  nominal  2000-2026          True               11.77          3.45       0.398  0.019  0.67    0.017                0.331      0.007
+2  nominal  1987-1999         False                5.89          3.16       0.210  0.229  0.64    0.274                0.355      0.156
+        index     period  covid_masked  dominant_period_yr  band_peak_yr  band_share  p_ar1   ar1  p_garch  garch_band_share_95
+0        real  1987-1999         False                5.89          3.19       0.209  0.219  0.64    0.303                0.341
+1        real  2000-2026         False               11.77          3.48       0.367  0.024  0.66    0.042                0.353
+2  normalized  1987-1999         False                5.60          4.49       0.203  0.253  0.63    0.389                0.363
+3  normalized  2000-2026         False                3.48          3.48       0.379  0.014  0.64    0.058                0.384
+4         pct  1987-1999         False                3.75          3.75       0.319  0.048  0.53    0.094                0.369
+5         pct  2000-2026         False                3.67          3.67       0.256  0.128  0.59    0.214                0.364
+Nominal rows match brent_results.json exactly.
+done

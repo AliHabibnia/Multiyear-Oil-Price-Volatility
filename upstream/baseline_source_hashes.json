@@ -1,0 +1,7 @@
+{
+  "code/analysis_main.py": "00aeec346ef136f8bc9456bf8d897066f00cf6fdc5b3708634d550807d591df7",
+  "code/brent_check.py": "adf19db3ef67536406a9765b5ca238ce4401702e03c4ee8d159a3468d837bc3f",
+  "code/brent_spectra.py": "e92f0f989c0203fea0b25d2878bbaaaa0890943ee96c1b6920762367cd48c3d7",
+  "code/price_preserving_null.py": "51457f7187abdf73cc491eb9068c9348029e705249707e0a638ef47e58ca23a7",
+  "data/event_values_cited.csv": "ac909b55f56f942ec1179e52e3d3e14a7b72a3a1588a85895f3ded84e8050202"
+}

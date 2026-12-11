@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it and the accompanying preprint."
+title: "Replication package: A three-to-four-year rhythm in WTI crude oil price volatility since 2000"
+version: "1.0"
+date-released: "2026-10-04"
+authors:
+  - family-names: "Gourdie"
+    given-names: "Robert G."
+    affiliation: "Fralin Biomedical Research Institute, Virginia Tech"
+    email: "gourdier@vtc.vt.edu"
+license: MIT
+keywords: [oil price volatility, spectral analysis, wavelet, GARCH, periodicity, WTI]
+preferred-citation:
+  type: article
+  title: "A three-to-four-year rhythm in WTI crude oil price volatility since 2000: spectral and wavelet evidence against permutation, red-noise and GARCH null models"
+  authors:
+    - family-names: "Gourdie"
+      given-names: "Robert G."
+  year: 2026
+  notes: "Preprint"

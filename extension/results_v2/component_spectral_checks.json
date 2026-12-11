@@ -1,0 +1,218 @@
+[
+  {
+    "asset": "WTI",
+    "treatment": "raw",
+    "component": "level",
+    "own_band_share": 0.14407086607117792,
+    "band_limited_level_proportional_correlation": -0.5685958438859489,
+    "generator": "Own-price-path GARCH-t with matching positive price pairs",
+    "p": 0.439,
+    "exceedances": 877,
+    "replicates": 1999,
+    "mc_se": 0.011096823869918815,
+    "mc_interval95": [
+      0.4170677716974137,
+      0.4605482576652281
+    ],
+    "null_q95": 0.3260062755716282,
+    "holm_12": 1.0
+  },
+  {
+    "asset": "WTI",
+    "treatment": "raw",
+    "component": "proportional",
+    "own_band_share": 0.23405895008365912,
+    "band_limited_level_proportional_correlation": -0.5685958438859489,
+    "generator": "Own-price-path GARCH-t with matching positive price pairs",
+    "p": 0.21,
+    "exceedances": 419,
+    "replicates": 1999,
+    "mc_se": 0.00910768905925098,
+    "mc_interval95": [
+      0.19218988907314752,
+      0.22785990896754665
+    ],
+    "null_q95": 0.33112710252136,
+    "holm_12": 1.0
+  },
+  {
+    "asset": "WTI",
+    "treatment": "raw",
+    "component": "interaction",
+    "own_band_share": 0.0958232737254227,
+    "band_limited_level_proportional_correlation": -0.5685958438859489,
+    "generator": "Own-price-path GARCH-t with matching positive price pairs",
+    "p": 0.73,
+    "exceedances": 1459,
+    "replicates": 1999,
+    "mc_se": 0.009927235264664578,
+    "mc_interval95": [
+      0.710077523476595,
+      0.7489872638438115
+    ],
+    "null_q95": 0.2966761761428904,
+    "holm_12": 1.0
+  },
+  {
+    "asset": "WTI",
+    "treatment": "mar_jun",
+    "component": "level",
+    "own_band_share": 0.13696695034313372,
+    "band_limited_level_proportional_correlation": -0.4044185521902442,
+    "generator": "Own-price-path GARCH-t with matching positive price pairs",
+    "p": 0.467,
+    "exceedances": 933,
+    "replicates": 1999,
+    "mc_se": 0.011155962531310331,
+    "mc_interval95": [
+      0.44492471935524514,
+      0.48863826811097066
+    ],
+    "null_q95": 0.32473850627755696,
+    "holm_12": 1.0
+  },
+  {
+    "asset": "WTI",
+    "treatment": "mar_jun",
+    "component": "proportional",
+    "own_band_share": 0.2759257526779433,
+    "band_limited_level_proportional_correlation": -0.4044185521902442,
+    "generator": "Own-price-path GARCH-t with matching positive price pairs",
+    "p": 0.1195,
+    "exceedances": 238,
+    "replicates": 1999,
+    "mc_se": 0.007253266505513223,
+    "mc_interval95": [
+      0.10541576716479716,
+      0.13380536727758566
+    ],
+    "null_q95": 0.33427034272400263,
+    "holm_12": 1.0
+  },
+  {
+    "asset": "WTI",
+    "treatment": "mar_jun",
+    "component": "interaction",
+    "own_band_share": 0.0352407013991352,
+    "band_limited_level_proportional_correlation": -0.4044185521902442,
+    "generator": "Own-price-path GARCH-t with matching positive price pairs",
+    "p": 0.964,
+    "exceedances": 1927,
+    "replicates": 1999,
+    "mc_se": 0.0041655731898503495,
+    "mc_interval95": [
+      0.9551312512097545,
+      0.9714910212600261
+    ],
+    "null_q95": 0.29852629959027227,
+    "holm_12": 1.0
+  },
+  {
+    "asset": "Brent",
+    "treatment": "raw",
+    "component": "level",
+    "own_band_share": 0.10332663442849492,
+    "band_limited_level_proportional_correlation": -0.6366022109560079,
+    "generator": "Own-price-path GARCH-t with matching positive price pairs",
+    "p": 0.6355,
+    "exceedances": 1270,
+    "replicates": 1999,
+    "mc_se": 0.010761964272380763,
+    "mc_interval95": [
+      0.6140335361956536,
+      0.6562102543795365
+    ],
+    "null_q95": 0.32445846434062187,
+    "holm_12": 1.0
+  },
+  {
+    "asset": "Brent",
+    "treatment": "raw",
+    "component": "proportional",
+    "own_band_share": 0.2572725846989284,
+    "band_limited_level_proportional_correlation": -0.6366022109560079,
+    "generator": "Own-price-path GARCH-t with matching positive price pairs",
+    "p": 0.1905,
+    "exceedances": 380,
+    "replicates": 1999,
+    "mc_se": 0.008780938161722813,
+    "mc_interval95": [
+      0.17334966813258393,
+      0.20773705755472366
+    ],
+    "null_q95": 0.34988488494133374,
+    "holm_12": 1.0
+  },
+  {
+    "asset": "Brent",
+    "treatment": "raw",
+    "component": "interaction",
+    "own_band_share": 0.10271045254379825,
+    "band_limited_level_proportional_correlation": -0.6366022109560079,
+    "generator": "Own-price-path GARCH-t with matching positive price pairs",
+    "p": 0.752,
+    "exceedances": 1503,
+    "replicates": 1999,
+    "mc_se": 0.009656500401284102,
+    "mc_interval95": [
+      0.7325866280246838,
+      0.7704364899036248
+    ],
+    "null_q95": 0.31871347330954225,
+    "holm_12": 1.0
+  },
+  {
+    "asset": "Brent",
+    "treatment": "mar_jun",
+    "component": "level",
+    "own_band_share": 0.09669934579944212,
+    "band_limited_level_proportional_correlation": -0.47795492763263975,
+    "generator": "Own-price-path GARCH-t with matching positive price pairs",
+    "p": 0.667,
+    "exceedances": 1333,
+    "replicates": 1999,
+    "mc_se": 0.010538287337134055,
+    "mc_interval95": [
+      0.6459413083024039,
+      0.6872428126789669
+    ],
+    "null_q95": 0.3250552902198911,
+    "holm_12": 1.0
+  },
+  {
+    "asset": "Brent",
+    "treatment": "mar_jun",
+    "component": "proportional",
+    "own_band_share": 0.29244667915653505,
+    "band_limited_level_proportional_correlation": -0.47795492763263975,
+    "generator": "Own-price-path GARCH-t with matching positive price pairs",
+    "p": 0.1205,
+    "exceedances": 240,
+    "replicates": 1999,
+    "mc_se": 0.007279414468211024,
+    "mc_interval95": [
+      0.1063634800057811,
+      0.1348557622291
+    ],
+    "null_q95": 0.34891773998063297,
+    "holm_12": 1.0
+  },
+  {
+    "asset": "Brent",
+    "treatment": "mar_jun",
+    "component": "interaction",
+    "own_band_share": 0.031298906006319516,
+    "band_limited_level_proportional_correlation": -0.47795492763263975,
+    "generator": "Own-price-path GARCH-t with matching positive price pairs",
+    "p": 0.9755,
+    "exceedances": 1950,
+    "replicates": 1999,
+    "mc_se": 0.0034568591235397466,
+    "mc_interval95": [
+      0.9680050789155574,
+      0.9815958475888737
+    ],
+    "null_q95": 0.3168723813132449,
+    "holm_12": 1.0
+  }
+]

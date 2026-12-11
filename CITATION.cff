@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this computational companion and the Gourdie and Habibnia manuscript for the scientific results."
+title: "Multiyear oil-price volatility: replication data and code for WTI and Brent"
+type: software
+repository-code: "https://github.com/AliHabibnia/Multiyear-Oil-Price-Volatility"
+authors:
+  - family-names: Gourdie
+    given-names: Robert G.
+    affiliation: Fralin Biomedical Research Institute, Virginia Tech
+  - family-names: Habibnia
+    given-names: Ali
+    affiliation: Department of Economics, Virginia Tech
+version: "2026.12"
+keywords:
+  - crude oil
+  - volatility persistence
+  - spectral analysis
+  - forecasting

@@ -1,0 +1,10 @@
+key,date,value,series,source
+ovx_2021_12_01,2021-12-01,78.18,Cboe Crude Oil Volatility Index (OVX) close,Cboe via FRED OVXCLS (https://fred.stlouisfed.org/series/OVXCLS)
+ovx_2022_03_07,2022-03-07,78.91,OVX close,Cboe via FRED OVXCLS
+ovx_2026_01_02,2026-01-02,28.4,OVX close,Cboe via FRED OVXCLS
+ovx_2026_01_30,2026-01-30,55.91,OVX close,Cboe via FRED OVXCLS
+ovx_2026_02_27,2026-02-27,64.68,OVX close,Cboe via FRED OVXCLS
+ovx_2026_max,2026-03-11,120.91,OVX 2026 maximum close,Cboe via FRED OVXCLS
+ovx_2020_max,2020-04-21,325.15,OVX 2020 maximum close,Cboe via FRED OVXCLS
+brent_2025_12_31,2025-12-31,60.85,Brent front-month futures settlement (ICE),Perplexity Finance (BZUSD)
+brent_2026_02_27,2026-02-27,72.87,Brent front-month futures settlement (ICE),Perplexity Finance (BZUSD)

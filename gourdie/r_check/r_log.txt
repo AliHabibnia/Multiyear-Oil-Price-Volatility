@@ -1,0 +1,67 @@
+Days: 9512  range: 1986-01-02 to 2026-09-29  min price: -36.98 on 2020-04-20 
+
+MAIN
+    index    window masked peak_yr share p_shuffle p_ar1 p_garch garch95
+1 nominal 2000-2026   TRUE    3.45 0.370     0.003 0.023   0.020   0.312
+2 nominal 2000-2026  FALSE   11.77 0.302     0.025 0.061   0.055   0.304
+3 nominal 1986-1999  FALSE    6.56 0.169     0.251 0.363   0.411   0.327
+4 nominal 2000-2019  FALSE   11.77 0.303     0.038 0.115   0.084   0.339
+
+VARIANTS
+       index    window masked peak_yr share p_shuffle p_ar1 p_garch garch95
+1       real 1986-1999  FALSE    6.56 0.170        NA 0.350   0.439   0.333
+2       real 2000-2026   TRUE    3.45 0.365        NA 0.029   0.022   0.312
+3       real 2000-2019  FALSE   11.77 0.302        NA 0.103   0.086   0.339
+4 normalized 1986-1999  FALSE    6.32 0.166        NA 0.366   0.525   0.374
+5 normalized 2000-2026   TRUE    3.45 0.399        NA 0.020   0.026   0.366
+6 normalized 2000-2019  FALSE    3.31 0.340        NA 0.039   0.160   0.444
+7        pct 1986-1999  FALSE    2.99 0.212        NA 0.240   0.335   0.362
+8        pct 2000-2026   TRUE    6.44 0.276        NA 0.098   0.122   0.332
+9        pct 2000-2019  FALSE    6.69 0.213        NA 0.215   0.375   0.377
+
+ROBUSTNESS
+        index    window masked peak_yr share p_shuffle p_ar1 p_garch garch95
+1     nominal 1996-2026   TRUE    3.45 0.346        NA 0.030   0.033   0.312
+2     nominal 1998-2026   TRUE    3.45 0.356        NA 0.031   0.017   0.301
+3     nominal 2000-2026   TRUE    3.45 0.370        NA 0.034   0.020   0.307
+4     nominal 2002-2026   TRUE    3.45 0.388        NA 0.027   0.017   0.302
+5     nominal 2004-2026   TRUE    3.48 0.407        NA 0.015   0.013   0.309
+peak  nominal 2000-2026   TRUE   11.77 0.343        NA 0.039      NA      NA
+peak1 nominal 2000-2026   TRUE    3.45 0.367        NA 0.029      NA      NA
+peak2 nominal 2000-2026   TRUE    3.45 0.373        NA 0.032      NA      NA
+peak3 nominal 2000-2026  FALSE   11.77 0.349        NA 0.036      NA      NA
+peak4 nominal 2000-2026   TRUE    3.45 0.508        NA 0.028      NA      NA
+peak5 nominal 2000-2026   TRUE    3.45 0.360        NA 0.008      NA      NA
+peak6 nominal 2000-2026   TRUE    3.45 0.152        NA 0.177      NA      NA
+                        check
+1                  Start 1996
+2                  Start 1998
+3                  Start 2000
+4                  Start 2002
+5                  Start 2004
+peak  Mask 2020-04 to 2020-04
+peak1 Mask 2020-03 to 2020-05
+peak2 Mask 2020-02 to 2020-07
+peak3  Winsorize 99.5 no mask
+peak4            Band 2.5 - 5
+peak5              Band 3 - 4
+peak6          Band 3.5 - 4.5
+
+PEAKS
+     peak level   onset
+1 1990-11  1.28 1989-05
+2 2000-10  0.81 1999-05
+3 2003-04  1.10 2003-01
+4 2008-09  3.02 2007-10
+5 2011-08  2.02 2011-05
+6 2014-12  1.48 2014-11
+7 2018-10  1.01 2018-06
+8 2022-06  2.86 2021-03
+9 2026-06  2.96 2026-03
+
+CLOCK slope 3.68 intercept 2000.507 resid sd 0.538 R2 0.997 
+next 2029.94  68% 2029.2 2030.68  95% 2028.28 2031.61 
+
+WAVELET significant runs: 2007-01 to 2011-04; 2020-03 to 2026-04 
+1986 1999 % sig: 0 
+2000 2026 % sig: 26.9 

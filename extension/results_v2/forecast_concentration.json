@@ -1,0 +1,722 @@
+[
+  {
+    "asset": "Brent",
+    "target": "Absolute",
+    "model": "HARselected",
+    "loss": "logSE",
+    "total_loss_difference": 1.3326479326073422,
+    "loss_difference_2020": 0.33684334438971864,
+    "largest_absolute_months": [
+      {
+        "date": "2010-01-31",
+        "difference": -2.230961627079787
+      },
+      {
+        "date": "2010-03-31",
+        "difference": -1.3137536664943905
+      },
+      {
+        "date": "2010-02-28",
+        "difference": -1.2060734322478188
+      },
+      {
+        "date": "2026-03-31",
+        "difference": 1.185006018232675
+      },
+      {
+        "date": "2026-04-30",
+        "difference": 0.9369856574290376
+      }
+    ]
+  },
+  {
+    "asset": "Brent",
+    "target": "Absolute",
+    "model": "HARselected",
+    "loss": "QLIKE",
+    "total_loss_difference": 3.2289537363287772,
+    "loss_difference_2020": 0.047297670935448455,
+    "largest_absolute_months": [
+      {
+        "date": "2026-03-31",
+        "difference": 1.2429874326874648
+      },
+      {
+        "date": "2026-04-30",
+        "difference": 0.8806133217971586
+      },
+      {
+        "date": "2010-01-31",
+        "difference": -0.5465561814216984
+      },
+      {
+        "date": "2026-05-31",
+        "difference": 0.4877738360232853
+      },
+      {
+        "date": "2010-02-28",
+        "difference": -0.3904755859594009
+      }
+    ]
+  },
+  {
+    "asset": "Brent",
+    "target": "Absolute",
+    "model": "HARselected",
+    "loss": "SE",
+    "total_loss_difference": -26.964049217214903,
+    "loss_difference_2020": 0.1652717268834979,
+    "largest_absolute_months": [
+      {
+        "date": "2010-01-31",
+        "difference": -16.33421546642702
+      },
+      {
+        "date": "2010-02-28",
+        "difference": -9.808870985505997
+      },
+      {
+        "date": "2010-03-31",
+        "difference": -7.462085308716956
+      },
+      {
+        "date": "2026-03-31",
+        "difference": 3.4839083765413186
+      },
+      {
+        "date": "2026-04-30",
+        "difference": 3.2514864305907842
+      }
+    ]
+  },
+  {
+    "asset": "Brent",
+    "target": "Absolute",
+    "model": "HAR42",
+    "loss": "logSE",
+    "total_loss_difference": 12.084473057776107,
+    "loss_difference_2020": -0.276427711254693,
+    "largest_absolute_months": [
+      {
+        "date": "2026-03-31",
+        "difference": 1.1013519254355075
+      },
+      {
+        "date": "2026-04-30",
+        "difference": 0.8148241870430764
+      },
+      {
+        "date": "2022-03-31",
+        "difference": 0.6742276794747308
+      },
+      {
+        "date": "2010-01-31",
+        "difference": 0.5891496376611562
+      },
+      {
+        "date": "2026-05-31",
+        "difference": 0.5460776991498097
+      }
+    ]
+  },
+  {
+    "asset": "Brent",
+    "target": "Absolute",
+    "model": "HAR42",
+    "loss": "QLIKE",
+    "total_loss_difference": 7.583483644025714,
+    "loss_difference_2020": -0.42747573377508186,
+    "largest_absolute_months": [
+      {
+        "date": "2026-03-31",
+        "difference": 1.1559078149254227
+      },
+      {
+        "date": "2026-04-30",
+        "difference": 0.7636539765590462
+      },
+      {
+        "date": "2022-03-31",
+        "difference": 0.688958331128239
+      },
+      {
+        "date": "2026-05-31",
+        "difference": 0.39629412745961634
+      },
+      {
+        "date": "2022-07-31",
+        "difference": 0.3599141905965111
+      }
+    ]
+  },
+  {
+    "asset": "Brent",
+    "target": "Absolute",
+    "model": "HAR42",
+    "loss": "SE",
+    "total_loss_difference": 23.40496663326136,
+    "loss_difference_2020": -0.4721394277891283,
+    "largest_absolute_months": [
+      {
+        "date": "2026-03-31",
+        "difference": 3.1460707192714423
+      },
+      {
+        "date": "2026-04-30",
+        "difference": 2.691446552535181
+      },
+      {
+        "date": "2010-01-31",
+        "difference": 2.0717365747534
+      },
+      {
+        "date": "2022-03-31",
+        "difference": 2.0285306828798895
+      },
+      {
+        "date": "2026-05-31",
+        "difference": 1.2653570092044593
+      }
+    ]
+  },
+  {
+    "asset": "Brent",
+    "target": "Squared",
+    "model": "HARselected",
+    "loss": "logSE",
+    "total_loss_difference": 0.022751099071783187,
+    "loss_difference_2020": 1.1026611974955063,
+    "largest_absolute_months": [
+      {
+        "date": "2010-01-31",
+        "difference": -10.771078158986956
+      },
+      {
+        "date": "2010-03-31",
+        "difference": -6.6046280340684405
+      },
+      {
+        "date": "2010-02-28",
+        "difference": -5.4905138246351255
+      },
+      {
+        "date": "2026-03-31",
+        "difference": 4.656249155247129
+      },
+      {
+        "date": "2026-04-30",
+        "difference": 3.994976837152098
+      }
+    ]
+  },
+  {
+    "asset": "Brent",
+    "target": "Squared",
+    "model": "HARselected",
+    "loss": "QLIKE",
+    "total_loss_difference": 23.176620617734972,
+    "loss_difference_2020": -1.3671430996928504,
+    "largest_absolute_months": [
+      {
+        "date": "2026-03-31",
+        "difference": 9.239894302474669
+      },
+      {
+        "date": "2026-04-30",
+        "difference": 7.303094929648422
+      },
+      {
+        "date": "2026-07-31",
+        "difference": 2.8191504850811073
+      },
+      {
+        "date": "2026-05-31",
+        "difference": 2.679959681368662
+      },
+      {
+        "date": "2020-04-30",
+        "difference": -1.5389517764867087
+      }
+    ]
+  },
+  {
+    "asset": "Brent",
+    "target": "Squared",
+    "model": "HARselected",
+    "loss": "SE",
+    "total_loss_difference": -5720.555486435494,
+    "loss_difference_2020": -4.476746325069244,
+    "largest_absolute_months": [
+      {
+        "date": "2010-01-31",
+        "difference": -3132.9557957745537
+      },
+      {
+        "date": "2010-02-28",
+        "difference": -1689.3773162403484
+      },
+      {
+        "date": "2010-03-31",
+        "difference": -842.3108910026815
+      },
+      {
+        "date": "2010-04-30",
+        "difference": -344.2300060850703
+      },
+      {
+        "date": "2026-04-30",
+        "difference": 199.26710443767206
+      }
+    ]
+  },
+  {
+    "asset": "Brent",
+    "target": "Squared",
+    "model": "HAR42",
+    "loss": "logSE",
+    "total_loss_difference": 48.743364867017746,
+    "loss_difference_2020": -1.4798995853708465,
+    "largest_absolute_months": [
+      {
+        "date": "2026-03-31",
+        "difference": 4.260707906182715
+      },
+      {
+        "date": "2026-04-30",
+        "difference": 3.409037558244126
+      },
+      {
+        "date": "2022-03-31",
+        "difference": 2.789156392521128
+      },
+      {
+        "date": "2010-01-31",
+        "difference": 2.3612172124469812
+      },
+      {
+        "date": "2026-05-31",
+        "difference": 2.2540657469962126
+      }
+    ]
+  },
+  {
+    "asset": "Brent",
+    "target": "Squared",
+    "model": "HAR42",
+    "loss": "QLIKE",
+    "total_loss_difference": 39.45377980441856,
+    "loss_difference_2020": -5.0032747674480165,
+    "largest_absolute_months": [
+      {
+        "date": "2026-03-31",
+        "difference": 8.45137201152038
+      },
+      {
+        "date": "2026-04-30",
+        "difference": 6.156566240890623
+      },
+      {
+        "date": "2022-03-31",
+        "difference": 5.335763041655975
+      },
+      {
+        "date": "2020-03-31",
+        "difference": -2.998862292593887
+      },
+      {
+        "date": "2020-04-30",
+        "difference": -2.95854967549438
+      }
+    ]
+  },
+  {
+    "asset": "Brent",
+    "target": "Squared",
+    "model": "HAR42",
+    "loss": "SE",
+    "total_loss_difference": 826.2461425022973,
+    "loss_difference_2020": -15.242588484809076,
+    "largest_absolute_months": [
+      {
+        "date": "2026-04-30",
+        "difference": 150.12565148066096
+      },
+      {
+        "date": "2026-03-31",
+        "difference": 125.81616572286202
+      },
+      {
+        "date": "2010-01-31",
+        "difference": 107.66985677136992
+      },
+      {
+        "date": "2022-03-31",
+        "difference": 92.89923419233514
+      },
+      {
+        "date": "2010-02-28",
+        "difference": 49.43502734761511
+      }
+    ]
+  },
+  {
+    "asset": "WTI",
+    "target": "Absolute",
+    "model": "HARselected",
+    "loss": "logSE",
+    "total_loss_difference": -0.360500117745985,
+    "loss_difference_2020": -0.44985690900598563,
+    "largest_absolute_months": [
+      {
+        "date": "2026-03-31",
+        "difference": 0.9753560634669358
+      },
+      {
+        "date": "2010-01-31",
+        "difference": -0.9286673674359389
+      },
+      {
+        "date": "2026-04-30",
+        "difference": 0.8033155334727071
+      },
+      {
+        "date": "2013-01-31",
+        "difference": -0.6656930292866255
+      },
+      {
+        "date": "2020-04-30",
+        "difference": -0.6633746983578401
+      }
+    ]
+  },
+  {
+    "asset": "WTI",
+    "target": "Absolute",
+    "model": "HARselected",
+    "loss": "QLIKE",
+    "total_loss_difference": 0.7487991227571935,
+    "loss_difference_2020": -1.2555942585792457,
+    "largest_absolute_months": [
+      {
+        "date": "2020-04-30",
+        "difference": -1.224286157758197
+      },
+      {
+        "date": "2026-03-31",
+        "difference": 0.8321265355433589
+      },
+      {
+        "date": "2026-04-30",
+        "difference": 0.6212407576804986
+      },
+      {
+        "date": "2026-05-31",
+        "difference": 0.3759145407443534
+      },
+      {
+        "date": "2020-03-31",
+        "difference": -0.33948154273755726
+      }
+    ]
+  },
+  {
+    "asset": "WTI",
+    "target": "Absolute",
+    "model": "HARselected",
+    "loss": "SE",
+    "total_loss_difference": -16.10404564266806,
+    "loss_difference_2020": -1.6378043006630845,
+    "largest_absolute_months": [
+      {
+        "date": "2010-01-31",
+        "difference": -6.888515493332656
+      },
+      {
+        "date": "2010-02-28",
+        "difference": -4.032561982531764
+      },
+      {
+        "date": "2010-03-31",
+        "difference": -3.3242203455637167
+      },
+      {
+        "date": "2026-03-31",
+        "difference": 2.6626325953355394
+      },
+      {
+        "date": "2026-04-30",
+        "difference": 2.5910253128823584
+      }
+    ]
+  },
+  {
+    "asset": "WTI",
+    "target": "Absolute",
+    "model": "HAR42",
+    "loss": "logSE",
+    "total_loss_difference": 10.32789853614279,
+    "loss_difference_2020": -1.165768882295701,
+    "largest_absolute_months": [
+      {
+        "date": "2020-04-30",
+        "difference": -1.0501872498485083
+      },
+      {
+        "date": "2026-03-31",
+        "difference": 0.8285990402585275
+      },
+      {
+        "date": "2022-03-31",
+        "difference": 0.767868231807449
+      },
+      {
+        "date": "2010-01-31",
+        "difference": 0.7229204593515579
+      },
+      {
+        "date": "2026-04-30",
+        "difference": 0.6367425900047001
+      }
+    ]
+  },
+  {
+    "asset": "WTI",
+    "target": "Absolute",
+    "model": "HAR42",
+    "loss": "QLIKE",
+    "total_loss_difference": 4.377740644349764,
+    "loss_difference_2020": -2.236229339668043,
+    "largest_absolute_months": [
+      {
+        "date": "2020-04-30",
+        "difference": -1.9022940630232101
+      },
+      {
+        "date": "2022-03-31",
+        "difference": 0.7317303387289229
+      },
+      {
+        "date": "2026-03-31",
+        "difference": 0.7153968127632429
+      },
+      {
+        "date": "2020-03-31",
+        "difference": -0.613831752505003
+      },
+      {
+        "date": "2026-04-30",
+        "difference": 0.49748706218407546
+      }
+    ]
+  },
+  {
+    "asset": "WTI",
+    "target": "Absolute",
+    "model": "HAR42",
+    "loss": "SE",
+    "total_loss_difference": 26.020529711474953,
+    "loss_difference_2020": -2.7194369300912915,
+    "largest_absolute_months": [
+      {
+        "date": "2010-01-31",
+        "difference": 3.9170430573700727
+      },
+      {
+        "date": "2010-03-31",
+        "difference": 2.94694332369049
+      },
+      {
+        "date": "2020-04-30",
+        "difference": -2.464691530000529
+      },
+      {
+        "date": "2022-03-31",
+        "difference": 2.4193986829638643
+      },
+      {
+        "date": "2010-02-28",
+        "difference": 2.16264282129651
+      }
+    ]
+  },
+  {
+    "asset": "WTI",
+    "target": "Squared",
+    "model": "HARselected",
+    "loss": "logSE",
+    "total_loss_difference": -12.59863918293761,
+    "loss_difference_2020": -1.5806902126077964,
+    "largest_absolute_months": [
+      {
+        "date": "2010-01-31",
+        "difference": -5.967520438929982
+      },
+      {
+        "date": "2010-03-31",
+        "difference": -4.2749470556772495
+      },
+      {
+        "date": "2026-03-31",
+        "difference": 3.8618007097309306
+      },
+      {
+        "date": "2026-04-30",
+        "difference": 3.7582843927553418
+      },
+      {
+        "date": "2010-02-28",
+        "difference": -3.534007346214775
+      }
+    ]
+  },
+  {
+    "asset": "WTI",
+    "target": "Squared",
+    "model": "HARselected",
+    "loss": "QLIKE",
+    "total_loss_difference": -65.2246363170508,
+    "loss_difference_2020": -70.5687075073725,
+    "largest_absolute_months": [
+      {
+        "date": "2020-04-30",
+        "difference": -69.9749386932647
+      },
+      {
+        "date": "2026-04-30",
+        "difference": 3.9984564780768204
+      },
+      {
+        "date": "2026-03-31",
+        "difference": 3.727115669152245
+      },
+      {
+        "date": "2020-03-31",
+        "difference": -2.747763341193635
+      },
+      {
+        "date": "2011-05-31",
+        "difference": -1.7086802307109776
+      }
+    ]
+  },
+  {
+    "asset": "WTI",
+    "target": "Squared",
+    "model": "HARselected",
+    "loss": "SE",
+    "total_loss_difference": -4410.8407155125415,
+    "loss_difference_2020": -281.7785903757713,
+    "largest_absolute_months": [
+      {
+        "date": "2010-01-31",
+        "difference": -1820.4501820453113
+      },
+      {
+        "date": "2010-02-28",
+        "difference": -1129.3907065910826
+      },
+      {
+        "date": "2010-03-31",
+        "difference": -663.1187025692444
+      },
+      {
+        "date": "2010-04-30",
+        "difference": -406.02329290211634
+      },
+      {
+        "date": "2020-04-30",
+        "difference": -284.52051384202787
+      }
+    ]
+  },
+  {
+    "asset": "WTI",
+    "target": "Squared",
+    "model": "HAR42",
+    "loss": "logSE",
+    "total_loss_difference": 42.09508217504924,
+    "loss_difference_2020": -5.292821055690991,
+    "largest_absolute_months": [
+      {
+        "date": "2020-04-30",
+        "difference": -5.52330036398638
+      },
+      {
+        "date": "2026-03-31",
+        "difference": 3.3102083636975967
+      },
+      {
+        "date": "2022-03-31",
+        "difference": 3.232920780508808
+      },
+      {
+        "date": "2026-04-30",
+        "difference": 2.9914007541746974
+      },
+      {
+        "date": "2010-01-31",
+        "difference": 2.8384599461978626
+      }
+    ]
+  },
+  {
+    "asset": "WTI",
+    "target": "Squared",
+    "model": "HAR42",
+    "loss": "QLIKE",
+    "total_loss_difference": -95.38073574512126,
+    "loss_difference_2020": -115.43230555509034,
+    "largest_absolute_months": [
+      {
+        "date": "2020-04-30",
+        "difference": -112.35777637017642
+      },
+      {
+        "date": "2020-03-31",
+        "difference": -5.124170824042786
+      },
+      {
+        "date": "2022-03-31",
+        "difference": 3.8687148875546455
+      },
+      {
+        "date": "2026-04-30",
+        "difference": 3.6181627621841557
+      },
+      {
+        "date": "2026-03-31",
+        "difference": 3.5286709791404114
+      }
+    ]
+  },
+  {
+    "asset": "WTI",
+    "target": "Squared",
+    "model": "HAR42",
+    "loss": "SE",
+    "total_loss_difference": 1168.9771682930113,
+    "loss_difference_2020": -385.25790575554043,
+    "largest_absolute_months": [
+      {
+        "date": "2020-04-30",
+        "difference": -381.3646693171613
+      },
+      {
+        "date": "2010-01-31",
+        "difference": 335.62988254488624
+      },
+      {
+        "date": "2026-04-30",
+        "difference": 230.35265863819563
+      },
+      {
+        "date": "2022-03-31",
+        "difference": 225.6623097608948
+      },
+      {
+        "date": "2010-02-28",
+        "difference": 222.91202196366257
+      }
+    ]
+  }
+]

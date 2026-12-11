@@ -1,0 +1,22 @@
+[
+  {
+    "asset": "WTI",
+    "common_nonmissing_observations": 9512,
+    "max_absolute_difference": 0.0,
+    "supplied_start": "1986-01-02",
+    "supplied_end": "2026-09-29",
+    "fresh_start": "1986-01-02",
+    "fresh_end": "2026-09-30",
+    "supplied_nonmissing_not_in_fresh": []
+  },
+  {
+    "asset": "Brent",
+    "common_nonmissing_observations": 9097,
+    "max_absolute_difference": 0.0,
+    "supplied_start": "1987-05-20",
+    "supplied_end": "2026-09-29",
+    "fresh_start": "1987-05-20",
+    "fresh_end": "2026-09-30",
+    "supplied_nonmissing_not_in_fresh": []
+  }
+]
