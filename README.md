@@ -2,6 +2,16 @@
 
 Data and code for Robert G. Gourdie and Ali Habibnia’s study of multiyear variation in daily WTI and Brent crude oil price changes. The analysis compares the concentration of volatility across time scales, tests how often persistence produces comparable patterns, and evaluates forecasts of the size of future price changes.
 
+## Explore the results
+
+[Run the notebook in Google Colab](https://colab.research.google.com/github/AliHabibnia/Multiyear-Oil-Price-Volatility/blob/main/notebooks/Oil_Price_Volatility.ipynb) · [View the notebook and saved figures on GitHub](notebooks/Oil_Price_Volatility.ipynb)
+
+Change the market or the treatment of spring 2020 to see how the measurement affects the results. The notebook rebuilds the descriptive figures from frozen WTI and Brent spot prices and compares the two reference models using the archived Table 3 simulation counts.
+
+[![Preview of the oil-price volatility results](notebooks/preview.png)](notebooks/Oil_Price_Volatility.ipynb)
+
+For Brent, the 3–4.5-year band accounts for 36.6% of the power at periods of 1–12 years in mean absolute daily changes, compared with 19.9% in absolute month-end changes. For raw WTI the shares are 30.2% and 30.7%. In a search across 87 bands for WTI with March–June 2020 interpolated, the global *p* is 0.0370 under daily GARCH and 0.1503 under monthly persistence.
+
 Gourdie developed the index and original spectral and wavelet analyses. Habibnia replicated the principal results and conducted the extended persistence, specification-search, power and forecasting analyses. [Exhibit guide](docs/EXHIBITS.md) · [Data sources and attribution](docs/PROVENANCE.md) · [Verification record](docs/VERIFICATION.md)
 
 ## Reproduce the main results
